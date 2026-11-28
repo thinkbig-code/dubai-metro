@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-28T14:32:37Z",
+ "generated": "2026-11-28T21:53:27Z",
  "start": "2026-10-29",
  "end": "2026-11-29",
  "total": {
-  "total": 613,
-  "total_events": 184,
-  "total_utc": 611,
+  "total": 622,
+  "total_events": 191,
+  "total_utc": 620,
   "stats": [
    {
     "day": "2026-10-29",
@@ -129,7 +129,7 @@
      0
     ],
     "daily": 12,
-    "monthly": 594
+    "monthly": 603
    },
    {
     "day": "2026-11-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 13,
-    "weekly": 45
+    "weekly": 54
    },
    {
     "day": "2026-11-27",
@@ -936,14 +936,14 @@
      3,
      8,
      6,
+     8,
      0,
      0,
      0,
-     0,
-     0,
+     1,
      0
     ],
-    "daily": 23
+    "daily": 32
    },
    {
     "day": "2026-11-29",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 115,
+   "count": 116,
    "daily": {
     "2026-10-29": 1,
     "2026-10-31": 2,
@@ -1011,7 +1011,7 @@
     "2026-11-24": 3,
     "2026-11-25": 2,
     "2026-11-26": 1,
-    "2026-11-28": 6
+    "2026-11-28": 7
    }
   },
   {
@@ -1050,7 +1050,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 30,
+   "count": 31,
    "daily": {
     "2026-10-29": 1,
     "2026-10-31": 1,
@@ -1071,7 +1071,7 @@
     "2026-11-23": 2,
     "2026-11-24": 1,
     "2026-11-26": 1,
-    "2026-11-28": 1
+    "2026-11-28": 2
    }
   },
   {
@@ -1175,6 +1175,20 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1
+   }
+  },
+  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
@@ -1206,19 +1220,6 @@
     "2026-11-23": 1,
     "2026-11-24": 2,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5
    }
   },
   {
@@ -1566,6 +1567,18 @@
    }
   },
   {
+   "path": "map_station_click/dhcc/-",
+   "path_id": 111090916,
+   "title": "en|home|phone",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-10": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
    "path": "/tram",
    "path_id": 109752598,
    "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
@@ -1851,17 +1864,6 @@
    }
   },
   {
-   "path": "map_station_click/dhcc/-",
-   "path_id": 111090916,
-   "title": "en|home|phone",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-10": 1
-   }
-  },
-  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -1892,6 +1894,46 @@
    "daily": {
     "2026-11-06": 1,
     "2026-11-14": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/at3/dhcc",
+   "path_id": 128887193,
+   "title": "en|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "route/at3/dhcc",
+   "path_id": 128887192,
+   "title": "en|map|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "route_from_station_click/at3/-",
+   "path_id": 128886997,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "map_station_click/at3/-",
+   "path_id": 128886786,
+   "title": "en|home|desktop",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
    }
   },
   {
@@ -2735,6 +2777,16 @@
    }
   },
   {
+   "path": "route_to_station_click/dhcc/-",
+   "path_id": 111090921,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
    "path": "/ar.html",
    "path_id": 110830469,
    "title": "خريطة مترو دبي التفاعلية: المترو والترام ومونوريل النخلة",
@@ -2847,9 +2899,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 429,
-  "events_total": 184,
-  "goatcounter_total_with_events": 613,
+  "visits": 431,
+  "events_total": 191,
+  "goatcounter_total_with_events": 622,
   "page_loads_by_day": {
    "2026-10-29": 4,
    "2026-10-30": 3,
@@ -2881,7 +2933,7 @@
    "2026-11-25": 22,
    "2026-11-26": 11,
    "2026-11-27": 9,
-   "2026-11-28": 12
+   "2026-11-28": 14
   },
   "visitor_days_by_day": {
    "2026-10-29": 1,
@@ -2907,14 +2959,14 @@
    "2026-11-23": 2,
    "2026-11-24": 2,
    "2026-11-26": 2,
-   "2026-11-28": 1
+   "2026-11-28": 2
   },
-  "visitor_days": 44,
-  "return_rate": 0.318,
-  "routes": 17,
+  "visitor_days": 45,
+  "return_rate": 0.311,
+  "routes": 18,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.27,
+  "routes_per_visitor_day": 0.29,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.059,
@@ -2932,13 +2984,17 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 30,
+   "new": 31,
    "return": 14
   },
   "top_routes": [
    {
     "name": "jge > et",
     "count": 2
+   },
+   {
+    "name": "at3 > dhcc",
+    "count": 1
    },
    {
     "name": "lp > union",
@@ -2991,10 +3047,6 @@
    {
     "name": "p_dxb_airport_terminal_3 > p_al_jalila_children_s_specialty_hospital",
     "count": 1
-   },
-   {
-    "name": "p_dxb_airport_terminal_3 > p_american_hospital_dubai",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -3015,6 +3067,10 @@
     "count": 2
    },
    {
+    "name": "at3",
+    "count": 1
+   },
+   {
     "name": "lp",
     "count": 1
    },
@@ -3033,10 +3089,6 @@
    {
     "name": "centrepoint",
     "count": 1
-   },
-   {
-    "name": "jadaf",
-    "count": 1
    }
   ],
   "top_destinations": [
@@ -3051,6 +3103,10 @@
    {
     "name": "moe",
     "count": 2
+   },
+   {
+    "name": "dhcc",
+    "count": 1
    },
    {
     "name": "p_dxb_airport_terminal_3",
@@ -3075,10 +3131,6 @@
    {
     "name": "p_burj_khalifa",
     "count": 1
-   },
-   {
-    "name": "p_spice_souk",
-    "count": 1
    }
   ]
  },
@@ -3094,7 +3146,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 16
+    "count": 17
    },
    {
     "name": "chatgpt.com",
@@ -3181,6 +3233,12 @@
     "count": 11
    }
   ],
+  "/destinations/times-square-center": [
+   {
+    "name": "Google",
+    "count": 9
+   }
+  ],
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
@@ -3188,12 +3246,6 @@
    }
   ],
   "/destinations/al-ghurair-centre": [
-   {
-    "name": "Google",
-    "count": 8
-   }
-  ],
-  "/destinations/times-square-center": [
    {
     "name": "Google",
     "count": 8
@@ -3608,7 +3660,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 16
+    "count": 17
    },
    {
     "path": "/stations/equiti",
@@ -3715,15 +3767,15 @@
     "count": 11
    },
    {
+    "path": "/destinations/times-square-center",
+    "count": 9
+   },
+   {
     "path": "/destinations/rashid-hospital",
     "count": 9
    },
    {
     "path": "/destinations/al-ghurair-centre",
-    "count": 8
-   },
-   {
-    "path": "/destinations/times-square-center",
     "count": 8
    },
    {
@@ -4010,12 +4062,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 263,
+   "count": 264,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 78,
+   "count": 86,
    "ref_scheme": "o"
   },
   {
@@ -4053,7 +4105,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 580
+   "count": 589
   },
   {
    "id": "rus",
@@ -4100,7 +4152,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 524
+   "count": 525
   },
   {
    "id": "US",
@@ -4115,7 +4167,7 @@
   {
    "id": "HK",
    "name": "Hong Kong",
-   "count": 5
+   "count": 13
   },
   {
    "id": "NL",
@@ -4232,7 +4284,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 517
+   "count": 518
   },
   {
    "id": "tablet",
@@ -4242,7 +4294,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 61
+   "count": 69
   },
   {
    "id": "desktophd",
@@ -4259,7 +4311,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 359
+   "count": 368
   },
   {
    "id": "Safari",
@@ -4286,12 +4338,12 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 66
+   "count": 67
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 22
+   "count": 30
   },
   {
    "id": "macOS",
