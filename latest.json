@@ -1,45 +1,13 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-28T21:53:27Z",
- "start": "2026-10-29",
- "end": "2026-11-29",
+ "generated": "2026-11-29T03:17:32Z",
+ "start": "2026-10-30",
+ "end": "2026-11-30",
  "total": {
-  "total": 622,
-  "total_events": 191,
-  "total_utc": 620,
+  "total": 619,
+  "total_events": 190,
+  "total_utc": 618,
   "stats": [
-   {
-    "day": "2026-10-29",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 5,
-    "weekly": 78,
-    "monthly": 19
-   },
    {
     "day": "2026-10-30",
     "hourly": [
@@ -68,7 +36,9 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 3,
+    "weekly": 85,
+    "monthly": 14
    },
    {
     "day": "2026-10-31",
@@ -129,7 +99,7 @@
      0
     ],
     "daily": 12,
-    "monthly": 603
+    "monthly": 605
    },
    {
     "day": "2026-11-02",
@@ -249,8 +219,7 @@
      0,
      0
     ],
-    "daily": 12,
-    "weekly": 208
+    "daily": 12
    },
    {
     "day": "2026-11-06",
@@ -280,7 +249,8 @@
      0,
      0
     ],
-    "daily": 19
+    "daily": 19,
+    "weekly": 229
    },
    {
     "day": "2026-11-07",
@@ -460,8 +430,7 @@
      5,
      0
     ],
-    "daily": 33,
-    "weekly": 181
+    "daily": 33
    },
    {
     "day": "2026-11-13",
@@ -491,7 +460,8 @@
      0,
      0
     ],
-    "daily": 57
+    "daily": 57,
+    "weekly": 155
    },
    {
     "day": "2026-11-14",
@@ -671,8 +641,7 @@
      0,
      0
     ],
-    "daily": 7,
-    "weekly": 101
+    "daily": 7
    },
    {
     "day": "2026-11-20",
@@ -702,7 +671,8 @@
      0,
      0
     ],
-    "daily": 19
+    "daily": 19,
+    "weekly": 107
    },
    {
     "day": "2026-11-21",
@@ -882,8 +852,7 @@
      0,
      0
     ],
-    "daily": 13,
-    "weekly": 54
+    "daily": 13
    },
    {
     "day": "2026-11-27",
@@ -913,7 +882,8 @@
      1,
      0
     ],
-    "daily": 9
+    "daily": 9,
+    "weekly": 43
    },
    {
     "day": "2026-11-28",
@@ -950,6 +920,36 @@
     "hourly": [
      0,
      0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 2
+   },
+   {
+    "day": "2026-11-30",
+    "hourly": [
+     0,
+     0,
      0,
      0,
      0,
@@ -983,9 +983,8 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 116,
+   "count": 115,
    "daily": {
-    "2026-10-29": 1,
     "2026-10-31": 2,
     "2026-11-01": 1,
     "2026-11-02": 1,
@@ -1019,7 +1018,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 105,
+   "count": 106,
    "daily": {
     "2026-10-31": 1,
     "2026-11-02": 2,
@@ -1042,7 +1041,8 @@
     "2026-11-24": 3,
     "2026-11-25": 3,
     "2026-11-26": 1,
-    "2026-11-28": 3
+    "2026-11-28": 3,
+    "2026-11-29": 1
    }
   },
   {
@@ -1050,9 +1050,8 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 31,
+   "count": 30,
    "daily": {
-    "2026-10-29": 1,
     "2026-10-31": 1,
     "2026-11-02": 2,
     "2026-11-03": 1,
@@ -1364,19 +1363,6 @@
    }
   },
   {
-   "path": "/destinations/aster-hospital-al-qusais",
-   "path_id": 116157918,
-   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-11-05": 1,
-    "2026-11-16": 1,
-    "2026-11-22": 1
-   }
-  },
-  {
    "path": "/destinations/jw-marriott-marquis-dubai",
    "path_id": 113368505,
    "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
@@ -1505,6 +1491,18 @@
     "2026-10-31": 1,
     "2026-11-25": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/aster-hospital-al-qusais",
+   "path_id": 116157918,
+   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-05": 1,
+    "2026-11-16": 1,
+    "2026-11-22": 1
    }
   },
   {
@@ -1894,6 +1892,16 @@
    "daily": {
     "2026-11-06": 1,
     "2026-11-14": 1
+   }
+  },
+  {
+   "path": "/destinations/zabeel-park",
+   "path_id": 129103234,
+   "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
    }
   },
   {
@@ -2707,16 +2715,6 @@
    }
   },
   {
-   "path": "/destinations/almas-tower",
-   "path_id": 116363768,
-   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-29": 1
-   }
-  },
-  {
    "path": "/destinations/al-khaleej-centre",
    "path_id": 115737347,
    "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
@@ -2754,16 +2752,6 @@
    "count": 1,
    "daily": {
     "2026-11-04": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-municipality-head-office",
-   "path_id": 111690629,
-   "title": "Dubai Municipality Head Office Metro Station: Union, 9 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-29": 1
    }
   },
   {
@@ -2899,11 +2887,10 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 431,
-  "events_total": 191,
-  "goatcounter_total_with_events": 622,
+  "visits": 429,
+  "events_total": 190,
+  "goatcounter_total_with_events": 619,
   "page_loads_by_day": {
-   "2026-10-29": 4,
    "2026-10-30": 3,
    "2026-10-31": 8,
    "2026-11-01": 6,
@@ -2933,10 +2920,10 @@
    "2026-11-25": 22,
    "2026-11-26": 11,
    "2026-11-27": 9,
-   "2026-11-28": 14
+   "2026-11-28": 14,
+   "2026-11-29": 2
   },
   "visitor_days_by_day": {
-   "2026-10-29": 1,
    "2026-10-31": 1,
    "2026-11-01": 1,
    "2026-11-02": 3,
@@ -2961,12 +2948,12 @@
    "2026-11-26": 2,
    "2026-11-28": 2
   },
-  "visitor_days": 45,
-  "return_rate": 0.311,
+  "visitor_days": 44,
+  "return_rate": 0.318,
   "routes": 18,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.29,
+  "routes_per_visitor_day": 0.3,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.059,
@@ -2984,7 +2971,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 31,
+   "new": 30,
    "return": 14
   },
   "top_routes": [
@@ -3146,7 +3133,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 17
+    "count": 16
    },
    {
     "name": "chatgpt.com",
@@ -3192,7 +3179,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 98
+    "count": 99
    },
    {
     "name": "(direct or unknown)",
@@ -3327,12 +3314,6 @@
     "count": 1
    }
   ],
-  "/destinations/aster-hospital-al-qusais": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
   "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
@@ -3360,6 +3341,12 @@
    }
   ],
   "/destinations/american-university-in-dubai": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
+  "/destinations/aster-hospital-al-qusais": [
    {
     "name": "Google",
     "count": 3
@@ -3545,6 +3532,12 @@
     "count": 2
    }
   ],
+  "/destinations/zabeel-park": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/stations/danube": [
    {
     "name": "chatgpt.com",
@@ -3628,12 +3621,6 @@
     "name": "Google",
     "count": 1
    }
-  ],
-  "/stations/al-qiyadah": [
-   {
-    "name": "Google",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -3660,7 +3647,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 17
+    "count": 16
    },
    {
     "path": "/stations/equiti",
@@ -3752,7 +3739,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 98
+    "count": 99
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -3791,10 +3778,6 @@
     "count": 4
    },
    {
-    "path": "/destinations/aster-hospital-al-qusais",
-    "count": 4
-   },
-   {
     "path": "/destinations/museum-of-the-future",
     "count": 4
    },
@@ -3812,6 +3795,10 @@
    },
    {
     "path": "/destinations/american-university-in-dubai",
+    "count": 3
+   },
+   {
+    "path": "/destinations/aster-hospital-al-qusais",
     "count": 3
    },
    {
@@ -3919,6 +3906,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/zabeel-park",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-ghubaiba-bus-station",
     "count": 1
    },
@@ -3948,10 +3939,6 @@
    },
    {
     "path": "/destinations/gold-souk",
-    "count": 1
-   },
-   {
-    "path": "/stations/al-qiyadah",
     "count": 1
    }
   ],
@@ -4062,12 +4049,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 264,
+   "count": 263,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 86,
+   "count": 84,
    "ref_scheme": "o"
   },
   {
@@ -4105,7 +4092,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 589
+   "count": 585
   },
   {
    "id": "rus",
@@ -4118,6 +4105,11 @@
    "count": 7
   },
   {
+   "id": "fra",
+   "name": "French",
+   "count": 5
+  },
+  {
    "id": "(unknown)",
    "name": "(unknown)",
    "count": 4
@@ -4125,11 +4117,6 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 4
-  },
-  {
-   "id": "fra",
-   "name": "French",
    "count": 4
   },
   {
@@ -4152,7 +4139,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 525
+   "count": 522
   },
   {
    "id": "US",
@@ -4284,7 +4271,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 518
+   "count": 515
   },
   {
    "id": "tablet",
@@ -4311,7 +4298,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 368
+   "count": 365
   },
   {
    "id": "Safari",
@@ -4328,7 +4315,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 267
+   "count": 264
   },
   {
    "id": "iOS",
