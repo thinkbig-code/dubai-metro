@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-29T12:38:33Z",
+ "generated": "2026-11-29T20:56:01Z",
  "start": "2026-10-30",
  "end": "2026-11-30",
  "total": {
-  "total": 636,
+  "total": 640,
   "total_events": 197,
-  "total_utc": 635,
+  "total_utc": 639,
   "stats": [
    {
     "day": "2026-10-30",
@@ -99,7 +99,7 @@
      0
     ],
     "daily": 12,
-    "monthly": 622
+    "monthly": 626
    },
    {
     "day": "2026-11-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 9,
-    "weekly": 60
+    "weekly": 64
    },
    {
     "day": "2026-11-28",
@@ -936,14 +936,14 @@
      8,
      0,
      0,
+     1,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
-     0
+     1,
+     1
     ],
-    "daily": 19
+    "daily": 23
    },
    {
     "day": "2026-11-30",
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 109,
+   "count": 110,
    "daily": {
     "2026-10-31": 1,
     "2026-11-02": 2,
@@ -1043,7 +1043,7 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-28": 3,
-    "2026-11-29": 4
+    "2026-11-29": 5
    }
   },
   {
@@ -1080,7 +1080,7 @@
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 18,
+   "count": 19,
    "daily": {
     "2026-10-30": 2,
     "2026-10-31": 1,
@@ -1094,7 +1094,8 @@
     "2026-11-14": 1,
     "2026-11-16": 1,
     "2026-11-18": 1,
-    "2026-11-25": 1
+    "2026-11-25": 1,
+    "2026-11-29": 1
    }
   },
   {
@@ -1293,6 +1294,20 @@
    }
   },
   {
+   "path": "/destinations/al-jalila-children-s-specialty-hospital",
+   "path_id": 117749447,
+   "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-02": 1,
+    "2026-11-07": 1,
+    "2026-11-16": 1,
+    "2026-11-18": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
    "path": "/destinations/wafi-city",
    "path_id": 116627826,
    "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
@@ -1351,19 +1366,6 @@
    "daily": {
     "2026-11-05": 1,
     "2026-11-16": 3
-   }
-  },
-  {
-   "path": "/destinations/al-jalila-children-s-specialty-hospital",
-   "path_id": 117749447,
-   "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-02": 1,
-    "2026-11-07": 1,
-    "2026-11-16": 1,
-    "2026-11-18": 1
    }
   },
   {
@@ -1519,6 +1521,18 @@
     "2026-11-23": 1,
     "2026-11-25": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/coca-cola-arena",
+   "path_id": 114216387,
+   "title": "Coca-Cola Arena Metro Station: Burj Khalifa/Dubai Mall, 7 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-12": 1,
+    "2026-11-27": 1,
+    "2026-11-29": 1
    }
   },
   {
@@ -1830,17 +1844,6 @@
    "daily": {
     "2026-11-01": 1,
     "2026-11-02": 1
-   }
-  },
-  {
-   "path": "/destinations/coca-cola-arena",
-   "path_id": 114216387,
-   "title": "Coca-Cola Arena Metro Station: Burj Khalifa/Dubai Mall, 7 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-12": 1,
-    "2026-11-27": 1
    }
   },
   {
@@ -2952,9 +2955,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 439,
+  "visits": 443,
   "events_total": 197,
-  "goatcounter_total_with_events": 636,
+  "goatcounter_total_with_events": 640,
   "page_loads_by_day": {
    "2026-10-30": 3,
    "2026-10-31": 8,
@@ -2986,7 +2989,7 @@
    "2026-11-26": 11,
    "2026-11-27": 9,
    "2026-11-28": 14,
-   "2026-11-29": 12
+   "2026-11-29": 16
   },
   "visitor_days_by_day": {
    "2026-10-31": 1,
@@ -3245,7 +3248,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 101
+    "count": 102
    },
    {
     "name": "(direct or unknown)",
@@ -3263,7 +3266,7 @@
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
-    "count": 17
+    "count": 18
    },
    {
     "name": "(direct or unknown)",
@@ -3330,6 +3333,20 @@
     "count": 1
    }
   ],
+  "/destinations/al-jalila-children-s-specialty-hospital": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/wafi-city": [
    {
     "name": "Google",
@@ -3363,20 +3380,6 @@
    },
    {
     "name": "Google",
-    "count": 1
-   }
-  ],
-  "/destinations/al-jalila-children-s-specialty-hospital": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ],
@@ -3422,6 +3425,16 @@
    {
     "name": "Google",
     "count": 3
+   }
+  ],
+  "/destinations/coca-cola-arena": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/destinations/al-mulla-plaza": [
@@ -3557,16 +3570,6 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 1
-   }
-  ],
-  "/destinations/coca-cola-arena": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
     "count": 1
    }
   ],
@@ -3756,15 +3759,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/coca-cola-arena",
+    "count": 1
+   },
+   {
     "path": "/destinations/ain-dubai",
     "count": 1
    },
    {
     "path": "/stations/city-centre-deira",
-    "count": 1
-   },
-   {
-    "path": "/destinations/coca-cola-arena",
     "count": 1
    }
   ],
@@ -3801,11 +3804,11 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 101
+    "count": 102
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 17
+    "count": 18
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -3852,6 +3855,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/al-jalila-children-s-specialty-hospital",
+    "count": 3
+   },
+   {
     "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 3
    },
@@ -3884,11 +3891,11 @@
     "count": 3
    },
    {
-    "path": "/destinations/al-jalila-children-s-specialty-hospital",
+    "path": "/destinations/st-mary-s-catholic-church",
     "count": 2
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
+    "path": "/destinations/coca-cola-arena",
     "count": 2
    },
    {
@@ -3957,10 +3964,6 @@
    },
    {
     "path": "/map",
-    "count": 1
-   },
-   {
-    "path": "/destinations/coca-cola-arena",
     "count": 1
    },
    {
@@ -4115,7 +4118,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 268,
+   "count": 272,
    "ref_scheme": "g"
   },
   {
@@ -4158,7 +4161,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 597
+   "count": 601
   },
   {
    "id": "deu",
@@ -4205,7 +4208,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 534
+   "count": 538
   },
   {
    "id": "US",
@@ -4342,7 +4345,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 527
+   "count": 531
   },
   {
    "id": "tablet",
@@ -4369,12 +4372,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 379
+   "count": 382
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 256
+   "count": 257
   },
   {
    "id": "Firefox",
@@ -4386,12 +4389,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 273
+   "count": 276
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 250
+   "count": 251
   },
   {
    "id": "Windows",
