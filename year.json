@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-29T03:18:45Z",
+ "generated": "2026-11-29T08:51:47Z",
  "start": "2025-11-29",
  "end": "2026-11-30",
  "total": {
-  "total": 1060,
-  "total_events": 422,
-  "total_utc": 1060,
+  "total": 1064,
+  "total_events": 423,
+  "total_utc": 1064,
   "stats": [
    {
     "day": "2025-11-29",
@@ -10154,7 +10154,7 @@
      0
     ],
     "daily": 12,
-    "monthly": 605
+    "monthly": 609
    },
    {
     "day": "2026-11-02",
@@ -10968,7 +10968,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 34
+    "weekly": 38
    },
    {
     "day": "2026-11-29",
@@ -10983,9 +10983,9 @@
      1,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
+     1,
+     2,
      0,
      0,
      0,
@@ -10998,7 +10998,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 6
    },
    {
     "day": "2026-11-30",
@@ -11097,7 +11097,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 107,
+   "count": 108,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11122,7 +11122,7 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-28": 3,
-    "2026-11-29": 1
+    "2026-11-29": 2
    }
   },
   {
@@ -11130,7 +11130,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 76,
+   "count": 77,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11167,7 +11167,8 @@
     "2026-11-23": 2,
     "2026-11-24": 1,
     "2026-11-26": 1,
-    "2026-11-28": 2
+    "2026-11-28": 2,
+    "2026-11-29": 1
    }
   },
   {
@@ -11255,7 +11256,7 @@
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
    "event": false,
-   "count": 15,
+   "count": 16,
    "daily": {
     "2026-10-26": 1,
     "2026-10-27": 1,
@@ -11268,7 +11269,8 @@
     "2026-11-19": 2,
     "2026-11-20": 1,
     "2026-11-21": 1,
-    "2026-11-25": 2
+    "2026-11-25": 2,
+    "2026-11-29": 1
    }
   },
   {
@@ -12446,6 +12448,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
    }
   },
   {
@@ -14611,9 +14623,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 638,
-  "events_total": 422,
-  "goatcounter_total_with_events": 1060,
+  "visits": 641,
+  "events_total": 423,
+  "goatcounter_total_with_events": 1064,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -14673,7 +14685,7 @@
    "2026-11-26": 11,
    "2026-11-27": 9,
    "2026-11-28": 14,
-   "2026-11-29": 2
+   "2026-11-29": 5
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -14715,10 +14727,11 @@
    "2026-11-23": 2,
    "2026-11-24": 2,
    "2026-11-26": 2,
-   "2026-11-28": 2
+   "2026-11-28": 2,
+   "2026-11-29": 1
   },
-  "visitor_days": 91,
-  "return_rate": 0.165,
+  "visitor_days": 92,
+  "return_rate": 0.163,
   "routes": 58,
   "routes_not_found": 0,
   "routes_per_visit": 0.09,
@@ -14748,7 +14761,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 76,
+   "new": 77,
    "return": 15
   },
   "top_routes": [
@@ -14984,7 +14997,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 100
+    "count": 101
    },
    {
     "name": "(direct or unknown)",
@@ -15022,7 +15035,7 @@
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
-    "count": 14
+    "count": 15
    },
    {
     "name": "chatgpt.com",
@@ -15479,6 +15492,12 @@
     "count": 2
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/destinations/zabeel-park": [
    {
     "name": "Google",
@@ -15506,12 +15525,6 @@
   "/stations/sharaf-dg": [
    {
     "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   }
-  ],
-  "/destinations/iranian-hospital-dubai": [
-   {
-    "name": "Google",
     "count": 1
    }
   ]
@@ -15706,7 +15719,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 100
+    "count": 101
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -15718,7 +15731,7 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -15885,15 +15898,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/creek-park",
+    "count": 1
+   },
+   {
     "path": "/destinations/zabeel-park",
     "count": 1
    },
    {
     "path": "/destinations/al-ghubaiba-bus-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/iranian-hospital-dubai",
     "count": 1
    }
   ],
@@ -16069,13 +16082,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 353,
+   "count": 354,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 324,
+   "count": 327,
    "ref_scheme": "g"
   },
   {
@@ -16143,7 +16156,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 989
+   "count": 993
   },
   {
    "id": "rus",
@@ -16200,7 +16213,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 850
+   "count": 854
   },
   {
    "id": "US",
@@ -16392,7 +16405,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 773
+   "count": 777
   },
   {
    "id": "tablet",
@@ -16419,12 +16432,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 644
+   "count": 647
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 410
+   "count": 411
   },
   {
    "id": "Firefox",
@@ -16440,12 +16453,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 400
+   "count": 401
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 374
+   "count": 377
   },
   {
    "id": "Windows",
