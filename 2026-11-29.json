@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-29T08:50:33Z",
+ "generated": "2026-11-29T12:38:33Z",
  "start": "2026-10-30",
  "end": "2026-11-30",
  "total": {
-  "total": 623,
-  "total_events": 191,
-  "total_utc": 622,
+  "total": 636,
+  "total_events": 197,
+  "total_utc": 635,
   "stats": [
    {
     "day": "2026-10-30",
@@ -99,7 +99,7 @@
      0
     ],
     "daily": 12,
-    "monthly": 609
+    "monthly": 622
    },
    {
     "day": "2026-11-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 9,
-    "weekly": 47
+    "weekly": 60
    },
    {
     "day": "2026-11-28",
@@ -932,8 +932,8 @@
      1,
      2,
      0,
-     0,
-     0,
+     5,
+     8,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 6
+    "daily": 19
    },
    {
     "day": "2026-11-30",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 115,
+   "count": 118,
    "daily": {
     "2026-10-31": 2,
     "2026-11-01": 1,
@@ -1010,7 +1010,8 @@
     "2026-11-24": 3,
     "2026-11-25": 2,
     "2026-11-26": 1,
-    "2026-11-28": 7
+    "2026-11-28": 7,
+    "2026-11-29": 3
    }
   },
   {
@@ -1018,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 107,
+   "count": 109,
    "daily": {
     "2026-10-31": 1,
     "2026-11-02": 2,
@@ -1042,7 +1043,7 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-28": 3,
-    "2026-11-29": 2
+    "2026-11-29": 4
    }
   },
   {
@@ -1050,7 +1051,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 31,
+   "count": 32,
    "daily": {
     "2026-10-31": 1,
     "2026-11-02": 2,
@@ -1071,7 +1072,7 @@
     "2026-11-24": 1,
     "2026-11-26": 1,
     "2026-11-28": 2,
-    "2026-11-29": 1
+    "2026-11-29": 2
    }
   },
   {
@@ -1094,6 +1095,25 @@
     "2026-11-16": 1,
     "2026-11-18": 1,
     "2026-11-25": 1
+   }
+  },
+  {
+   "path": "geo/denied/-",
+   "path_id": 110313382,
+   "title": "en",
+   "event": true,
+   "count": 15,
+   "daily": {
+    "2026-10-31": 1,
+    "2026-11-07": 1,
+    "2026-11-08": 1,
+    "2026-11-09": 2,
+    "2026-11-10": 3,
+    "2026-11-11": 2,
+    "2026-11-13": 1,
+    "2026-11-14": 1,
+    "2026-11-28": 2,
+    "2026-11-29": 1
    }
   },
   {
@@ -1136,24 +1156,6 @@
     "2026-11-18": 1,
     "2026-11-24": 1,
     "2026-11-26": 1
-   }
-  },
-  {
-   "path": "geo/denied/-",
-   "path_id": 110313382,
-   "title": "en",
-   "event": true,
-   "count": 14,
-   "daily": {
-    "2026-10-31": 1,
-    "2026-11-07": 1,
-    "2026-11-08": 1,
-    "2026-11-09": 2,
-    "2026-11-10": 3,
-    "2026-11-11": 2,
-    "2026-11-13": 1,
-    "2026-11-14": 1,
-    "2026-11-28": 2
    }
   },
   {
@@ -1886,6 +1888,17 @@
    }
   },
   {
+   "path": "place/p_burj_khalifa/to",
+   "path_id": 110476414,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
    "path": "map_station_click/moe/-",
    "path_id": 110312988,
    "title": "en|home|phone",
@@ -1894,6 +1907,46 @@
    "daily": {
     "2026-11-06": 1,
     "2026-11-14": 1
+   }
+  },
+  {
+   "path": "/palm-monorail",
+   "path_id": 129445581,
+   "title": "Palm Monorail: Is It Running? Stations and Fares",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "geo/outside/stadium",
+   "path_id": 129427996,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "route/wtc/p_burj_khalifa",
+   "path_id": 129410373,
+   "title": "de|popular|ok|first_station_search",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "station/wtc/from",
+   "path_id": 129410289,
+   "title": "de|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
    }
   },
   {
@@ -2797,6 +2850,16 @@
    }
   },
   {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
    "path": "map_station_click/palmgw/-",
    "path_id": 110484363,
    "title": "en|home|desktop",
@@ -2824,16 +2887,6 @@
    "count": 1,
    "daily": {
     "2026-11-08": 1
-   }
-  },
-  {
-   "path": "place/p_burj_khalifa/to",
-   "path_id": 110476414,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-13": 1
    }
   },
   {
@@ -2899,9 +2952,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 432,
-  "events_total": 191,
-  "goatcounter_total_with_events": 623,
+  "visits": 439,
+  "events_total": 197,
+  "goatcounter_total_with_events": 636,
   "page_loads_by_day": {
    "2026-10-30": 3,
    "2026-10-31": 8,
@@ -2933,7 +2986,7 @@
    "2026-11-26": 11,
    "2026-11-27": 9,
    "2026-11-28": 14,
-   "2026-11-29": 5
+   "2026-11-29": 12
   },
   "visitor_days_by_day": {
    "2026-10-31": 1,
@@ -2959,17 +3012,17 @@
    "2026-11-24": 2,
    "2026-11-26": 2,
    "2026-11-28": 2,
-   "2026-11-29": 1
+   "2026-11-29": 2
   },
-  "visitor_days": 45,
-  "return_rate": 0.311,
-  "routes": 18,
+  "visitor_days": 46,
+  "return_rate": 0.304,
+  "routes": 19,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.29,
+  "routes_per_visitor_day": 0.3,
   "share_rate": 0.0,
   "shares": {},
-  "failed_search_rate": 0.059,
+  "failed_search_rate": 0.053,
   "failed_searches": [
    {
     "name": "indigo",
@@ -2977,20 +3030,24 @@
    }
   ],
   "nearest_station": {
-   "denied": 14,
+   "denied": 15,
    "ok": 45,
    "far": 16,
    "fail": 4,
-   "outside": 1
+   "outside": 2
   },
   "visitors_new_return": {
-   "new": 31,
+   "new": 32,
    "return": 14
   },
   "top_routes": [
    {
     "name": "jge > et",
     "count": 2
+   },
+   {
+    "name": "wtc > p_burj_khalifa",
+    "count": 1
    },
    {
     "name": "at3 > dhcc",
@@ -3043,10 +3100,6 @@
    {
     "name": "stadium > adcb",
     "count": 1
-   },
-   {
-    "name": "p_dxb_airport_terminal_3 > p_al_jalila_children_s_specialty_hospital",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -3067,6 +3120,10 @@
     "count": 2
    },
    {
+    "name": "wtc",
+    "count": 1
+   },
+   {
     "name": "at3",
     "count": 1
    },
@@ -3085,15 +3142,15 @@
    {
     "name": "sobha",
     "count": 1
-   },
-   {
-    "name": "centrepoint",
-    "count": 1
    }
   ],
   "top_destinations": [
    {
     "name": "et",
+    "count": 2
+   },
+   {
+    "name": "p_burj_khalifa",
     "count": 2
    },
    {
@@ -3127,10 +3184,6 @@
    {
     "name": "p_almas_tower_dmcc_hq",
     "count": 1
-   },
-   {
-    "name": "p_burj_khalifa",
-    "count": 1
    }
   ]
  },
@@ -3138,7 +3191,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 51
+    "count": 53
    },
    {
     "name": "dubaimetro.fyi",
@@ -3150,7 +3203,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 5
+    "count": 6
    },
    {
     "name": "Google",
@@ -3192,11 +3245,11 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 100
+    "count": 101
    },
    {
     "name": "(direct or unknown)",
-    "count": 5
+    "count": 6
    },
    {
     "name": "Yahoo",
@@ -3545,6 +3598,12 @@
     "count": 2
    }
   ],
+  "/palm-monorail": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/destinations/creek-park": [
    {
     "name": "Google",
@@ -3628,19 +3687,13 @@
     "name": "Google",
     "count": 1
    }
-  ],
-  "/stations/dmcc": [
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 51
+    "count": 53
    },
    {
     "path": "/map",
@@ -3668,7 +3721,7 @@
    },
    {
     "path": "/nearest-station",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
@@ -3718,7 +3771,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/ru.html",
@@ -3743,16 +3796,12 @@
    {
     "path": "/stations/national-paints",
     "count": 1
-   },
-   {
-    "path": "/stations/dmcc",
-    "count": 1
    }
   ],
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 100
+    "count": 101
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -3919,6 +3968,10 @@
     "count": 1
    },
    {
+    "path": "/palm-monorail",
+    "count": 1
+   },
+   {
     "path": "/destinations/creek-park",
     "count": 1
    },
@@ -4062,18 +4115,18 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 266,
+   "count": 268,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 85,
+   "count": 90,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 14,
+   "count": 15,
    "ref_scheme": "c"
   },
   {
@@ -4105,7 +4158,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 589
+   "count": 597
+  },
+  {
+   "id": "deu",
+   "name": "German",
+   "count": 8
   },
   {
    "id": "rus",
@@ -4133,11 +4191,6 @@
    "count": 4
   },
   {
-   "id": "deu",
-   "name": "German",
-   "count": 3
-  },
-  {
    "id": "ron",
    "name": "Romanian",
    "count": 2
@@ -4152,7 +4205,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 526
+   "count": 534
   },
   {
    "id": "US",
@@ -4168,6 +4221,11 @@
    "id": "HK",
    "name": "Hong Kong",
    "count": 13
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "count": 5
   },
   {
    "id": "NL",
@@ -4284,7 +4342,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 519
+   "count": 527
   },
   {
    "id": "tablet",
@@ -4294,7 +4352,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 69
+   "count": 74
   },
   {
    "id": "desktophd",
@@ -4311,12 +4369,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 368
+   "count": 379
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 254
+   "count": 256
   },
   {
    "id": "Firefox",
@@ -4328,17 +4386,17 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 267
+   "count": 273
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 248
+   "count": 250
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 67
+   "count": 72
   },
   {
    "id": "Linux",
