@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-30T02:59:00Z",
+ "generated": "2026-11-30T09:57:41Z",
  "start": "2025-11-30",
  "end": "2026-12-01",
  "total": {
-  "total": 1081,
+  "total": 1087,
   "total_events": 429,
-  "total_utc": 1081,
+  "total_utc": 1087,
   "stats": [
    {
     "day": "2025-11-30",
@@ -10124,7 +10124,7 @@
     ],
     "daily": 12,
     "weekly": 122,
-    "monthly": 626
+    "monthly": 632
    },
    {
     "day": "2026-11-02",
@@ -10968,7 +10968,7 @@
      1
     ],
     "daily": 23,
-    "weekly": 23
+    "weekly": 29
    },
    {
     "day": "2026-11-30",
@@ -10980,12 +10980,12 @@
      0,
      0,
      0,
+     1,
+     0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     4,
      0,
      0,
      0,
@@ -10998,7 +10998,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 6
    },
    {
     "day": "2026-12-01",
@@ -11398,18 +11398,34 @@
    }
   },
   {
+   "path": "/destinations/al-jalila-children-s-specialty-hospital",
+   "path_id": 117749447,
+   "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-02": 1,
+    "2026-11-07": 1,
+    "2026-11-16": 1,
+    "2026-11-18": 1,
+    "2026-11-29": 1,
+    "2026-11-30": 2
+   }
+  },
+  {
    "path": "/destinations/pakistan-consulate-dubai",
    "path_id": 112004545,
    "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
    "event": false,
-   "count": 6,
+   "count": 7,
    "daily": {
     "2026-10-14": 1,
     "2026-11-05": 1,
     "2026-11-07": 1,
     "2026-11-10": 1,
     "2026-11-25": 1,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-30": 1
    }
   },
   {
@@ -11476,20 +11492,6 @@
     "2026-11-08": 1,
     "2026-11-12": 2,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/destinations/al-jalila-children-s-specialty-hospital",
-   "path_id": 117749447,
-   "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-02": 1,
-    "2026-11-07": 1,
-    "2026-11-16": 1,
-    "2026-11-18": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -11869,6 +11871,18 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-28": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/destinations/american-university-in-dubai",
    "path_id": 116983456,
    "title": "American University in Dubai Metro Station: Al Fardan Exchange, 5 min walk",
@@ -12174,17 +12188,6 @@
    }
   },
   {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-28": 1
-   }
-  },
-  {
    "path": "/destinations/al-barsha-pond-park",
    "path_id": 118207314,
    "title": "Al Barsha Pond Park Metro Station: InsuranceMarket (Red Line)",
@@ -12455,6 +12458,26 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/destinations/safa-park",
+   "path_id": 129976080,
+   "title": "Safa Park Metro Station: Business Bay (Red Line), 24 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/destinations/mall-of-the-emirates",
+   "path_id": 129900225,
+   "title": "Mall of the Emirates Metro Station: Mall of the Emirates, 3 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-30": 1
    }
   },
   {
@@ -14670,9 +14693,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 652,
+  "visits": 658,
   "events_total": 429,
-  "goatcounter_total_with_events": 1081,
+  "goatcounter_total_with_events": 1087,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -14732,7 +14755,8 @@
    "2026-11-26": 11,
    "2026-11-27": 9,
    "2026-11-28": 14,
-   "2026-11-29": 16
+   "2026-11-29": 16,
+   "2026-11-30": 6
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15145,10 +15169,24 @@
     "count": 7
    }
   ],
+  "/destinations/al-jalila-children-s-specialty-hospital": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
-    "count": 6
+    "count": 7
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -15186,20 +15224,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/al-jalila-children-s-specialty-hospital": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ],
@@ -15387,6 +15411,12 @@
     "count": 1
    }
   ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/american-university-in-dubai": [
    {
     "name": "Google",
@@ -15499,12 +15529,6 @@
     "count": 1
    }
   ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
   "/destinations/al-barsha-pond-park": [
    {
     "name": "Google",
@@ -15543,6 +15567,18 @@
     "count": 2
    }
   ],
+  "/destinations/safa-park": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
+  "/destinations/mall-of-the-emirates": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/palm-monorail": [
    {
     "name": "Google",
@@ -15564,18 +15600,6 @@
   "/stations/danube": [
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/al-ghubaiba-bus-station": [
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
-  "/destinations/al-sabkha-abra-station": [
-   {
-    "name": "Yahoo",
     "count": 1
    }
   ]
@@ -15627,11 +15651,11 @@
     "count": 2
    },
    {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 1
    },
    {
-    "path": "/destinations/al-jalila-children-s-specialty-hospital",
+    "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
@@ -15806,7 +15830,11 @@
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
-    "count": 6
+    "count": 7
+   },
+   {
+    "path": "/destinations/al-jalila-children-s-specialty-hospital",
+    "count": 5
    },
    {
     "path": "/destinations/wafi-city",
@@ -15853,10 +15881,6 @@
     "count": 3
    },
    {
-    "path": "/destinations/al-jalila-children-s-specialty-hospital",
-    "count": 3
-   },
-   {
     "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 3
    },
@@ -15870,6 +15894,10 @@
    },
    {
     "path": "/destinations/us-consulate-dubai",
+    "count": 3
+   },
+   {
+    "path": "/destinations/jebel-ali-free-zone",
     "count": 3
    },
    {
@@ -15913,10 +15941,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/jebel-ali-free-zone",
-    "count": 2
-   },
-   {
     "path": "/destinations/al-barsha-pond-park",
     "count": 2
    },
@@ -15953,6 +15977,14 @@
     "count": 1
    },
    {
+    "path": "/destinations/safa-park",
+    "count": 1
+   },
+   {
+    "path": "/destinations/mall-of-the-emirates",
+    "count": 1
+   },
+   {
     "path": "/palm-monorail",
     "count": 1
    },
@@ -15962,10 +15994,6 @@
    },
    {
     "path": "/destinations/zabeel-park",
-    "count": 1
-   },
-   {
-    "path": "/destinations/al-ghubaiba-bus-station",
     "count": 1
    }
   ],
@@ -16016,10 +16044,6 @@
    },
    {
     "path": "/stations",
-    "count": 1
-   },
-   {
-    "path": "/destinations/al-sabkha-abra-station",
     "count": 1
    }
   ],
@@ -16143,7 +16167,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 333,
+   "count": 339,
    "ref_scheme": "g"
   },
   {
@@ -16211,7 +16235,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1005
+   "count": 1011
   },
   {
    "id": "rus",
@@ -16268,7 +16292,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 866
+   "count": 871
   },
   {
    "id": "US",
@@ -16278,7 +16302,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 26
+   "count": 27
   },
   {
    "id": "HK",
@@ -16465,7 +16489,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 789
+   "count": 794
   },
   {
    "id": "tablet",
@@ -16475,7 +16499,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 218
+   "count": 219
   },
   {
    "id": "desktophd",
@@ -16492,12 +16516,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 661
+   "count": 662
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 414
+   "count": 419
   },
   {
    "id": "Firefox",
@@ -16513,7 +16537,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 404
+   "count": 409
   },
   {
    "id": "Android",
@@ -16523,7 +16547,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 162
+   "count": 163
   },
   {
    "id": "macOS",
