@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-30T09:57:41Z",
+ "generated": "2026-11-30T14:30:54Z",
  "start": "2025-11-30",
  "end": "2026-12-01",
  "total": {
-  "total": 1087,
-  "total_events": 429,
-  "total_utc": 1087,
+  "total": 1092,
+  "total_events": 430,
+  "total_utc": 1092,
   "stats": [
    {
     "day": "2025-11-30",
@@ -10124,7 +10124,7 @@
     ],
     "daily": 12,
     "weekly": 122,
-    "monthly": 632
+    "monthly": 637
    },
    {
     "day": "2026-11-02",
@@ -10968,7 +10968,7 @@
      1
     ],
     "daily": 23,
-    "weekly": 29
+    "weekly": 34
    },
    {
     "day": "2026-11-30",
@@ -10987,10 +10987,10 @@
      0,
      4,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
+     3,
      0,
      0,
      0,
@@ -10998,7 +10998,7 @@
      0,
      0
     ],
-    "daily": 6
+    "daily": 11
    },
    {
     "day": "2026-12-01",
@@ -11038,7 +11038,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 227,
+   "count": 228,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11090,7 +11090,8 @@
     "2026-11-25": 2,
     "2026-11-26": 1,
     "2026-11-28": 7,
-    "2026-11-29": 3
+    "2026-11-29": 3,
+    "2026-11-30": 1
    }
   },
   {
@@ -11098,7 +11099,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 111,
+   "count": 112,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11123,7 +11124,8 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-28": 3,
-    "2026-11-29": 5
+    "2026-11-29": 5,
+    "2026-11-30": 1
    }
   },
   {
@@ -11213,7 +11215,7 @@
    "path_id": 110313382,
    "title": "en",
    "event": true,
-   "count": 18,
+   "count": 19,
    "daily": {
     "2026-10-07": 1,
     "2026-10-08": 1,
@@ -11227,7 +11229,8 @@
     "2026-11-13": 1,
     "2026-11-14": 1,
     "2026-11-28": 2,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
    }
   },
   {
@@ -11337,6 +11340,23 @@
    }
   },
   {
+   "path": "/destinations/al-zahra-hospital-dubai",
+   "path_id": 111715857,
+   "title": "Al Zahra Hospital Dubai Metro Station: Dubai Internet City, 10 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-12": 1,
+    "2026-10-18": 1,
+    "2026-10-24": 1,
+    "2026-10-26": 2,
+    "2026-11-15": 1,
+    "2026-11-17": 1,
+    "2026-11-23": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/destinations/al-ghurair-centre",
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
@@ -11366,22 +11386,6 @@
     "2026-11-16": 2,
     "2026-11-19": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/destinations/al-zahra-hospital-dubai",
-   "path_id": 111715857,
-   "title": "Al Zahra Hospital Dubai Metro Station: Dubai Internet City, 10 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-12": 1,
-    "2026-10-18": 1,
-    "2026-10-24": 1,
-    "2026-10-26": 2,
-    "2026-11-15": 1,
-    "2026-11-17": 1,
-    "2026-11-23": 1
    }
   },
   {
@@ -12014,6 +12018,17 @@
    }
   },
   {
+   "path": "/palm-monorail",
+   "path_id": 129445581,
+   "title": "Palm Monorail: Is It Running? Stations and Fares",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -12478,16 +12493,6 @@
    "count": 1,
    "daily": {
     "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/palm-monorail",
-   "path_id": 129445581,
-   "title": "Palm Monorail: Is It Running? Stations and Fares",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-29": 1
    }
   },
   {
@@ -14693,9 +14698,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 658,
-  "events_total": 429,
-  "goatcounter_total_with_events": 1087,
+  "visits": 662,
+  "events_total": 430,
+  "goatcounter_total_with_events": 1092,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -14756,7 +14761,7 @@
    "2026-11-27": 9,
    "2026-11-28": 14,
    "2026-11-29": 16,
-   "2026-11-30": 6
+   "2026-11-30": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -14825,7 +14830,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 18,
+   "denied": 19,
    "ok": 47,
    "fail": 5,
    "far": 16,
@@ -14990,7 +14995,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 53
+    "count": 54
    },
    {
     "name": "dubaimetro.fyi",
@@ -15068,7 +15073,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 103
+    "count": 104
    },
    {
     "name": "(direct or unknown)",
@@ -15133,6 +15138,16 @@
     "count": 1
    }
   ],
+  "/destinations/al-zahra-hospital-dubai": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/al-ghurair-centre": [
    {
     "name": "Google",
@@ -15147,16 +15162,6 @@
    {
     "name": "Google",
     "count": 3
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/al-zahra-hospital-dubai": [
-   {
-    "name": "Google",
-    "count": 7
    },
    {
     "name": "chatgpt.com",
@@ -15459,6 +15464,12 @@
     "count": 1
    }
   ],
+  "/palm-monorail": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/destinations/dubai-ferry-al-ghubaiba-marine-station": [
    {
     "name": "Google",
@@ -15579,12 +15590,6 @@
     "count": 1
    }
   ],
-  "/palm-monorail": [
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
   "/destinations/creek-park": [
    {
     "name": "Google",
@@ -15698,7 +15703,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 53
+    "count": 54
    },
    {
     "path": "/map",
@@ -15759,11 +15764,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/gdrfa-immigration-al-jafiliya",
+    "path": "/destinations/al-zahra-hospital-dubai",
     "count": 1
    },
    {
-    "path": "/destinations/al-zahra-hospital-dubai",
+    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 1
    },
    {
@@ -15798,7 +15803,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 103
+    "count": 104
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -15821,12 +15826,12 @@
     "count": 10
    },
    {
-    "path": "/destinations/al-ghurair-centre",
+    "path": "/destinations/al-zahra-hospital-dubai",
     "count": 8
    },
    {
-    "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 7
+    "path": "/destinations/al-ghurair-centre",
+    "count": 8
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
@@ -15925,6 +15930,10 @@
     "count": 2
    },
    {
+    "path": "/palm-monorail",
+    "count": 2
+   },
+   {
     "path": "/destinations/dubai-media-city",
     "count": 2
    },
@@ -15982,10 +15991,6 @@
    },
    {
     "path": "/destinations/mall-of-the-emirates",
-    "count": 1
-   },
-   {
-    "path": "/palm-monorail",
     "count": 1
    },
    {
@@ -16167,7 +16172,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 339,
+   "count": 342,
    "ref_scheme": "g"
   },
   {
@@ -16235,7 +16240,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1011
+   "count": 1016
   },
   {
    "id": "rus",
@@ -16292,7 +16297,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 871
+   "count": 876
   },
   {
    "id": "US",
@@ -16489,7 +16494,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 794
+   "count": 799
   },
   {
    "id": "tablet",
@@ -16516,12 +16521,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 662
+   "count": 663
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 419
+   "count": 423
   },
   {
    "id": "Firefox",
@@ -16537,12 +16542,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 409
+   "count": 413
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 386
+   "count": 387
   },
   {
    "id": "Windows",
