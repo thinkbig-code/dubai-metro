@@ -1,45 +1,13 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-11-29T20:56:01Z",
- "start": "2026-10-30",
- "end": "2026-11-30",
+ "generated": "2026-11-30T02:57:47Z",
+ "start": "2026-10-31",
+ "end": "2026-12-01",
  "total": {
-  "total": 640,
+  "total": 637,
   "total_events": 197,
-  "total_utc": 639,
+  "total_utc": 636,
   "stats": [
-   {
-    "day": "2026-10-30",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 3,
-    "weekly": 85,
-    "monthly": 14
-   },
    {
     "day": "2026-10-31",
     "hourly": [
@@ -68,7 +36,9 @@
      1,
      0
     ],
-    "daily": 11
+    "daily": 11,
+    "weekly": 101,
+    "monthly": 11
    },
    {
     "day": "2026-11-01",
@@ -249,8 +219,7 @@
      0,
      0
     ],
-    "daily": 19,
-    "weekly": 229
+    "daily": 19
    },
    {
     "day": "2026-11-07",
@@ -280,7 +249,8 @@
      6,
      0
     ],
-    "daily": 32
+    "daily": 32,
+    "weekly": 267
    },
    {
     "day": "2026-11-08",
@@ -460,8 +430,7 @@
      0,
      0
     ],
-    "daily": 57,
-    "weekly": 155
+    "daily": 57
    },
    {
     "day": "2026-11-14",
@@ -491,7 +460,8 @@
      0,
      1
     ],
-    "daily": 55
+    "daily": 55,
+    "weekly": 117
    },
    {
     "day": "2026-11-15",
@@ -671,8 +641,7 @@
      0,
      0
     ],
-    "daily": 19,
-    "weekly": 107
+    "daily": 19
    },
    {
     "day": "2026-11-21",
@@ -702,7 +671,8 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 7,
+    "weekly": 97
    },
    {
     "day": "2026-11-22",
@@ -882,8 +852,7 @@
      1,
      0
     ],
-    "daily": 9,
-    "weekly": 64
+    "daily": 9
    },
    {
     "day": "2026-11-28",
@@ -913,7 +882,8 @@
      1,
      0
     ],
-    "daily": 32
+    "daily": 32,
+    "weekly": 55
    },
    {
     "day": "2026-11-29",
@@ -947,6 +917,36 @@
    },
    {
     "day": "2026-11-30",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   },
+   {
+    "day": "2026-12-01",
     "hourly": [
      0,
      0,
@@ -1080,9 +1080,8 @@
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 19,
+   "count": 17,
    "daily": {
-    "2026-10-30": 2,
     "2026-10-31": 1,
     "2026-11-01": 2,
     "2026-11-02": 1,
@@ -1308,18 +1307,6 @@
    }
   },
   {
-   "path": "/destinations/wafi-city",
-   "path_id": 116627826,
-   "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-30": 1,
-    "2026-11-10": 2,
-    "2026-11-11": 2
-   }
-  },
-  {
    "path": "/destinations/pakistan-consulate-dubai",
    "path_id": 112004545,
    "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
@@ -1366,6 +1353,17 @@
    "daily": {
     "2026-11-05": 1,
     "2026-11-16": 3
+   }
+  },
+  {
+   "path": "/destinations/wafi-city",
+   "path_id": 116627826,
+   "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-10": 2,
+    "2026-11-11": 2
    }
   },
   {
@@ -2955,11 +2953,10 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 443,
+  "visits": 440,
   "events_total": 197,
-  "goatcounter_total_with_events": 640,
+  "goatcounter_total_with_events": 637,
   "page_loads_by_day": {
-   "2026-10-30": 3,
    "2026-10-31": 8,
    "2026-11-01": 6,
    "2026-11-02": 12,
@@ -3266,7 +3263,7 @@
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
-    "count": 18
+    "count": 16
    },
    {
     "name": "(direct or unknown)",
@@ -3347,12 +3344,6 @@
     "count": 1
    }
   ],
-  "/destinations/wafi-city": [
-   {
-    "name": "Google",
-    "count": 5
-   }
-  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
@@ -3381,6 +3372,12 @@
    {
     "name": "Google",
     "count": 1
+   }
+  ],
+  "/destinations/wafi-city": [
+   {
+    "name": "Google",
+    "count": 4
    }
   ],
   "/destinations/jw-marriott-marquis-dubai": [
@@ -3808,7 +3805,7 @@
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 18
+    "count": 16
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -3831,15 +3828,15 @@
     "count": 8
    },
    {
-    "path": "/destinations/wafi-city",
-    "count": 5
-   },
-   {
     "path": "/destinations/pakistan-consulate-dubai",
     "count": 5
    },
    {
     "path": "/destinations/international-modern-hospital",
+    "count": 4
+   },
+   {
+    "path": "/destinations/wafi-city",
     "count": 4
    },
    {
@@ -4118,7 +4115,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 272,
+   "count": 269,
    "ref_scheme": "g"
   },
   {
@@ -4161,7 +4158,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 601
+   "count": 599
   },
   {
    "id": "deu",
@@ -4171,7 +4168,7 @@
   {
    "id": "rus",
    "name": "Russian",
-   "count": 8
+   "count": 7
   },
   {
    "id": "zho",
@@ -4208,7 +4205,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 538
+   "count": 535
   },
   {
    "id": "US",
@@ -4345,7 +4342,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 531
+   "count": 529
   },
   {
    "id": "tablet",
@@ -4355,7 +4352,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 74
+   "count": 73
   },
   {
    "id": "desktophd",
@@ -4372,12 +4369,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 382
+   "count": 380
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 257
+   "count": 256
   },
   {
    "id": "Firefox",
@@ -4389,17 +4386,17 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 276
+   "count": 275
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 251
+   "count": 250
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 72
+   "count": 71
   },
   {
    "id": "Linux",
