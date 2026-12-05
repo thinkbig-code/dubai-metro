@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-05T11:12:14Z",
+ "generated": "2026-12-05T19:30:39Z",
  "start": "2026-11-05",
  "end": "2026-12-06",
  "total": {
-  "total": 678,
+  "total": 683,
   "total_events": 195,
-  "total_utc": 677,
+  "total_utc": 682,
   "stats": [
    {
     "day": "2026-11-05",
@@ -822,7 +822,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 92
+    "monthly": 97
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 25,
-    "weekly": 48
+    "weekly": 53
    },
    {
     "day": "2026-12-04",
@@ -933,17 +933,17 @@
      0,
      0,
      0,
+     1,
+     1,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     1,
      0,
      0
     ],
-    "daily": 5
+    "daily": 10
    },
    {
     "day": "2026-12-06",
@@ -1233,14 +1233,30 @@
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
    "event": false,
-   "count": 7,
+   "count": 8,
    "daily": {
     "2026-11-08": 1,
     "2026-11-14": 1,
     "2026-11-16": 1,
     "2026-11-23": 1,
     "2026-11-24": 2,
-    "2026-11-25": 1
+    "2026-11-25": 1,
+    "2026-12-05": 1
+   }
+  },
+  {
+   "path": "/destinations/st-mary-s-catholic-church",
+   "path_id": 111037420,
+   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-11-23": 2,
+    "2026-11-24": 1,
+    "2026-12-01": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1284,20 +1300,6 @@
     "2026-11-25": 1,
     "2026-11-27": 1,
     "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/destinations/st-mary-s-catholic-church",
-   "path_id": 111037420,
-   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-22": 1,
-    "2026-11-23": 2,
-    "2026-11-24": 1,
-    "2026-12-01": 1,
-    "2026-12-04": 1
    }
   },
   {
@@ -1351,6 +1353,19 @@
     "2026-11-23": 1,
     "2026-11-30": 1,
     "2026-12-03": 1
+   }
+  },
+  {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1527,15 +1542,15 @@
    }
   },
   {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "path": "/stations/al-ghubaiba",
+   "path_id": 130646383,
+   "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
    "event": false,
    "count": 3,
    "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1548,6 +1563,18 @@
     "2026-11-25": 1,
     "2026-11-28": 1,
     "2026-12-02": 1
+   }
+  },
+  {
+   "path": "/destinations/ain-dubai",
+   "path_id": 123148536,
+   "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-17": 1,
+    "2026-11-27": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1691,17 +1718,6 @@
    }
   },
   {
-   "path": "/stations/al-ghubaiba",
-   "path_id": 130646383,
-   "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-03": 1
-   }
-  },
-  {
    "path": "/destinations/safa-park",
    "path_id": 129976080,
    "title": "Safa Park Metro Station: Business Bay (Red Line), 24 min walk",
@@ -1743,17 +1759,6 @@
    "daily": {
     "2026-11-21": 1,
     "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/destinations/ain-dubai",
-   "path_id": 123148536,
-   "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-17": 1,
-    "2026-11-27": 1
    }
   },
   {
@@ -3008,9 +3013,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 483,
+  "visits": 488,
   "events_total": 195,
-  "goatcounter_total_with_events": 678,
+  "goatcounter_total_with_events": 683,
   "page_loads_by_day": {
    "2026-11-05": 10,
    "2026-11-06": 14,
@@ -3042,7 +3047,7 @@
    "2026-12-02": 22,
    "2026-12-03": 19,
    "2026-12-04": 15,
-   "2026-12-05": 4
+   "2026-12-05": 9
   },
   "visitor_days_by_day": {
    "2026-11-05": 1,
@@ -3370,7 +3375,17 @@
   "/destinations/al-ghurair-centre": [
    {
     "name": "Google",
-    "count": 7
+    "count": 8
+   }
+  ],
+  "/destinations/st-mary-s-catholic-church": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
    }
   ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
@@ -3399,16 +3414,6 @@
     "count": 6
    }
   ],
-  "/destinations/st-mary-s-catholic-church": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   }
-  ],
   "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
@@ -3429,6 +3434,12 @@
    {
     "name": "Google",
     "count": 5
+   }
+  ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 4
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -3497,10 +3508,20 @@
     "count": 2
    }
   ],
-  "/destinations/creek-park": [
+  "/stations/al-ghubaiba": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
+  "/destinations/ain-dubai": [
    {
     "name": "Google",
-    "count": 3
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/de.html": [
@@ -3571,12 +3592,6 @@
     "count": 1
    }
   ],
-  "/stations/al-ghubaiba": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   }
-  ],
   "/destinations/safa-park": [
    {
     "name": "Google",
@@ -3603,16 +3618,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/ain-dubai": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
    }
   ],
   "/stations/insurancemarket": [
@@ -3784,11 +3789,15 @@
    },
    {
     "path": "/destinations/al-ghurair-centre",
-    "count": 7
+    "count": 8
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
     "count": 6
+   },
+   {
+    "path": "/destinations/st-mary-s-catholic-church",
+    "count": 5
    },
    {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
@@ -3803,11 +3812,11 @@
     "count": 5
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
+    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 4
    },
    {
-    "path": "/destinations/jw-marriott-marquis-dubai",
+    "path": "/destinations/creek-park",
     "count": 4
    },
    {
@@ -3843,10 +3852,6 @@
     "count": 3
    },
    {
-    "path": "/destinations/creek-park",
-    "count": 3
-   },
-   {
     "path": "/destinations/knowledge-park",
     "count": 3
    },
@@ -3864,6 +3869,10 @@
    },
    {
     "path": "/ru.html",
+    "count": 2
+   },
+   {
+    "path": "/destinations/ain-dubai",
     "count": 2
    },
    {
@@ -3920,10 +3929,6 @@
    },
    {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/ain-dubai",
     "count": 1
    },
    {
@@ -3985,15 +3990,15 @@
     "count": 3
    },
    {
+    "path": "/stations/al-ghubaiba",
+    "count": 3
+   },
+   {
     "path": "/destinations/st-mary-s-catholic-church",
     "count": 2
    },
    {
     "path": "/destinations/american-hospital-dubai",
-    "count": 2
-   },
-   {
-    "path": "/stations/al-ghubaiba",
     "count": 2
    },
    {
@@ -4009,15 +4014,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/ain-dubai",
+    "count": 1
+   },
+   {
     "path": "/zh.html",
     "count": 1
    },
    {
     "path": "/destinations/coca-cola-arena",
-    "count": 1
-   },
-   {
-    "path": "/destinations/ain-dubai",
     "count": 1
    }
   ],
@@ -4200,12 +4205,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 301,
+   "count": 305,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 84,
+   "count": 85,
    "ref_scheme": "o"
   },
   {
@@ -4243,7 +4248,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 637
+   "count": 642
   },
   {
    "id": "deu",
@@ -4285,12 +4290,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 570
+   "count": 574
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 30
+   "count": 31
   },
   {
    "id": "IN",
@@ -4422,12 +4427,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 565
+   "count": 569
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 21
+   "count": 22
   },
   {
    "id": "desktop",
@@ -4449,12 +4454,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 389
+   "count": 391
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 286
+   "count": 289
   },
   {
    "id": "Firefox",
@@ -4464,14 +4469,14 @@
  ],
  "systems": [
   {
-   "id": "Android",
-   "name": "Android",
-   "count": 281
-  },
-  {
    "id": "iOS",
    "name": "iOS",
-   "count": 280
+   "count": 283
+  },
+  {
+   "id": "Android",
+   "name": "Android",
+   "count": 282
   },
   {
    "id": "Windows",
@@ -4481,7 +4486,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 34
+   "count": 35
   },
   {
    "id": "macOS",
