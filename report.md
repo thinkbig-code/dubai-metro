@@ -1,72 +1,72 @@
 # Search opportunities: dubaimetro.fyi
 
-Updated 2026-12-04. Search data 2026-11-06 to 2026-12-04 (about 2 days behind). Index statuses checked up to 2026-12-04.
+Updated 2026-12-05. Search data 2026-11-07 to 2026-12-05 (about 2 days behind). Index statuses checked up to 2026-12-05.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
-| nearest metro station | 8066 | 11 | 6.7 | /nearest-station/ |
-| nearest metro station to me | 3096 | 11 | 5.4 | /nearest-station/ |
-| near metro station to me | 2529 | 28 | 5.3 | /nearest-station/ |
-| near me metro station | 1165 | 3 | 7.3 | /nearest-station/ |
-| metro station near me | 1130 | 5 | 8.8 | /nearest-station/ |
-| metro near me | 864 | 4 | 8.9 | /nearest-station/ |
-| nearest metro station near me | 452 | 1 | 6.7 | /nearest-station/ |
-| nearby metro station | 364 | 2 | 8.8 | /nearest-station/ |
-| nearest metro | 384 | 3 | 8.4 | /nearest-station/ |
-| metro near me now | 251 | 1 | 7.4 | /nearest-station/ |
-| which metro station is near to me | 268 | 2 | 6.8 | /nearest-station/ |
-| closest metro station to me | 227 | 1 | 6.5 | /nearest-station/ |
-| closest metro station near me | 171 | 0 | 8.8 | /nearest-station/ |
-| meena bazaar metro station | 87 | 1 | 4.5 | /destinations/meena-bazaar/ |
-| al ghubaiba bus station | 165 | 0 | 10.4 | /destinations/al-ghubaiba-bus-station/ |
+| nearest metro station | 8180 | 10 | 6.7 | /nearest-station/ |
+| nearest metro station to me | 3111 | 11 | 5.4 | /nearest-station/ |
+| near metro station to me | 2543 | 27 | 5.3 | /nearest-station/ |
+| near me metro station | 1193 | 3 | 7.4 | /nearest-station/ |
+| metro station near me | 1124 | 5 | 8.9 | /nearest-station/ |
+| metro near me | 876 | 4 | 9.0 | /nearest-station/ |
+| nearest metro station near me | 450 | 1 | 6.9 | /nearest-station/ |
+| nearest metro | 404 | 3 | 8.5 | /nearest-station/ |
+| nearby metro station | 359 | 2 | 8.9 | /nearest-station/ |
+| which metro station is near to me | 281 | 2 | 6.9 | /nearest-station/ |
+| metro near me now | 241 | 1 | 7.4 | /nearest-station/ |
+| al ghubaiba bus station | 206 | 0 | 10.3 | /destinations/al-ghubaiba-bus-station/ |
+| closest metro station to me | 228 | 1 | 6.5 | /nearest-station/ |
+| closest metro station near me | 169 | 0 | 8.8 | /nearest-station/ |
+| meena bazaar metro station | 82 | 1 | 4.5 | /destinations/meena-bazaar/ |
 | metro station near me now | 195 | 2 | 6.9 | /nearest-station/ |
-| al yalayis station etihad rail nearest metro station | 63 | 3 | 3.4 | /destinations/etihad-rail-dubai/ |
-| closest metro station | 110 | 0 | 8.6 | /nearest-station/ |
+| closest metro station | 118 | 0 | 8.8 | /nearest-station/ |
 | future museum metro station | 141 | 1 | 8.6 | /destinations/museum-of-the-future/ |
+| al yalayis station etihad rail nearest metro station | 61 | 3 | 3.4 | /destinations/etihad-rail-dubai/ |
 | al qiyadah police station dubai | 103 | 0 | 8.9 | /destinations/dubai-police-general-headquarters/ |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| al qiyadah metro station | 172 | 14.9 | /stations/al-qiyadah/ |
-| deira metro station | 149 | 11.1 | /stations/city-centre-deira/ |
-| dewa head office | 114 | 12.1 | /destinations/dewa-head-office/ |
-| dubai festival city metro station | 90 | 11.2 | /destinations/dubai-festival-city-mall/ |
-| jafiliya metro station | 79 | 13.5 | / |
-| al jafiliya metro station | 68 | 13.2 | /destinations/gdrfa-immigration-al-jafiliya/ |
+| al qiyadah metro station | 173 | 15.4 | /stations/al-qiyadah/ |
+| deira metro station | 135 | 11.1 | /stations/city-centre-deira/ |
+| dewa head office | 115 | 12.1 | /destinations/dewa-head-office/ |
+| dubai festival city metro station | 100 | 11.1 | /destinations/dubai-festival-city-mall/ |
+| ghubaiba bus station | 78 | 12.1 | /destinations/al-ghubaiba-bus-station/ |
+| al jafiliya metro station | 73 | 13.0 | /destinations/gdrfa-immigration-al-jafiliya/ |
 | dubai municipality head office | 62 | 10.6 | /destinations/dubai-municipality-head-office/ |
-| festival city metro station | 56 | 11.8 | /destinations/dubai-festival-city-mall/ |
-| ghubaiba bus station | 49 | 13.0 | /destinations/al-ghubaiba-bus-station/ |
-| dubai festival city nearest metro station | 40 | 14.2 | /destinations/dubai-festival-city-mall/ |
+| festival city metro station | 56 | 11.9 | /destinations/dubai-festival-city-mall/ |
+| emirates mall metro station | 51 | 13.2 | /stations/mall-of-the-emirates/ |
 | gdrfa jafiliya | 40 | 10.9 | /destinations/gdrfa-immigration-al-jafiliya/ |
+| dubai festival city nearest metro station | 39 | 14.3 | /destinations/dubai-festival-city-mall/ |
 | al fahidi metro station | 35 | 17.2 | /destinations/al-fahidi/ |
-| city centre deira metro station | 31 | 15.5 | /stations/city-centre-deira/ |
-| creek harbour metro station | 30 | 13.5 | /destinations/dubai-creek-harbour/ |
-| al ghubaiba marine station | 28 | 11.5 | /destinations/dubai-ferry-al-ghubaiba-marine-station/ |
+| city center deira metro | 32 | 17.1 | /destinations/city-centre-deira/ |
+| city centre deira metro station | 30 | 15.6 | /stations/city-centre-deira/ |
+| creek harbour metro station | 30 | 13.3 | /destinations/dubai-creek-harbour/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| /destinations/al-seef/ | 742 | 9.5 |
-| /stations/city-centre-deira/ | 558 | 16.1 |
-| /map/ | 492 | 37.9 |
-| /stations/oud-metha/ | 488 | 12.1 |
-| /destinations/dubai-creek-harbour/ | 451 | 17.7 |
-| /destinations/dewa-head-office/ | 353 | 10.0 |
-| /destinations/dubai-marina/ | 344 | 15.5 |
-| /destinations/saudi-german-hospital-dubai/ | 341 | 5.7 |
-| /destinations/alserkal-avenue/ | 325 | 6.8 |
-| /destinations/ibn-battuta-mall/ | 274 | 16.5 |
-| /destinations/dubai-municipality-head-office/ | 258 | 9.3 |
-| /destinations/palm-jumeirah-mall/ | 251 | 14.3 |
-| /destinations/al-sabkha-abra-station/ | 243 | 7.9 |
-| /destinations/almas-tower/ | 208 | 10.8 |
-| /destinations/al-fahidi/ | 200 | 11.6 |
+| /destinations/al-seef/ | 746 | 9.5 |
+| /destinations/reef-mall/ | 701 | 7.3 |
+| /map/ | 565 | 43.3 |
+| /stations/city-centre-deira/ | 560 | 17.2 |
+| /stations/oud-metha/ | 515 | 11.9 |
+| /stations/al-qiyadah/ | 473 | 13.9 |
+| /destinations/dubai-creek-harbour/ | 462 | 18.1 |
+| /destinations/dewa-head-office/ | 359 | 10.0 |
+| /destinations/dubai-marina/ | 345 | 18.5 |
+| /destinations/saudi-german-hospital-dubai/ | 344 | 5.7 |
+| /destinations/alserkal-avenue/ | 332 | 6.8 |
+| /destinations/ibn-battuta-mall/ | 296 | 18.1 |
+| /destinations/palm-jumeirah-mall/ | 258 | 15.3 |
+| /destinations/dubai-municipality-head-office/ | 257 | 9.5 |
+| /destinations/al-sabkha-abra-station/ | 236 | 7.9 |
 
 ## 4. Index
 
@@ -88,15 +88,15 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://dubaimetro.fyi/stations/ibn-battuta/
-https://dubaimetro.fyi/stations/insurancemarket/
-https://dubaimetro.fyi/stations/jumeirah-beach-residence-1/
-https://dubaimetro.fyi/stations/jumeirah-beach-residence-2/
+https://dubaimetro.fyi/stations/jumeirah-golf-estates/
+https://dubaimetro.fyi/stations/jumeirah-lakes-towers/
+https://dubaimetro.fyi/stations/knowledge-village/
+https://dubaimetro.fyi/stations/life-pharmacy/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 26839 | 126 |
-| Arabic (top queries) | 44 | 2 |
+| English (top queries) | 27126 | 121 |
+| Arabic (top queries) | 46 | 2 |

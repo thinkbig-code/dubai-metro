@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-05T02:40:31Z",
+ "generated": "2026-12-05T09:11:28Z",
  "start": "2026-11-05",
  "end": "2026-12-06",
  "total": {
-  "total": 673,
-  "total_events": 194,
-  "total_utc": 672,
+  "total": 678,
+  "total_events": 195,
+  "total_utc": 677,
   "stats": [
    {
     "day": "2026-11-05",
@@ -822,7 +822,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 87
+    "monthly": 92
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 25,
-    "weekly": 43
+    "weekly": 48
    },
    {
     "day": "2026-12-04",
@@ -924,12 +924,12 @@
      0,
      0,
      0,
+     1,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 5
    },
    {
     "day": "2026-12-06",
@@ -983,7 +983,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 119,
+   "count": 120,
    "daily": {
     "2026-11-05": 1,
     "2026-11-06": 3,
@@ -1009,7 +1009,8 @@
     "2026-12-01": 1,
     "2026-12-02": 6,
     "2026-12-03": 4,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1017,7 +1018,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 119,
+   "count": 120,
    "daily": {
     "2026-11-05": 2,
     "2026-11-06": 2,
@@ -1045,7 +1046,8 @@
     "2026-12-01": 2,
     "2026-12-02": 3,
     "2026-12-03": 4,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -1053,7 +1055,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 31,
+   "count": 32,
    "daily": {
     "2026-11-06": 1,
     "2026-11-07": 1,
@@ -1074,7 +1076,8 @@
     "2026-11-30": 3,
     "2026-12-02": 2,
     "2026-12-03": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-05": 1
    }
   },
   {
@@ -1140,6 +1143,22 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1
+   }
+  },
+  {
    "path": "visit/return/-",
    "path_id": 110878762,
    "title": "en",
@@ -1170,21 +1189,6 @@
     "2026-11-26": 2,
     "2026-11-27": 1,
     "2026-12-03": 2,
-    "2026-12-04": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
     "2026-12-04": 1
    }
   },
@@ -2842,6 +2846,16 @@
    }
   },
   {
+   "path": "/destinations/almas-tower",
+   "path_id": 116363768,
+   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-05": 1
+   }
+  },
+  {
    "path": "/destinations/al-khaleej-centre",
    "path_id": 115737347,
    "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
@@ -2994,9 +3008,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 479,
-  "events_total": 194,
-  "goatcounter_total_with_events": 673,
+  "visits": 483,
+  "events_total": 195,
+  "goatcounter_total_with_events": 678,
   "page_loads_by_day": {
    "2026-11-05": 10,
    "2026-11-06": 14,
@@ -3027,7 +3041,8 @@
    "2026-12-01": 14,
    "2026-12-02": 22,
    "2026-12-03": 19,
-   "2026-12-04": 15
+   "2026-12-04": 15,
+   "2026-12-05": 4
   },
   "visitor_days_by_day": {
    "2026-11-05": 1,
@@ -3052,14 +3067,15 @@
    "2026-11-30": 3,
    "2026-12-02": 2,
    "2026-12-03": 1,
-   "2026-12-04": 2
+   "2026-12-04": 2,
+   "2026-12-05": 1
   },
-  "visitor_days": 42,
-  "return_rate": 0.262,
+  "visitor_days": 43,
+  "return_rate": 0.256,
   "routes": 19,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.31,
+  "routes_per_visitor_day": 0.3,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.0,
@@ -3072,7 +3088,7 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 31,
+   "new": 32,
    "return": 11
   },
   "top_routes": [
@@ -3230,7 +3246,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 6
+    "count": 7
    },
    {
     "name": "Yahoo",
@@ -3256,7 +3272,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 12
+    "count": 13
    },
    {
     "name": "chatgpt.com",
@@ -3327,15 +3343,15 @@
     "count": 1
    }
   ],
-  "/stations/equiti": [
-   {
-    "name": "(direct or unknown)",
-    "count": 10
-   }
-  ],
   "/destinations/times-square-center": [
    {
     "name": "Google",
+    "count": 11
+   }
+  ],
+  "/stations/equiti": [
+   {
+    "name": "(direct or unknown)",
     "count": 10
    }
   ],
@@ -3756,7 +3772,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 10
+    "count": 11
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -3950,7 +3966,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 12
+    "count": 13
    },
    {
     "path": "/stations/equiti",
@@ -3958,7 +3974,7 @@
    },
    {
     "path": "/nearest-station",
-    "count": 6
+    "count": 7
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
@@ -4184,12 +4200,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 299,
+   "count": 301,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 81,
+   "count": 84,
    "ref_scheme": "o"
   },
   {
@@ -4227,7 +4243,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 632
+   "count": 637
   },
   {
    "id": "deu",
@@ -4269,12 +4285,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 567
+   "count": 570
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 28
+   "count": 30
   },
   {
    "id": "IN",
@@ -4406,7 +4422,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 562
+   "count": 565
   },
   {
    "id": "tablet",
@@ -4416,7 +4432,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 83
+   "count": 85
   },
   {
    "id": "desktophd",
@@ -4433,12 +4449,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 385
+   "count": 389
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 285
+   "count": 286
   },
   {
    "id": "Firefox",
@@ -4450,17 +4466,17 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 279
+   "count": 281
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 279
+   "count": 280
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 68
+   "count": 70
   },
   {
    "id": "Linux",
