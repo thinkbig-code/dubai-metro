@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-06T01:15:52Z",
+ "generated": "2026-12-06T08:56:42Z",
  "start": "2026-11-06",
  "end": "2026-12-07",
  "total": {
-  "total": 671,
-  "total_events": 193,
-  "total_utc": 670,
+  "total": 679,
+  "total_events": 195,
+  "total_utc": 678,
   "stats": [
    {
     "day": "2026-11-06",
@@ -792,7 +792,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 97
+    "monthly": 105
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 18,
-    "weekly": 28
+    "weekly": 36
    },
    {
     "day": "2026-12-05",
@@ -926,11 +926,11 @@
      0,
      0,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     5,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 8
    },
    {
     "day": "2026-12-07",
@@ -983,7 +983,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 119,
+   "count": 121,
    "daily": {
     "2026-11-06": 3,
     "2026-11-07": 7,
@@ -1009,7 +1009,8 @@
     "2026-12-02": 6,
     "2026-12-03": 4,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 2
    }
   },
   {
@@ -1017,7 +1018,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 118,
+   "count": 119,
    "daily": {
     "2026-11-06": 2,
     "2026-11-07": 6,
@@ -1045,7 +1046,8 @@
     "2026-12-02": 3,
     "2026-12-03": 4,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -1083,7 +1085,7 @@
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 18,
+   "count": 19,
    "daily": {
     "2026-11-06": 1,
     "2026-11-09": 2,
@@ -1096,7 +1098,8 @@
     "2026-11-29": 1,
     "2026-12-01": 4,
     "2026-12-02": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -1104,7 +1107,7 @@
    "path_id": 110313382,
    "title": "en",
    "event": true,
-   "count": 17,
+   "count": 18,
    "daily": {
     "2026-11-07": 1,
     "2026-11-08": 1,
@@ -1117,7 +1120,8 @@
     "2026-11-29": 1,
     "2026-11-30": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -1157,6 +1161,25 @@
    }
   },
   {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 11,
+   "daily": {
+    "2026-11-07": 2,
+    "2026-11-09": 1,
+    "2026-11-12": 1,
+    "2026-11-13": 1,
+    "2026-11-16": 1,
+    "2026-11-17": 1,
+    "2026-11-18": 1,
+    "2026-11-24": 1,
+    "2026-11-26": 1,
+    "2026-12-06": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -1169,24 +1192,6 @@
     "2026-11-27": 1,
     "2026-12-03": 2,
     "2026-12-04": 1
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 10,
-   "daily": {
-    "2026-11-07": 2,
-    "2026-11-09": 1,
-    "2026-11-12": 1,
-    "2026-11-13": 1,
-    "2026-11-16": 1,
-    "2026-11-17": 1,
-    "2026-11-18": 1,
-    "2026-11-24": 1,
-    "2026-11-26": 1
    }
   },
   {
@@ -1245,14 +1250,15 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 7,
+   "count": 8,
    "daily": {
     "2026-11-22": 1,
     "2026-11-23": 2,
     "2026-11-24": 1,
     "2026-12-01": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -1858,6 +1864,17 @@
    "daily": {
     "2026-11-25": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/al-khaleej-centre",
+   "path_id": 115737347,
+   "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-09": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -2851,16 +2868,6 @@
    }
   },
   {
-   "path": "/destinations/al-khaleej-centre",
-   "path_id": 115737347,
-   "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-09": 1
-   }
-  },
-  {
    "path": "map_station_click/wtc/-",
    "path_id": 114803647,
    "title": "en|landing:destinations-st-mary-s-catholic-church|desktop",
@@ -2993,9 +3000,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 478,
-  "events_total": 193,
-  "goatcounter_total_with_events": 671,
+  "visits": 484,
+  "events_total": 195,
+  "goatcounter_total_with_events": 679,
   "page_loads_by_day": {
    "2026-11-06": 14,
    "2026-11-07": 21,
@@ -3026,7 +3033,8 @@
    "2026-12-02": 22,
    "2026-12-03": 19,
    "2026-12-04": 15,
-   "2026-12-05": 9
+   "2026-12-05": 9,
+   "2026-12-06": 6
   },
   "visitor_days_by_day": {
    "2026-11-06": 1,
@@ -3051,20 +3059,21 @@
    "2026-12-02": 2,
    "2026-12-03": 1,
    "2026-12-04": 2,
-   "2026-12-05": 1
+   "2026-12-05": 1,
+   "2026-12-06": 1
   },
-  "visitor_days": 42,
-  "return_rate": 0.238,
+  "visitor_days": 43,
+  "return_rate": 0.256,
   "routes": 19,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.31,
+  "routes_per_visitor_day": 0.3,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.0,
   "failed_searches": [],
   "nearest_station": {
-   "denied": 17,
+   "denied": 18,
    "ok": 43,
    "far": 19,
    "fail": 4,
@@ -3072,7 +3081,7 @@
   },
   "visitors_new_return": {
    "new": 32,
-   "return": 10
+   "return": 11
   },
   "top_routes": [
    {
@@ -3225,7 +3234,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 109
+    "count": 111
    },
    {
     "name": "(direct or unknown)",
@@ -3251,7 +3260,7 @@
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 31
+    "count": 32
    },
    {
     "name": "(direct or unknown)",
@@ -3305,7 +3314,7 @@
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
-    "count": 15
+    "count": 16
    },
    {
     "name": "Yahoo",
@@ -3359,7 +3368,7 @@
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 5
+    "count": 6
    },
    {
     "name": "(direct or unknown)",
@@ -3616,6 +3625,12 @@
     "count": 2
    }
   ],
+  "/destinations/al-khaleej-centre": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/stations": [
    {
     "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
@@ -3723,23 +3738,17 @@
     "name": "Google",
     "count": 1
    }
-  ],
-  "/destinations/al-sabkha-abra-station": [
-   {
-    "name": "Yahoo",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 109
+    "count": 111
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 15
+    "count": 16
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -3763,7 +3772,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
@@ -3875,6 +3884,10 @@
    },
    {
     "path": "/destinations/american-university-in-dubai",
+    "count": 2
+   },
+   {
+    "path": "/destinations/al-khaleej-centre",
     "count": 2
    },
    {
@@ -4004,10 +4017,6 @@
    {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
-   },
-   {
-    "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
    }
   ],
   "www.bing.com": [
@@ -4035,7 +4044,7 @@
   "dubaimetro.fyi": [
    {
     "path": "/",
-    "count": 31
+    "count": 32
    },
    {
     "path": "/tram",
@@ -4167,7 +4176,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 298,
+   "count": 303,
    "ref_scheme": "g"
   },
   {
@@ -4210,7 +4219,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 630
+   "count": 638
   },
   {
    "id": "deu",
@@ -4252,12 +4261,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 563
+   "count": 570
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 30
+   "count": 31
   },
   {
    "id": "IN",
@@ -4389,7 +4398,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 560
+   "count": 566
   },
   {
    "id": "tablet",
@@ -4399,7 +4408,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 82
+   "count": 84
   },
   {
    "id": "desktophd",
@@ -4416,12 +4425,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 383
+   "count": 385
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 285
+   "count": 291
   },
   {
    "id": "Firefox",
@@ -4433,7 +4442,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 279
+   "count": 285
   },
   {
    "id": "Android",
@@ -4443,12 +4452,12 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 68
+   "count": 69
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 34
+   "count": 35
   },
   {
    "id": "macOS",
