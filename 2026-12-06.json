@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-06T08:56:42Z",
+ "generated": "2026-12-06T09:29:14Z",
  "start": "2026-11-06",
  "end": "2026-12-07",
  "total": {
-  "total": 679,
+  "total": 680,
   "total_events": 195,
-  "total_utc": 678,
+  "total_utc": 679,
   "stats": [
    {
     "day": "2026-11-06",
@@ -792,7 +792,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 105
+    "monthly": 106
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 18,
-    "weekly": 36
+    "weekly": 37
    },
    {
     "day": "2026-12-05",
@@ -931,7 +931,7 @@
      1,
      5,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 9
    },
    {
     "day": "2026-12-07",
@@ -1149,7 +1149,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 11,
+   "count": 12,
    "daily": {
     "2026-11-06": 1,
     "2026-11-20": 1,
@@ -1157,7 +1157,8 @@
     "2026-11-25": 5,
     "2026-11-28": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
    }
   },
   {
@@ -3000,9 +3001,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 484,
+  "visits": 485,
   "events_total": 195,
-  "goatcounter_total_with_events": 679,
+  "goatcounter_total_with_events": 680,
   "page_loads_by_day": {
    "2026-11-06": 14,
    "2026-11-07": 21,
@@ -3034,7 +3035,7 @@
    "2026-12-03": 19,
    "2026-12-04": 15,
    "2026-12-05": 9,
-   "2026-12-06": 6
+   "2026-12-06": 7
   },
   "visitor_days_by_day": {
    "2026-11-06": 1,
@@ -3338,7 +3339,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 11
+    "count": 12
    }
   ],
   "/stations/equiti": [
@@ -3756,7 +3757,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -4176,7 +4177,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 303,
+   "count": 304,
    "ref_scheme": "g"
   },
   {
@@ -4219,7 +4220,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 638
+   "count": 639
   },
   {
    "id": "deu",
@@ -4261,7 +4262,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 570
+   "count": 571
   },
   {
    "id": "US",
@@ -4398,7 +4399,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 566
+   "count": 567
   },
   {
    "id": "tablet",
@@ -4425,7 +4426,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 385
+   "count": 386
   },
   {
    "id": "Safari",
@@ -4447,7 +4448,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 277
+   "count": 278
   },
   {
    "id": "Windows",

@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-06T08:57:55Z",
+ "generated": "2026-12-06T09:30:21Z",
  "start": "2025-12-06",
  "end": "2026-12-07",
  "total": {
-  "total": 1205,
+  "total": 1206,
   "total_events": 453,
-  "total_utc": 1205,
+  "total_utc": 1206,
   "stats": [
    {
     "day": "2025-12-06",
@@ -10849,7 +10849,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 105
+    "monthly": 106
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      0
     ],
     "daily": 10,
-    "weekly": 18
+    "weekly": 19
    },
    {
     "day": "2026-12-06",
@@ -10988,7 +10988,7 @@
      1,
      5,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -11000,7 +11000,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 9
    },
    {
     "day": "2026-12-07",
@@ -11332,6 +11332,25 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 1
+   }
+  },
+  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
@@ -11351,24 +11370,6 @@
     "2026-11-23": 1,
     "2026-11-26": 1,
     "2026-12-01": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1
    }
   },
   {
@@ -14883,9 +14884,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 752,
+  "visits": 753,
   "events_total": 453,
-  "goatcounter_total_with_events": 1205,
+  "goatcounter_total_with_events": 1206,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -14952,7 +14953,7 @@
    "2026-12-03": 19,
    "2026-12-04": 15,
    "2026-12-05": 9,
-   "2026-12-06": 6
+   "2026-12-06": 7
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15323,7 +15324,7 @@
     "count": 17
    }
   ],
-  "/destinations/rashid-hospital": [
+  "/destinations/times-square-center": [
    {
     "name": "Google",
     "count": 13
@@ -15333,10 +15334,10 @@
     "count": 1
    }
   ],
-  "/destinations/times-square-center": [
+  "/destinations/rashid-hospital": [
    {
     "name": "Google",
-    "count": 12
+    "count": 13
    },
    {
     "name": "chatgpt.com",
@@ -15997,11 +15998,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/rashid-hospital",
+    "path": "/destinations/times-square-center",
     "count": 1
    },
    {
-    "path": "/destinations/times-square-center",
+    "path": "/destinations/rashid-hospital",
     "count": 1
    },
    {
@@ -16055,12 +16056,12 @@
     "count": 17
    },
    {
-    "path": "/destinations/rashid-hospital",
+    "path": "/destinations/times-square-center",
     "count": 13
    },
    {
-    "path": "/destinations/times-square-center",
-    "count": 12
+    "path": "/destinations/rashid-hospital",
+    "count": 13
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
@@ -16432,7 +16433,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 400,
+   "count": 401,
    "ref_scheme": "g"
   },
   {
@@ -16505,7 +16506,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1121
+   "count": 1122
   },
   {
    "id": "rus",
@@ -16562,7 +16563,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 961
+   "count": 962
   },
   {
    "id": "US",
@@ -16764,7 +16765,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 881
+   "count": 882
   },
   {
    "id": "tablet",
@@ -16791,7 +16792,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 728
+   "count": 729
   },
   {
    "id": "Safari",
@@ -16817,7 +16818,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 423
+   "count": 424
   },
   {
    "id": "Windows",
