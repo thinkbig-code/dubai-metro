@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-08T08:36:27Z",
+ "generated": "2026-12-08T11:54:17Z",
  "start": "2026-11-08",
  "end": "2026-12-09",
  "total": {
-  "total": 705,
-  "total_events": 215,
-  "total_utc": 702,
+  "total": 712,
+  "total_events": 216,
+  "total_utc": 709,
   "stats": [
    {
     "day": "2026-11-08",
@@ -732,7 +732,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 182
+    "monthly": 189
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 25,
-    "weekly": 85
+    "weekly": 92
    },
    {
     "day": "2026-12-07",
@@ -931,8 +931,8 @@
      0,
      5,
      0,
-     0,
-     0,
+     2,
+     5,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 28
+    "daily": 35
    },
    {
     "day": "2026-12-09",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 121,
+   "count": 122,
    "daily": {
     "2026-11-08": 5,
     "2026-11-09": 6,
@@ -1012,7 +1012,7 @@
     "2026-12-05": 1,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 5
+    "2026-12-08": 6
    }
   },
   {
@@ -1020,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 116,
+   "count": 117,
    "daily": {
     "2026-11-08": 9,
     "2026-11-09": 8,
@@ -1046,7 +1046,7 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 3,
-    "2026-12-08": 4
+    "2026-12-08": 5
    }
   },
   {
@@ -1242,6 +1242,20 @@
    }
   },
   {
+   "path": "/destinations/jw-marriott-marquis-dubai",
+   "path_id": 113368505,
+   "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-11-14": 2,
+    "2026-11-22": 1,
+    "2026-12-02": 1,
+    "2026-12-08": 2
+   }
+  },
+  {
    "path": "/destinations/indian-consulate-dubai",
    "path_id": 112289662,
    "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
@@ -1352,19 +1366,6 @@
     "2026-11-19": 1,
     "2026-12-01": 2,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/jw-marriott-marquis-dubai",
-   "path_id": 113368505,
-   "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-13": 1,
-    "2026-11-14": 2,
-    "2026-11-22": 1,
-    "2026-12-02": 1
    }
   },
   {
@@ -1870,6 +1871,17 @@
    }
   },
   {
+   "path": "geo/ok/bk",
+   "path_id": 117752054,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-12-08": 1
+   }
+  },
+  {
    "path": "/destinations/american-university-in-dubai",
    "path_id": 116983456,
    "title": "American University in Dubai Metro Station: Al Fardan Exchange, 5 min walk",
@@ -1900,6 +1912,17 @@
    "daily": {
     "2026-11-25": 1,
     "2026-12-04": 1
+   }
+  },
+  {
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-04": 1,
+    "2026-12-08": 1
    }
   },
   {
@@ -1976,6 +1999,16 @@
    "daily": {
     "2026-11-23": 1,
     "2026-12-04": 1
+   }
+  },
+  {
+   "path": "/destinations/dewa-head-office",
+   "path_id": 133348210,
+   "title": "DEWA Head Office Metro Station: Dubai Healthcare City, 8 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-08": 1
    }
   },
   {
@@ -3019,16 +3052,6 @@
    }
   },
   {
-   "path": "geo/ok/bk",
-   "path_id": 117752054,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-20": 1
-   }
-  },
-  {
    "path": "/stations/city-centre-deira",
    "path_id": 117728351,
    "title": "City Centre Deira Metro Station, Dubai: Red Line",
@@ -3056,16 +3079,6 @@
    "count": 1,
    "daily": {
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-04": 1
    }
   },
   {
@@ -3241,9 +3254,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 490,
-  "events_total": 215,
-  "goatcounter_total_with_events": 705,
+  "visits": 496,
+  "events_total": 216,
+  "goatcounter_total_with_events": 712,
   "page_loads_by_day": {
    "2026-11-08": 18,
    "2026-11-09": 21,
@@ -3275,7 +3288,7 @@
    "2026-12-05": 9,
    "2026-12-06": 13,
    "2026-12-07": 21,
-   "2026-12-08": 13
+   "2026-12-08": 19
   },
   "visitor_days_by_day": {
    "2026-11-08": 1,
@@ -3319,7 +3332,7 @@
   ],
   "nearest_station": {
    "denied": 18,
-   "ok": 44,
+   "ok": 45,
    "far": 18,
    "fail": 3,
    "outside": 1
@@ -3479,7 +3492,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 54
+    "count": 55
    },
    {
     "name": "dubaimetro.fyi",
@@ -3545,7 +3558,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 106
+    "count": 107
    },
    {
     "name": "(direct or unknown)",
@@ -3622,6 +3635,16 @@
     "count": 8
    }
   ],
+  "/destinations/jw-marriott-marquis-dubai": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/indian-consulate-dubai": [
    {
     "name": "Google",
@@ -3671,16 +3694,6 @@
    }
   ],
   "/destinations/dubai-hospital": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
     "count": 4
@@ -3902,6 +3915,16 @@
     "count": 1
    }
   ],
+  "/map": [
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
+    "count": 1
+   }
+  ],
   "/destinations/al-mulla-plaza": [
    {
     "name": "Google",
@@ -3928,6 +3951,12 @@
    {
     "name": "Google",
     "count": 2
+   }
+  ],
+  "/destinations/dewa-head-office": [
+   {
+    "name": "Google",
+    "count": 1
    }
   ],
   "/destinations/ski-dubai": [
@@ -3983,25 +4012,13 @@
     "name": "Google",
     "count": 1
    }
-  ],
-  "/destinations/zabeel-park": [
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
-  "/stations/danube": [
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 54
+    "count": 55
    }
   ],
   "dubaimetro.fyi": [
@@ -4056,15 +4073,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/jw-marriott-marquis-dubai",
+    "count": 1
+   },
+   {
     "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 1
-   },
-   {
-    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 1
    },
    {
@@ -4112,16 +4129,12 @@
    {
     "path": "/destinations/al-shindagha-museum",
     "count": 1
-   },
-   {
-    "path": "/stations/danube",
-    "count": 1
    }
   ],
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 106
+    "count": 107
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -4152,6 +4165,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/jw-marriott-marquis-dubai",
+    "count": 6
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 6
    },
@@ -4173,10 +4190,6 @@
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 4
    },
    {
@@ -4288,7 +4301,15 @@
     "count": 1
    },
    {
+    "path": "/map",
+    "count": 1
+   },
+   {
     "path": "/lines/green-line",
+    "count": 1
+   },
+   {
+    "path": "/destinations/dewa-head-office",
     "count": 1
    },
    {
@@ -4309,10 +4330,6 @@
    },
    {
     "path": "/destinations/mall-of-the-emirates",
-    "count": 1
-   },
-   {
-    "path": "/destinations/zabeel-park",
     "count": 1
    }
   ],
@@ -4441,13 +4458,19 @@
     "path": "/stations",
     "count": 1
    }
+  ],
+  "dubaimetro.fyi/stations": [
+   {
+    "path": "/map",
+    "count": 1
+   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 307,
+   "count": 312,
    "ref_scheme": "g"
   },
   {
@@ -4490,7 +4513,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 675
+   "count": 681
   },
   {
    "id": "deu",
@@ -4526,13 +4549,18 @@
    "id": "por",
    "name": "Portuguese",
    "count": 1
+  },
+  {
+   "id": "swe",
+   "name": "Swedish",
+   "count": 1
   }
  ],
  "locations": [
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 593
+   "count": 596
   },
   {
    "id": "US",
@@ -4542,7 +4570,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 16
+   "count": 20
   },
   {
    "id": "HK",
@@ -4669,7 +4697,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 585
+   "count": 589
   },
   {
    "id": "tablet",
@@ -4679,7 +4707,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 92
+   "count": 95
   },
   {
    "id": "desktophd",
@@ -4696,12 +4724,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 383
+   "count": 385
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 318
+   "count": 323
   },
   {
    "id": "Firefox",
@@ -4713,7 +4741,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 312
+   "count": 316
   },
   {
    "id": "Android",
@@ -4723,7 +4751,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 71
+   "count": 72
   },
   {
    "id": "Linux",
@@ -4733,7 +4761,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 14
+   "count": 16
   }
  ],
  "campaigns": []
