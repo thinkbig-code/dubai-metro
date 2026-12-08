@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-08T11:55:19Z",
+ "generated": "2026-12-08T20:54:53Z",
  "start": "2025-12-08",
  "end": "2026-12-09",
  "total": {
-  "total": 1289,
+  "total": 1294,
   "total_events": 490,
-  "total_utc": 1289,
+  "total_utc": 1294,
   "stats": [
    {
     "day": "2025-12-08",
@@ -10789,7 +10789,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 189
+    "monthly": 194
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      2
     ],
     "daily": 32,
-    "weekly": 67
+    "weekly": 72
    },
    {
     "day": "2026-12-08",
@@ -10992,15 +10992,15 @@
      5,
      0,
      0,
+     1,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     1,
      0
     ],
-    "daily": 35
+    "daily": 40
    },
    {
     "day": "2026-12-09",
@@ -11109,7 +11109,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 133,
+   "count": 135,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11142,7 +11142,7 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 3,
-    "2026-12-08": 5
+    "2026-12-08": 7
    }
   },
   {
@@ -11611,13 +11611,43 @@
    "path_id": 121584169,
    "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
    "event": false,
-   "count": 5,
+   "count": 6,
    "daily": {
     "2026-11-13": 1,
     "2026-11-20": 1,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
+   }
+  },
+  {
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-01": 1,
+    "2026-11-02": 1,
+    "2026-12-04": 1,
+    "2026-12-08": 2
+   }
+  },
+  {
+   "path": "/destinations/canadian-specialist-hospital",
+   "path_id": 113313760,
+   "title": "Canadian Specialist Hospital Metro Station: Abu Hail, 6 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-31": 1,
+    "2026-11-25": 1,
+    "2026-12-01": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
    }
   },
   {
@@ -11695,34 +11725,6 @@
     "2026-11-25": 1,
     "2026-11-26": 1,
     "2026-12-04": 1
-   }
-  },
-  {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-01": 1,
-    "2026-11-02": 1,
-    "2026-12-04": 1,
-    "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/canadian-specialist-hospital",
-   "path_id": 113313760,
-   "title": "Canadian Specialist Hospital Metro Station: Abu Hail, 6 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-31": 1,
-    "2026-11-25": 1,
-    "2026-12-01": 1,
-    "2026-12-07": 1
    }
   },
   {
@@ -15189,9 +15191,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 799,
+  "visits": 804,
   "events_total": 490,
-  "goatcounter_total_with_events": 1289,
+  "goatcounter_total_with_events": 1294,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15260,7 +15262,7 @@
    "2026-12-05": 9,
    "2026-12-06": 13,
    "2026-12-07": 21,
-   "2026-12-08": 19
+   "2026-12-08": 24
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15583,7 +15585,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 123
+    "count": 125
    },
    {
     "name": "(direct or unknown)",
@@ -15820,6 +15822,34 @@
    {
     "name": "Google",
     "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
+  "/map": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
+    "count": 1
+   }
+  ],
+  "/destinations/canadian-specialist-hospital": [
+   {
+    "name": "Google",
+    "count": 6
    }
   ],
   "/destinations/dubai-hospital": [
@@ -15852,26 +15882,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/map": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "dubaimetro.fyi/nearest-station",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations",
-    "count": 1
-   }
-  ],
-  "/destinations/canadian-specialist-hospital": [
-   {
-    "name": "Google",
-    "count": 5
    }
   ],
   "/destinations/dubai-land-department": [
@@ -16226,6 +16236,14 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 1
+   },
+   {
+    "path": "/map",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-hospital",
     "count": 1
    },
@@ -16387,7 +16405,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 123
+    "count": 125
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -16446,6 +16464,10 @@
     "count": 6
    },
    {
+    "path": "/destinations/canadian-specialist-hospital",
+    "count": 6
+   },
+   {
     "path": "/destinations/dubai-festival-city-mall",
     "count": 5
    },
@@ -16455,10 +16477,6 @@
    },
    {
     "path": "/destinations/wafi-city",
-    "count": 5
-   },
-   {
-    "path": "/destinations/canadian-specialist-hospital",
     "count": 5
    },
    {
@@ -16761,12 +16779,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 432,
+   "count": 435,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 378,
+   "count": 380,
    "ref_scheme": "o"
   },
   {
@@ -16834,7 +16852,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1204
+   "count": 1208
   },
   {
    "id": "rus",
@@ -16887,6 +16905,11 @@
    "count": 1
   },
   {
+   "id": "spa",
+   "name": "Spanish",
+   "count": 1
+  },
+  {
    "id": "swe",
    "name": "Swedish",
    "count": 1
@@ -16896,17 +16919,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1033
+   "count": 1035
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 87
+   "count": 88
   },
   {
    "id": "IN",
    "name": "India",
-   "count": 33
+   "count": 34
   },
   {
    "id": "DE",
@@ -17059,6 +17082,11 @@
    "count": 1
   },
   {
+   "id": "ES",
+   "name": "Spain",
+   "count": 1
+  },
+  {
    "id": "HU",
    "name": "Hungary",
    "count": 1
@@ -17103,7 +17131,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 948
+   "count": 952
   },
   {
    "id": "tablet",
@@ -17113,7 +17141,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 261
+   "count": 262
   },
   {
    "id": "desktophd",
@@ -17130,12 +17158,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 762
+   "count": 765
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 518
+   "count": 520
   },
   {
    "id": "Firefox",
@@ -17151,17 +17179,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 507
+   "count": 509
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 442
+   "count": 444
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 192
+   "count": 193
   },
   {
    "id": "macOS",
