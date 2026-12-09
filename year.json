@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-09T12:55:14Z",
+ "generated": "2026-12-09T21:45:37Z",
  "start": "2025-12-09",
  "end": "2026-12-10",
  "total": {
-  "total": 1301,
-  "total_events": 492,
-  "total_utc": 1301,
+  "total": 1305,
+  "total_events": 493,
+  "total_utc": 1305,
   "stats": [
    {
     "day": "2025-12-09",
@@ -10759,7 +10759,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 201
+    "monthly": 205
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      0
     ],
     "daily": 40,
-    "weekly": 47
+    "weekly": 51
    },
    {
     "day": "2026-12-09",
@@ -10992,15 +10992,15 @@
      1,
      0,
      3,
+     1,
+     2,
      0,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
      0
     ],
-    "daily": 7
+    "daily": 11
    },
    {
     "day": "2026-12-10",
@@ -11299,7 +11299,7 @@
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
    "event": false,
-   "count": 17,
+   "count": 18,
    "daily": {
     "2026-10-19": 1,
     "2026-10-26": 2,
@@ -11314,7 +11314,8 @@
     "2026-11-23": 1,
     "2026-11-26": 1,
     "2026-12-01": 1,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-09": 1
    }
   },
   {
@@ -11342,6 +11343,31 @@
    }
   },
   {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 17,
+   "daily": {
+    "2026-10-10": 1,
+    "2026-11-01": 1,
+    "2026-11-02": 1,
+    "2026-11-03": 1,
+    "2026-11-05": 1,
+    "2026-11-07": 2,
+    "2026-11-09": 1,
+    "2026-11-12": 1,
+    "2026-11-13": 1,
+    "2026-11-16": 1,
+    "2026-11-17": 1,
+    "2026-11-18": 1,
+    "2026-11-24": 1,
+    "2026-11-26": 1,
+    "2026-12-06": 1,
+    "2026-12-09": 1
+   }
+  },
+  {
    "path": "/destinations/times-square-center",
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
@@ -11359,30 +11385,6 @@
     "2026-12-05": 1,
     "2026-12-06": 2,
     "2026-12-07": 1
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 16,
-   "daily": {
-    "2026-10-10": 1,
-    "2026-11-01": 1,
-    "2026-11-02": 1,
-    "2026-11-03": 1,
-    "2026-11-05": 1,
-    "2026-11-07": 2,
-    "2026-11-09": 1,
-    "2026-11-12": 1,
-    "2026-11-13": 1,
-    "2026-11-16": 1,
-    "2026-11-17": 1,
-    "2026-11-18": 1,
-    "2026-11-24": 1,
-    "2026-11-26": 1,
-    "2026-12-06": 1
    }
   },
   {
@@ -12053,6 +12055,18 @@
    }
   },
   {
+   "path": "/destinations/dubai-media-city",
+   "path_id": 124832871,
+   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-21": 1,
+    "2026-11-28": 1,
+    "2026-12-09": 1
+   }
+  },
+  {
    "path": "/destinations/ain-dubai",
    "path_id": 123148536,
    "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
@@ -12330,17 +12344,6 @@
    "daily": {
     "2026-11-22": 1,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-media-city",
-   "path_id": 124832871,
-   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-21": 1,
-    "2026-11-28": 1
    }
   },
   {
@@ -12733,6 +12736,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/oud-metha",
+   "path_id": 133884155,
+   "title": "Oud Metha Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-09": 1
    }
   },
   {
@@ -15198,9 +15211,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 809,
-  "events_total": 492,
-  "goatcounter_total_with_events": 1301,
+  "visits": 812,
+  "events_total": 493,
+  "goatcounter_total_with_events": 1305,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15270,7 +15283,7 @@
    "2026-12-06": 13,
    "2026-12-07": 21,
    "2026-12-08": 24,
-   "2026-12-09": 5
+   "2026-12-09": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15321,14 +15334,14 @@
    "2026-12-05": 1,
    "2026-12-06": 1,
    "2026-12-07": 1,
-   "2026-12-09": 1
+   "2026-12-09": 2
   },
-  "visitor_days": 105,
-  "return_rate": 0.152,
+  "visitor_days": 106,
+  "return_rate": 0.16,
   "routes": 66,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
-  "routes_per_visitor_day": 0.45,
+  "routes_per_visitor_day": 0.44,
   "share_rate": 0.045,
   "shares": {
    "qr": 1,
@@ -15359,7 +15372,7 @@
   },
   "visitors_new_return": {
    "new": 89,
-   "return": 16
+   "return": 17
   },
   "top_routes": [
    {
@@ -15644,7 +15657,7 @@
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
-    "count": 16
+    "count": 17
    },
    {
     "name": "chatgpt.com",
@@ -16035,6 +16048,12 @@
     "count": 3
    }
   ],
+  "/destinations/dubai-media-city": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/ain-dubai": [
    {
     "name": "Google",
@@ -16127,12 +16146,6 @@
    {
     "name": "Yahoo",
     "count": 1
-   }
-  ],
-  "/destinations/dubai-media-city": [
-   {
-    "name": "Google",
-    "count": 2
    }
   ],
   "/stations/insurancemarket": [
@@ -16425,12 +16438,12 @@
     "count": 19
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/rashid-hospital",
     "count": 17
    },
    {
-    "path": "/destinations/rashid-hospital",
-    "count": 16
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 17
    },
    {
     "path": "/destinations/times-square-center",
@@ -16545,6 +16558,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/dubai-media-city",
+    "count": 3
+   },
+   {
     "path": "/destinations/knowledge-park",
     "count": 3
    },
@@ -16586,10 +16603,6 @@
    },
    {
     "path": "/palm-monorail",
-    "count": 2
-   },
-   {
-    "path": "/destinations/dubai-media-city",
     "count": 2
    },
    {
@@ -16788,12 +16801,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 438,
+   "count": 441,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 380,
+   "count": 381,
    "ref_scheme": "o"
   },
   {
@@ -16867,7 +16880,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1213
+   "count": 1217
   },
   {
    "id": "rus",
@@ -16934,7 +16947,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1040
+   "count": 1043
   },
   {
    "id": "US",
@@ -16944,7 +16957,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 34
+   "count": 35
   },
   {
    "id": "DE",
@@ -17151,7 +17164,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 959
+   "count": 963
   },
   {
    "id": "tablet",
@@ -17183,7 +17196,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 526
+   "count": 530
   },
   {
    "id": "Firefox",
@@ -17199,7 +17212,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 515
+   "count": 519
   },
   {
    "id": "Android",
