@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-10T09:59:40Z",
+ "generated": "2026-12-10T15:27:22Z",
  "start": "2025-12-10",
  "end": "2026-12-11",
  "total": {
-  "total": 1310,
+  "total": 1316,
   "total_events": 494,
-  "total_utc": 1310,
+  "total_utc": 1316,
   "stats": [
    {
     "day": "2025-12-10",
@@ -10728,7 +10728,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 210
+    "monthly": 216
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      0
     ],
     "daily": 11,
-    "weekly": 16
+    "weekly": 22
    },
    {
     "day": "2026-12-10",
@@ -10989,18 +10989,18 @@
      0,
      0,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     2,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 5
+    "daily": 11
    },
    {
     "day": "2026-12-11",
@@ -11206,7 +11206,7 @@
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 52,
+   "count": 53,
    "daily": {
     "2026-10-09": 1,
     "2026-10-12": 1,
@@ -11238,7 +11238,8 @@
     "2026-12-01": 4,
     "2026-12-02": 1,
     "2026-12-04": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-10": 1
    }
   },
   {
@@ -11324,7 +11325,7 @@
    "path_id": 112289662,
    "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
    "event": false,
-   "count": 17,
+   "count": 18,
    "daily": {
     "2026-10-16": 1,
     "2026-10-18": 1,
@@ -11340,7 +11341,8 @@
     "2026-11-14": 1,
     "2026-11-18": 1,
     "2026-11-19": 1,
-    "2026-11-21": 1
+    "2026-11-21": 1,
+    "2026-12-10": 1
    }
   },
   {
@@ -11413,7 +11415,7 @@
    "path_id": 111715857,
    "title": "Al Zahra Hospital Dubai Metro Station: Dubai Internet City, 10 min walk",
    "event": false,
-   "count": 11,
+   "count": 12,
    "daily": {
     "2026-10-12": 1,
     "2026-10-18": 1,
@@ -11424,7 +11426,8 @@
     "2026-11-23": 1,
     "2026-11-30": 1,
     "2026-12-03": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-10": 1
    }
   },
   {
@@ -11663,6 +11666,20 @@
    }
   },
   {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-10": 1
+   }
+  },
+  {
    "path": "geo/ok/adcb",
    "path_id": 121131925,
    "title": "en",
@@ -11767,6 +11784,20 @@
    }
   },
   {
+   "path": "/lines/green-line",
+   "path_id": 111066360,
+   "title": "Dubai Metro Green Line: Stations, Map and Hours",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-11": 1,
+    "2026-10-12": 1,
+    "2026-11-24": 1,
+    "2026-11-27": 1,
+    "2026-12-10": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-mall",
    "path_id": 110484997,
    "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
@@ -11816,19 +11847,6 @@
    "count": 5,
    "daily": {
     "2026-10-08": 5
-   }
-  },
-  {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1
    }
   },
   {
@@ -11955,19 +11973,6 @@
     "2026-11-04": 1,
     "2026-11-10": 1,
     "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/lines/green-line",
-   "path_id": 111066360,
-   "title": "Dubai Metro Green Line: Stations, Map and Hours",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-11": 1,
-    "2026-10-12": 1,
-    "2026-11-24": 1,
-    "2026-11-27": 1
    }
   },
   {
@@ -12314,6 +12319,17 @@
    "count": 2,
    "daily": {
     "2026-12-07": 2
+   }
+  },
+  {
+   "path": "/destinations/jbr",
+   "path_id": 130931362,
+   "title": "JBR (Jumeirah Beach Residence) Tram Stop: Jumeirah Beach Residence 2",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-10": 1
    }
   },
   {
@@ -13069,16 +13085,6 @@
    "count": 1,
    "daily": {
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "/destinations/jbr",
-   "path_id": 130931362,
-   "title": "JBR (Jumeirah Beach Residence) Tram Stop: Jumeirah Beach Residence 2",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-02": 1
    }
   },
   {
@@ -15234,9 +15240,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 816,
+  "visits": 822,
   "events_total": 494,
-  "goatcounter_total_with_events": 1310,
+  "goatcounter_total_with_events": 1316,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15307,7 +15313,7 @@
    "2026-12-07": 21,
    "2026-12-08": 24,
    "2026-12-09": 8,
-   "2026-12-10": 4
+   "2026-12-10": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15653,7 +15659,7 @@
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
-    "count": 44
+    "count": 45
    },
    {
     "name": "(direct or unknown)",
@@ -15691,7 +15697,7 @@
   "/destinations/indian-consulate-dubai": [
    {
     "name": "Google",
-    "count": 17
+    "count": 18
    }
   ],
   "/destinations/times-square-center": [
@@ -15717,7 +15723,7 @@
   "/destinations/al-zahra-hospital-dubai": [
    {
     "name": "Google",
-    "count": 9
+    "count": 10
    },
    {
     "name": "chatgpt.com",
@@ -15902,6 +15908,12 @@
     "count": 6
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/destinations/dubai-hospital": [
    {
     "name": "Google",
@@ -15950,6 +15962,24 @@
     "count": 1
    }
   ],
+  "/lines/green-line": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-mall": [
    {
     "name": "Google",
@@ -15968,12 +15998,6 @@
    {
     "name": "Facebook",
     "count": 2
-   }
-  ],
-  "/destinations/creek-park": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/destinations/egyptian-consulate-dubai": [
@@ -16015,20 +16039,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/lines/green-line": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
     "count": 1
    }
   ],
@@ -16154,6 +16164,12 @@
     "count": 1
    }
   ],
+  "/destinations/jbr": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/destinations/safa-park": [
    {
     "name": "Google",
@@ -16207,12 +16223,6 @@
    }
   ],
   "/destinations/almas-tower": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
-  "/destinations/dubai-municipality-head-office": [
    {
     "name": "Google",
     "count": 2
@@ -16307,6 +16317,10 @@
    },
    {
     "path": "/destinations/museum-of-the-future",
+    "count": 1
+   },
+   {
+    "path": "/lines/green-line",
     "count": 1
    },
    {
@@ -16463,18 +16477,18 @@
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 44
+    "count": 45
    },
    {
     "path": "/destinations/meena-bazaar",
     "count": 19
    },
    {
-    "path": "/destinations/rashid-hospital",
-    "count": 17
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 18
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/rashid-hospital",
     "count": 17
    },
    {
@@ -16487,7 +16501,7 @@
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 9
+    "count": 10
    },
    {
     "path": "/destinations/al-ghurair-centre",
@@ -16530,6 +16544,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/creek-park",
+    "count": 5
+   },
+   {
     "path": "/destinations/jebel-ali-free-zone",
     "count": 5
    },
@@ -16559,10 +16577,6 @@
    },
    {
     "path": "/destinations/dubai-mall",
-    "count": 4
-   },
-   {
-    "path": "/destinations/creek-park",
     "count": 4
    },
    {
@@ -16630,6 +16644,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/jbr",
+    "count": 2
+   },
+   {
     "path": "/destinations/safa-park",
     "count": 2
    },
@@ -16639,10 +16657,6 @@
    },
    {
     "path": "/destinations/almas-tower",
-    "count": 2
-   },
-   {
-    "path": "/destinations/dubai-municipality-head-office",
     "count": 2
    },
    {
@@ -16833,12 +16847,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 442,
+   "count": 447,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 383,
+   "count": 384,
    "ref_scheme": "o"
   },
   {
@@ -16912,7 +16926,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1222
+   "count": 1227
   },
   {
    "id": "rus",
@@ -16955,6 +16969,11 @@
    "count": 2
   },
   {
+   "id": "ces",
+   "name": "Czech",
+   "count": 1
+  },
+  {
    "id": "ita",
    "name": "Italian",
    "count": 1
@@ -16979,7 +16998,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1048
+   "count": 1051
   },
   {
    "id": "US",
@@ -16989,7 +17008,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 35
+   "count": 36
   },
   {
    "id": "DE",
@@ -17067,6 +17086,11 @@
    "count": 3
   },
   {
+   "id": "SA",
+   "name": "Saudi Arabia",
+   "count": 3
+  },
+  {
    "id": "CO",
    "name": "Colombia",
    "count": 2
@@ -17112,11 +17136,6 @@
    "count": 2
   },
   {
-   "id": "SA",
-   "name": "Saudi Arabia",
-   "count": 2
-  },
-  {
    "id": "UA",
    "name": "Ukraine",
    "count": 2
@@ -17144,6 +17163,11 @@
   {
    "id": "CL",
    "name": "Chile",
+   "count": 1
+  },
+  {
+   "id": "CZ",
+   "name": "Czechia",
    "count": 1
   },
   {
@@ -17196,7 +17220,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 968
+   "count": 972
   },
   {
    "id": "tablet",
@@ -17206,7 +17230,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 262
+   "count": 264
   },
   {
    "id": "desktophd",
@@ -17223,12 +17247,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 766
+   "count": 771
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 535
+   "count": 536
   },
   {
    "id": "Firefox",
@@ -17244,17 +17268,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 524
+   "count": 525
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 445
+   "count": 448
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 193
+   "count": 195
   },
   {
    "id": "macOS",
