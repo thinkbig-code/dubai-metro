@@ -1,52 +1,20 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-10T15:26:20Z",
- "start": "2026-11-10",
- "end": "2026-12-11",
+ "generated": "2026-12-11T03:53:23Z",
+ "start": "2026-11-11",
+ "end": "2026-12-12",
  "total": {
-  "total": 686,
-  "total_events": 207,
-  "total_utc": 681,
+  "total": 638,
+  "total_events": 189,
+  "total_utc": 638,
   "stats": [
-   {
-    "day": "2026-11-10",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     1,
-     3,
-     1,
-     0,
-     2,
-     0,
-     16,
-     3,
-     3,
-     5,
-     5,
-     1,
-     0,
-     6,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 47,
-    "weekly": 261,
-    "monthly": 470
-   },
    {
     "day": "2026-11-11",
     "hourly": [
      0,
-     1,
      0,
-     2,
+     0,
+     0,
      0,
      0,
      0,
@@ -68,7 +36,9 @@
      0,
      1
     ],
-    "daily": 45
+    "daily": 42,
+    "weekly": 216,
+    "monthly": 420
    },
    {
     "day": "2026-11-12",
@@ -248,8 +218,7 @@
      0,
      0
     ],
-    "daily": 5,
-    "weekly": 74
+    "daily": 5
    },
    {
     "day": "2026-11-18",
@@ -279,7 +248,8 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 7,
+    "weekly": 84
    },
    {
     "day": "2026-11-19",
@@ -459,8 +429,7 @@
      0,
      0
     ],
-    "daily": 15,
-    "weekly": 135
+    "daily": 15
    },
    {
     "day": "2026-11-25",
@@ -490,7 +459,8 @@
      0,
      0
     ],
-    "daily": 24
+    "daily": 24,
+    "weekly": 136
    },
    {
     "day": "2026-11-26",
@@ -671,8 +641,7 @@
      0
     ],
     "daily": 16,
-    "weekly": 154,
-    "monthly": 216
+    "monthly": 218
    },
    {
     "day": "2026-12-02",
@@ -702,7 +671,8 @@
      1,
      0
     ],
-    "daily": 28
+    "daily": 28,
+    "weekly": 178
    },
    {
     "day": "2026-12-03",
@@ -882,8 +852,7 @@
      1,
      0
     ],
-    "daily": 40,
-    "weekly": 62
+    "daily": 40
    },
    {
     "day": "2026-12-09",
@@ -913,7 +882,8 @@
      1,
      0
     ],
-    "daily": 11
+    "daily": 11,
+    "weekly": 24
    },
    {
     "day": "2026-12-10",
@@ -938,15 +908,45 @@
      2,
      2,
      0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "daily": 12
+   },
+   {
+    "day": "2026-12-11",
+    "hourly": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0,
      0
     ],
-    "daily": 11
+    "daily": 1
    },
    {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "hourly": [
      0,
      0,
@@ -983,10 +983,9 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 113,
+   "count": 103,
    "daily": {
-    "2026-11-10": 9,
-    "2026-11-11": 11,
+    "2026-11-11": 10,
     "2026-11-12": 11,
     "2026-11-13": 13,
     "2026-11-14": 10,
@@ -1020,9 +1019,8 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 103,
+   "count": 93,
    "daily": {
-    "2026-11-10": 10,
     "2026-11-11": 12,
     "2026-11-12": 7,
     "2026-11-13": 15,
@@ -1077,13 +1075,30 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-11": 1
+   }
+  },
+  {
    "path": "/destinations/etihad-rail-dubai",
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 17,
+   "count": 14,
    "daily": {
-    "2026-11-10": 3,
     "2026-11-13": 1,
     "2026-11-14": 1,
     "2026-11-16": 1,
@@ -1098,13 +1113,32 @@
    }
   },
   {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-11-11": 1,
+    "2026-11-19": 2,
+    "2026-11-20": 1,
+    "2026-11-21": 1,
+    "2026-11-25": 2,
+    "2026-11-29": 1,
+    "2026-12-02": 1,
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1
+   }
+  },
+  {
    "path": "geo/denied/-",
    "path_id": 110313382,
    "title": "en",
    "event": true,
-   "count": 16,
+   "count": 13,
    "daily": {
-    "2026-11-10": 3,
     "2026-11-11": 2,
     "2026-11-13": 1,
     "2026-11-14": 1,
@@ -1119,49 +1153,12 @@
    }
   },
   {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-11-11": 2,
-    "2026-11-19": 2,
-    "2026-11-20": 1,
-    "2026-11-21": 1,
-    "2026-11-25": 2,
-    "2026-11-29": 1,
-    "2026-12-02": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1
-   }
-  },
-  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
    "event": false,
-   "count": 12,
+   "count": 11,
    "daily": {
-    "2026-11-10": 1,
     "2026-11-11": 1,
     "2026-11-12": 1,
     "2026-11-14": 1,
@@ -1329,21 +1326,6 @@
    }
   },
   {
-   "path": "/destinations/pakistan-consulate-dubai",
-   "path_id": 112004545,
-   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-11-25": 1,
-    "2026-11-27": 1,
-    "2026-11-30": 1,
-    "2026-12-07": 1,
-    "2026-12-10": 1
-   }
-  },
-  {
    "path": "/destinations/creek-park",
    "path_id": 129366355,
    "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
@@ -1370,30 +1352,17 @@
    }
   },
   {
-   "path": "/destinations/dubai-hospital",
-   "path_id": 120769817,
-   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
+   "path": "/destinations/pakistan-consulate-dubai",
+   "path_id": 112004545,
+   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
    "event": false,
    "count": 5,
    "daily": {
-    "2026-11-10": 1,
-    "2026-11-19": 1,
-    "2026-12-01": 2,
-    "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/international-modern-hospital",
-   "path_id": 118056711,
-   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-11": 1,
-    "2026-11-18": 1,
+    "2026-11-25": 1,
     "2026-11-27": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-11-30": 1,
+    "2026-12-07": 1,
+    "2026-12-10": 1
    }
   },
   {
@@ -1423,15 +1392,15 @@
    }
   },
   {
-   "path": "geo/far/centrepoint",
-   "path_id": 120799654,
-   "title": "en",
-   "event": true,
+   "path": "/destinations/dubai-hospital",
+   "path_id": 120769817,
+   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
+   "event": false,
    "count": 4,
    "daily": {
-    "2026-11-10": 1,
-    "2026-11-11": 2,
-    "2026-11-14": 1
+    "2026-11-19": 1,
+    "2026-12-01": 2,
+    "2026-12-08": 1
    }
   },
   {
@@ -1447,14 +1416,16 @@
    }
   },
   {
-   "path": "/destinations/wafi-city",
-   "path_id": 116627826,
-   "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
+   "path": "/destinations/international-modern-hospital",
+   "path_id": 118056711,
+   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
    "event": false,
    "count": 4,
    "daily": {
-    "2026-11-10": 2,
-    "2026-11-11": 2
+    "2026-11-18": 1,
+    "2026-11-27": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -1494,19 +1465,6 @@
     "2026-12-01": 1,
     "2026-12-07": 1,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-land-department",
-   "path_id": 112493634,
-   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-11-13": 1,
-    "2026-12-07": 1
    }
   },
   {
@@ -1593,15 +1551,14 @@
    }
   },
   {
-   "path": "geo/ok/sharafdg",
-   "path_id": 120833235,
+   "path": "geo/far/centrepoint",
+   "path_id": 120799654,
    "title": "en",
    "event": true,
    "count": 3,
    "daily": {
-    "2026-11-10": 1,
-    "2026-11-13": 1,
-    "2026-11-24": 1
+    "2026-11-11": 2,
+    "2026-11-14": 1
    }
   },
   {
@@ -1670,6 +1627,18 @@
     "2026-11-12": 1,
     "2026-11-27": 1,
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/destinations/dubai-land-department",
+   "path_id": 112493634,
+   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-11": 1,
+    "2026-11-13": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -1828,14 +1797,14 @@
    }
   },
   {
-   "path": "geo/ok/stadium",
-   "path_id": 120745204,
+   "path": "geo/ok/sharafdg",
+   "path_id": 120833235,
    "title": "en",
    "event": true,
    "count": 2,
    "daily": {
-    "2026-11-10": 1,
-    "2026-11-12": 1
+    "2026-11-13": 1,
+    "2026-11-24": 1
    }
   },
   {
@@ -1904,6 +1873,16 @@
    }
   },
   {
+   "path": "/destinations/wafi-city",
+   "path_id": 116627826,
+   "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-11": 2
+   }
+  },
+  {
    "path": "/destinations/al-khaleej-centre",
    "path_id": 115737347,
    "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
@@ -1912,17 +1891,6 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "station/union/to",
-   "path_id": 115031332,
-   "title": "ar|name",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-11-28": 1
    }
   },
   {
@@ -1955,17 +1923,6 @@
    "daily": {
     "2026-11-12": 1,
     "2026-11-13": 1
-   }
-  },
-  {
-   "path": "map_station_click/dhcc/-",
-   "path_id": 111090916,
-   "title": "en|home|phone",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-11-28": 1
    }
   },
   {
@@ -2912,103 +2869,13 @@
    }
   },
   {
-   "path": "geo/ok/ghubaiba",
-   "path_id": 120830658,
+   "path": "geo/ok/stadium",
+   "path_id": 120745204,
    "title": "en",
    "event": true,
    "count": 1,
    "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "geo/ok/burjuman",
-   "path_id": 120760054,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "station_pair_route_search/stadium/union",
-   "path_id": 120745932,
-   "title": "en|geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "route/stadium/union",
-   "path_id": 120745931,
-   "title": "en|search|ok|first_geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "route/stadium/p_spice_souk",
-   "path_id": 120745897,
-   "title": "en|search|ok|first_geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "place/p_spice_souk/to",
-   "path_id": 120745896,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "view/stadium/adcb",
-   "path_id": 120745759,
-   "title": "en|details",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "station_pair_route_search/stadium/adcb",
-   "path_id": 120745536,
-   "title": "en|geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "route/stadium/adcb",
-   "path_id": 120745535,
-   "title": "en|search|ok|first_geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
-   }
-  },
-  {
-   "path": "/destinations/naif-souk",
-   "path_id": 120696209,
-   "title": "Naif Souk Metro Station: Baniyas Square (Green Line), 7 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
+    "2026-11-12": 1
    }
   },
   {
@@ -3062,6 +2929,16 @@
    }
   },
   {
+   "path": "station/union/to",
+   "path_id": 115031332,
+   "title": "ar|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
    "path": "map_station_click/wtc/-",
    "path_id": 114803647,
    "title": "en|landing:destinations-st-mary-s-catholic-church|desktop",
@@ -3075,6 +2952,16 @@
    "path": "route_to_station_click/dhcc/-",
    "path_id": 111090921,
    "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "map_station_click/dhcc/-",
+   "path_id": 111090916,
+   "title": "en|home|phone",
    "event": true,
    "count": 1,
    "daily": {
@@ -3139,16 +3026,6 @@
    "count": 1,
    "daily": {
     "2026-12-06": 1
-   }
-  },
-  {
-   "path": "station/adcb/to",
-   "path_id": 110447954,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
    }
   },
   {
@@ -3234,12 +3111,11 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 479,
-  "events_total": 207,
-  "goatcounter_total_with_events": 686,
+  "visits": 449,
+  "events_total": 189,
+  "goatcounter_total_with_events": 638,
   "page_loads_by_day": {
-   "2026-11-10": 29,
-   "2026-11-11": 30,
+   "2026-11-11": 27,
    "2026-11-12": 23,
    "2026-11-13": 38,
    "2026-11-14": 28,
@@ -3268,7 +3144,8 @@
    "2026-12-07": 21,
    "2026-12-08": 24,
    "2026-12-09": 8,
-   "2026-12-10": 10
+   "2026-12-10": 11,
+   "2026-12-11": 1
   },
   "visitor_days_by_day": {
    "2026-11-12": 2,
@@ -3296,13 +3173,13 @@
   },
   "visitor_days": 38,
   "return_rate": 0.237,
-  "routes": 24,
+  "routes": 21,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
   "routes_per_visitor_day": 0.39,
   "share_rate": 0.0,
   "shares": {},
-  "failed_search_rate": 0.053,
+  "failed_search_rate": 0.062,
   "failed_searches": [
    {
     "name": "jumpers",
@@ -3310,9 +3187,9 @@
    }
   ],
   "nearest_station": {
-   "denied": 16,
-   "ok": 39,
-   "far": 18,
+   "denied": 13,
+   "ok": 35,
+   "far": 17,
    "fail": 3,
    "outside": 1
   },
@@ -3388,10 +3265,6 @@
     "count": 4
    },
    {
-    "name": "stadium",
-    "count": 3
-   },
-   {
     "name": "jge",
     "count": 2
    },
@@ -3422,6 +3295,10 @@
    {
     "name": "wtc",
     "count": 1
+   },
+   {
+    "name": "at3",
+    "count": 1
    }
   ],
   "top_destinations": [
@@ -3435,10 +3312,6 @@
    },
    {
     "name": "p_burj_khalifa",
-    "count": 2
-   },
-   {
-    "name": "union",
     "count": 2
    },
    {
@@ -3464,6 +3337,10 @@
    {
     "name": "p_dubai_hospital",
     "count": 1
+   },
+   {
+    "name": "dhcc",
+    "count": 1
    }
   ]
  },
@@ -3471,11 +3348,11 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 51
+    "count": 46
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 30
+    "count": 26
    },
    {
     "name": "(direct or unknown)",
@@ -3487,7 +3364,7 @@
    },
    {
     "name": "Google",
-    "count": 3
+    "count": 2
    },
    {
     "name": "Yandex",
@@ -3541,7 +3418,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 93
+    "count": 83
    },
    {
     "name": "(direct or unknown)",
@@ -3560,18 +3437,20 @@
     "count": 1
    }
   ],
-  "/destinations/etihad-rail-dubai": [
+  "/destinations/times-square-center": [
    {
     "name": "Google",
     "count": 14
+   }
+  ],
+  "/destinations/etihad-rail-dubai": [
+   {
+    "name": "Google",
+    "count": 12
    },
    {
     "name": "Yahoo",
     "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/destinations/meena-bazaar": [
@@ -3584,16 +3463,10 @@
     "count": 1
    }
   ],
-  "/destinations/times-square-center": [
-   {
-    "name": "Google",
-    "count": 13
-   }
-  ],
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
-    "count": 12
+    "count": 11
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -3670,33 +3543,13 @@
     "count": 2
    }
   ],
-  "/destinations/pakistan-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
   "/destinations/creek-park": [
    {
     "name": "Google",
     "count": 5
    }
   ],
-  "/destinations/dubai-hospital": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/international-modern-hospital": [
+  "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
     "count": 4
@@ -3716,16 +3569,30 @@
     "count": 2
    }
   ],
+  "/destinations/dubai-hospital": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
     "count": 4
    }
   ],
-  "/destinations/wafi-city": [
+  "/destinations/international-modern-hospital": [
    {
     "name": "Google",
-    "count": 4
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/destinations/aster-hospital-al-qusais": [
@@ -3741,12 +3608,6 @@
    }
   ],
   "/destinations/canadian-specialist-hospital": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
-  "/destinations/dubai-land-department": [
    {
     "name": "Google",
     "count": 4
@@ -3834,6 +3695,12 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-land-department": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/dubai-police-general-headquarters": [
    {
     "name": "Google",
@@ -3919,6 +3786,12 @@
    }
   ],
   "/destinations/american-university-in-dubai": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
+  "/destinations/wafi-city": [
    {
     "name": "Google",
     "count": 2
@@ -4017,13 +3890,13 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 51
+    "count": 46
    }
   ],
   "dubaimetro.fyi": [
    {
     "path": "/",
-    "count": 30
+    "count": 26
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
@@ -4062,10 +3935,6 @@
    {
     "path": "/destinations/american-hospital-dubai",
     "count": 2
-   },
-   {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 1
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
@@ -4149,15 +4018,15 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 93
-   },
-   {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 14
+    "count": 83
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 13
+    "count": 14
+   },
+   {
+    "path": "/destinations/etihad-rail-dubai",
+    "count": 12
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -4165,7 +4034,7 @@
    },
    {
     "path": "/destinations/rashid-hospital",
-    "count": 12
+    "count": 11
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
@@ -4196,27 +4065,15 @@
     "count": 5
    },
    {
-    "path": "/destinations/pakistan-consulate-dubai",
-    "count": 5
-   },
-   {
     "path": "/destinations/creek-park",
     "count": 5
    },
    {
-    "path": "/destinations/dubai-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/pakistan-consulate-dubai",
     "count": 4
    },
    {
     "path": "/destinations/jebel-ali-free-zone",
-    "count": 4
-   },
-   {
-    "path": "/destinations/wafi-city",
     "count": 4
    },
    {
@@ -4232,19 +4089,19 @@
     "count": 4
    },
    {
-    "path": "/destinations/dubai-land-department",
-    "count": 4
-   },
-   {
     "path": "/destinations/museum-of-the-future",
     "count": 4
    },
    {
-    "path": "/",
+    "path": "/destinations/american-hospital-dubai",
     "count": 3
    },
    {
-    "path": "/destinations/american-hospital-dubai",
+    "path": "/destinations/dubai-hospital",
+    "count": 3
+   },
+   {
+    "path": "/destinations/international-modern-hospital",
     "count": 3
    },
    {
@@ -4252,8 +4109,16 @@
     "count": 3
    },
    {
+    "path": "/destinations/dubai-land-department",
+    "count": 3
+   },
+   {
     "path": "/destinations/dubai-police-general-headquarters",
     "count": 3
+   },
+   {
+    "path": "/",
+    "count": 2
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
@@ -4297,6 +4162,10 @@
    },
    {
     "path": "/destinations/american-university-in-dubai",
+    "count": 2
+   },
+   {
+    "path": "/destinations/wafi-city",
     "count": 2
    },
    {
@@ -4491,12 +4360,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 300,
+   "count": 280,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 87,
+   "count": 86,
    "ref_scheme": "o"
   },
   {
@@ -4540,7 +4409,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 652
+   "count": 605
   },
   {
    "id": "deu",
@@ -4553,14 +4422,14 @@
    "count": 10
   },
   {
-   "id": "fra",
-   "name": "French",
-   "count": 3
-  },
-  {
    "id": "zho",
    "name": "Chinese",
    "count": 3
+  },
+  {
+   "id": "fra",
+   "name": "French",
+   "count": 2
   },
   {
    "id": "ron",
@@ -4592,17 +4461,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 567
+   "count": 524
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 31
+   "count": 30
   },
   {
    "id": "IN",
    "name": "India",
-   "count": 23
+   "count": 19
   },
   {
    "id": "HK",
@@ -4739,7 +4608,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 564
+   "count": 519
   },
   {
    "id": "tablet",
@@ -4749,7 +4618,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 94
+   "count": 91
   },
   {
    "id": "desktophd",
@@ -4766,12 +4635,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 371
+   "count": 346
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 311
+   "count": 288
   },
   {
    "id": "Firefox",
@@ -4783,22 +4652,22 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 304
+   "count": 281
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 259
+   "count": 237
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 74
+   "count": 72
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 33
+   "count": 32
   },
   {
    "id": "macOS",
