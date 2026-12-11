@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-11T16:29:36Z",
+ "generated": "2026-12-11T21:28:23Z",
  "start": "2026-11-11",
  "end": "2026-12-12",
  "total": {
-  "total": 643,
+  "total": 646,
   "total_events": 189,
-  "total_utc": 643,
+  "total_utc": 646,
   "stats": [
    {
     "day": "2026-11-11",
@@ -641,7 +641,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 223
+    "monthly": 226
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 11,
-    "weekly": 29
+    "weekly": 32
    },
    {
     "day": "2026-12-10",
@@ -938,12 +938,12 @@
      0,
      0,
      0,
+     2,
      0,
      0,
-     0,
-     0
+     1
     ],
-    "daily": 6
+    "daily": 9
    },
    {
     "day": "2026-12-12",
@@ -1080,7 +1080,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 14,
+   "count": 15,
    "daily": {
     "2026-11-20": 1,
     "2026-11-22": 1,
@@ -1090,7 +1090,7 @@
     "2026-12-05": 1,
     "2026-12-06": 2,
     "2026-12-07": 1,
-    "2026-12-11": 1
+    "2026-12-11": 2
    }
   },
   {
@@ -1286,6 +1286,21 @@
    }
   },
   {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-festival-city-mall",
    "path_id": 121584169,
    "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
@@ -1326,20 +1341,6 @@
     "2026-11-16": 2,
     "2026-11-19": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1,
-    "2026-12-10": 1
    }
   },
   {
@@ -1959,6 +1960,16 @@
    "daily": {
     "2026-11-18": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/dubai-marina",
+   "path_id": 134677259,
+   "title": "Dubai Marina Tram Stop: Dubai Marina (Dubai Tram)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-11": 1
    }
   },
   {
@@ -3124,9 +3135,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 454,
+  "visits": 457,
   "events_total": 189,
-  "goatcounter_total_with_events": 643,
+  "goatcounter_total_with_events": 646,
   "page_loads_by_day": {
    "2026-11-11": 27,
    "2026-11-12": 23,
@@ -3158,7 +3169,7 @@
    "2026-12-08": 24,
    "2026-12-09": 8,
    "2026-12-10": 11,
-   "2026-12-11": 6
+   "2026-12-11": 9
   },
   "visitor_days_by_day": {
    "2026-11-12": 2,
@@ -3453,7 +3464,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 14
+    "count": 15
    }
   ],
   "/destinations/etihad-rail-dubai": [
@@ -3534,6 +3545,12 @@
     "count": 1
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 6
+   }
+  ],
   "/destinations/dubai-festival-city-mall": [
    {
     "name": "Google",
@@ -3558,12 +3575,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/creek-park": [
-   {
-    "name": "Google",
-    "count": 5
    }
   ],
   "/destinations/pakistan-consulate-dubai": [
@@ -3848,6 +3859,12 @@
     "count": 2
    }
   ],
+  "/destinations/dubai-marina": [
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/stations/mall-of-the-emirates": [
    {
     "name": "(direct or unknown)",
@@ -3893,12 +3910,6 @@
   "/destinations/dubai-frame": [
    {
     "name": "Google",
-    "count": 1
-   }
-  ],
-  "/stations/al-fardan-exchange": [
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ]
@@ -4026,10 +4037,6 @@
    {
     "path": "/stations/mina-seyahi",
     "count": 1
-   },
-   {
-    "path": "/stations/al-fardan-exchange",
-    "count": 1
    }
   ],
   "Google": [
@@ -4039,7 +4046,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -4074,15 +4081,15 @@
     "count": 6
    },
    {
+    "path": "/destinations/creek-park",
+    "count": 6
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 6
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
-    "count": 5
-   },
-   {
-    "path": "/destinations/creek-park",
     "count": 5
    },
    {
@@ -4211,6 +4218,10 @@
    },
    {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
+    "count": 1
+   },
+   {
+    "path": "/destinations/dubai-marina",
     "count": 1
    },
    {
@@ -4383,7 +4394,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 283,
+   "count": 286,
    "ref_scheme": "g"
   },
   {
@@ -4438,7 +4449,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 610
+   "count": 613
   },
   {
    "id": "deu",
@@ -4490,7 +4501,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 528
+   "count": 530
   },
   {
    "id": "US",
@@ -4500,7 +4511,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 19
+   "count": 20
   },
   {
    "id": "HK",
@@ -4637,7 +4648,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 523
+   "count": 525
   },
   {
    "id": "tablet",
@@ -4647,7 +4658,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 92
+   "count": 93
   },
   {
    "id": "desktophd",
@@ -4669,7 +4680,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 291
+   "count": 294
   },
   {
    "id": "Firefox",
@@ -4681,7 +4692,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 284
+   "count": 286
   },
   {
    "id": "Android",
@@ -4701,7 +4712,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 16
+   "count": 17
   }
  ],
  "campaigns": []
