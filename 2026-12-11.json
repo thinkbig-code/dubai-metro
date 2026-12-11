@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-11T03:53:23Z",
+ "generated": "2026-12-11T16:29:36Z",
  "start": "2026-11-11",
  "end": "2026-12-12",
  "total": {
-  "total": 638,
+  "total": 643,
   "total_events": 189,
-  "total_utc": 638,
+  "total_utc": 643,
   "stats": [
    {
     "day": "2026-11-11",
@@ -641,7 +641,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 218
+    "monthly": 223
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 11,
-    "weekly": 24
+    "weekly": 29
    },
    {
     "day": "2026-12-10",
@@ -927,13 +927,13 @@
      0,
      0,
      0,
+     1,
+     1,
+     1,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 1
+    "daily": 6
    },
    {
     "day": "2026-12-12",
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 93,
+   "count": 94,
    "daily": {
     "2026-11-11": 12,
     "2026-11-12": 7,
@@ -1043,7 +1043,8 @@
     "2026-12-05": 1,
     "2026-12-06": 3,
     "2026-12-08": 7,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 1
    }
   },
   {
@@ -1204,6 +1205,22 @@
    }
   },
   {
+   "path": "/destinations/al-ghurair-centre",
+   "path_id": 117012967,
+   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-11-14": 1,
+    "2026-11-16": 1,
+    "2026-11-23": 1,
+    "2026-11-24": 2,
+    "2026-11-25": 1,
+    "2026-12-05": 1,
+    "2026-12-11": 2
+   }
+  },
+  {
    "path": "visit/return/-",
    "path_id": 110878762,
    "title": "en",
@@ -1222,18 +1239,20 @@
    }
   },
   {
-   "path": "/destinations/al-ghurair-centre",
-   "path_id": 117012967,
-   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
+   "path": "/destinations/indian-consulate-dubai",
+   "path_id": 112289662,
+   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
    "event": false,
-   "count": 7,
+   "count": 8,
    "daily": {
+    "2026-11-12": 1,
+    "2026-11-13": 1,
     "2026-11-14": 1,
-    "2026-11-16": 1,
-    "2026-11-23": 1,
-    "2026-11-24": 2,
-    "2026-11-25": 1,
-    "2026-12-05": 1
+    "2026-11-18": 1,
+    "2026-11-19": 1,
+    "2026-11-21": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1
    }
   },
   {
@@ -1248,22 +1267,6 @@
     "2026-11-22": 1,
     "2026-12-02": 1,
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/destinations/indian-consulate-dubai",
-   "path_id": 112289662,
-   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-11-12": 1,
-    "2026-11-13": 1,
-    "2026-11-14": 1,
-    "2026-11-18": 1,
-    "2026-11-19": 1,
-    "2026-11-21": 1,
-    "2026-12-10": 1
    }
   },
   {
@@ -2999,6 +3002,16 @@
    }
   },
   {
+   "path": "/destinations/dubai-mall",
+   "path_id": 110484997,
+   "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-11": 1
+   }
+  },
+  {
    "path": "map_station_click/palmgw/-",
    "path_id": 110484363,
    "title": "en|home|desktop",
@@ -3111,9 +3124,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 449,
+  "visits": 454,
   "events_total": 189,
-  "goatcounter_total_with_events": 638,
+  "goatcounter_total_with_events": 643,
   "page_loads_by_day": {
    "2026-11-11": 27,
    "2026-11-12": 23,
@@ -3145,7 +3158,7 @@
    "2026-12-08": 24,
    "2026-12-09": 8,
    "2026-12-10": 11,
-   "2026-12-11": 1
+   "2026-12-11": 6
   },
   "visitor_days_by_day": {
    "2026-11-12": 2,
@@ -3418,7 +3431,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 83
+    "count": 84
    },
    {
     "name": "(direct or unknown)",
@@ -3489,6 +3502,16 @@
    {
     "name": "Google",
     "count": 7
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 2
+   }
+  ],
+  "/destinations/indian-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 8
    }
   ],
   "/destinations/jw-marriott-marquis-dubai": [
@@ -3499,12 +3522,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/destinations/indian-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 7
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -4018,7 +4035,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 83
+    "count": 84
    },
    {
     "path": "/destinations/times-square-center",
@@ -4041,11 +4058,11 @@
     "count": 9
    },
    {
-    "path": "/destinations/al-ghurair-centre",
-    "count": 7
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 8
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/al-ghurair-centre",
     "count": 7
    },
    {
@@ -4321,6 +4338,12 @@
     "count": 1
    }
   ],
+  "duckduckgo.com": [
+   {
+    "path": "/destinations/al-ghurair-centre",
+    "count": 2
+   }
+  ],
   "dubaimetro.fyi/destinations/pakistan-consulate-dubai": [
    {
     "path": "/lines/red-line",
@@ -4360,7 +4383,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 280,
+   "count": 283,
    "ref_scheme": "g"
   },
   {
@@ -4393,6 +4416,12 @@
    "ref_scheme": "g"
   },
   {
+   "id": "duckduckgo.com",
+   "name": "duckduckgo.com",
+   "count": 2,
+   "ref_scheme": "h"
+  },
+  {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
    "count": 1,
@@ -4409,7 +4438,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 605
+   "count": 610
   },
   {
    "id": "deu",
@@ -4461,12 +4490,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 524
+   "count": 528
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 30
+   "count": 31
   },
   {
    "id": "IN",
@@ -4608,7 +4637,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 519
+   "count": 523
   },
   {
    "id": "tablet",
@@ -4618,7 +4647,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 91
+   "count": 92
   },
   {
    "id": "desktophd",
@@ -4635,12 +4664,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 346
+   "count": 348
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 288
+   "count": 291
   },
   {
    "id": "Firefox",
@@ -4652,12 +4681,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 281
+   "count": 284
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 237
+   "count": 238
   },
   {
    "id": "Windows",
@@ -4667,7 +4696,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 32
+   "count": 33
   },
   {
    "id": "macOS",
