@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-12T11:30:23Z",
+ "generated": "2026-12-12T15:39:16Z",
  "start": "2026-11-12",
  "end": "2026-12-13",
  "total": {
-  "total": 608,
-  "total_events": 175,
-  "total_utc": 602,
+  "total": 610,
+  "total_events": 176,
+  "total_utc": 604,
   "stats": [
    {
     "day": "2026-11-12",
@@ -611,7 +611,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 230
+    "monthly": 232
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 12,
-    "weekly": 25
+    "weekly": 27
    },
    {
     "day": "2026-12-11",
@@ -935,7 +935,7 @@
      0,
      0,
      0,
-     0,
+     2,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 6
    },
    {
     "day": "2026-12-13",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 94,
+   "count": 95,
    "daily": {
     "2026-11-12": 11,
     "2026-11-13": 13,
@@ -1011,7 +1011,7 @@
     "2026-12-08": 6,
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-12": 1
+    "2026-12-12": 2
    }
   },
   {
@@ -1052,7 +1052,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 29,
+   "count": 30,
    "daily": {
     "2026-11-12": 1,
     "2026-11-13": 1,
@@ -1072,7 +1072,8 @@
     "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-07": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-12": 1
    }
   },
   {
@@ -3068,9 +3069,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 433,
-  "events_total": 175,
-  "goatcounter_total_with_events": 608,
+  "visits": 434,
+  "events_total": 176,
+  "goatcounter_total_with_events": 610,
   "page_loads_by_day": {
    "2026-11-12": 23,
    "2026-11-13": 38,
@@ -3102,7 +3103,7 @@
    "2026-12-09": 8,
    "2026-12-10": 11,
    "2026-12-11": 9,
-   "2026-12-12": 3
+   "2026-12-12": 4
   },
   "visitor_days_by_day": {
    "2026-11-12": 2,
@@ -3126,14 +3127,15 @@
    "2026-12-05": 1,
    "2026-12-06": 1,
    "2026-12-07": 1,
-   "2026-12-09": 2
+   "2026-12-09": 2,
+   "2026-12-12": 1
   },
-  "visitor_days": 38,
-  "return_rate": 0.237,
+  "visitor_days": 39,
+  "return_rate": 0.231,
   "routes": 19,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.39,
+  "routes_per_visitor_day": 0.38,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.071,
@@ -3151,7 +3153,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 29,
+   "new": 30,
    "return": 9
   },
   "top_routes": [
@@ -3321,7 +3323,7 @@
    },
    {
     "name": "Google",
-    "count": 2
+    "count": 3
    },
    {
     "name": "Yandex",
@@ -4046,6 +4048,10 @@
     "count": 4
    },
    {
+    "path": "/",
+    "count": 3
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 3
    },
@@ -4064,10 +4070,6 @@
    {
     "path": "/destinations/dubai-police-general-headquarters",
     "count": 3
-   },
-   {
-    "path": "/",
-    "count": 2
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
@@ -4319,7 +4321,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 272,
+   "count": 274,
    "ref_scheme": "g"
   },
   {
@@ -4379,7 +4381,7 @@
   {
    "id": "deu",
    "name": "German",
-   "count": 12
+   "count": 14
   },
   {
    "id": "rus",
@@ -4426,7 +4428,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 494
+   "count": 496
   },
   {
    "id": "US",
@@ -4573,7 +4575,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 487
+   "count": 489
   },
   {
    "id": "tablet",
@@ -4605,7 +4607,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 272
+   "count": 274
   },
   {
    "id": "Firefox",
@@ -4617,7 +4619,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 264
+   "count": 266
   },
   {
    "id": "Android",

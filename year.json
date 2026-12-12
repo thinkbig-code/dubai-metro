@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-12T11:31:26Z",
+ "generated": "2026-12-12T15:40:17Z",
  "start": "2025-12-12",
  "end": "2026-12-13",
  "total": {
-  "total": 1330,
-  "total_events": 495,
-  "total_utc": 1330,
+  "total": 1332,
+  "total_events": 496,
+  "total_utc": 1332,
   "stats": [
    {
     "day": "2025-12-12",
@@ -10669,7 +10669,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 230
+    "monthly": 232
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 9,
-    "weekly": 13
+    "weekly": 15
    },
    {
     "day": "2026-12-12",
@@ -10993,7 +10993,7 @@
      0,
      0,
      0,
-     0,
+     2,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 6
    },
    {
     "day": "2026-12-13",
@@ -11041,7 +11041,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 257,
+   "count": 258,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11105,7 +11105,7 @@
     "2026-12-08": 6,
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-12": 1
+    "2026-12-12": 2
    }
   },
   {
@@ -11157,7 +11157,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 89,
+   "count": 90,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11202,7 +11202,8 @@
     "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-07": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-12": 1
    }
   },
   {
@@ -15262,9 +15263,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 835,
-  "events_total": 495,
-  "goatcounter_total_with_events": 1330,
+  "visits": 836,
+  "events_total": 496,
+  "goatcounter_total_with_events": 1332,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15337,7 +15338,7 @@
    "2026-12-09": 8,
    "2026-12-10": 11,
    "2026-12-11": 9,
-   "2026-12-12": 3
+   "2026-12-12": 4
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15388,10 +15389,11 @@
    "2026-12-05": 1,
    "2026-12-06": 1,
    "2026-12-07": 1,
-   "2026-12-09": 2
+   "2026-12-09": 2,
+   "2026-12-12": 1
   },
-  "visitor_days": 106,
-  "return_rate": 0.16,
+  "visitor_days": 107,
+  "return_rate": 0.159,
   "routes": 67,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
@@ -15425,7 +15427,7 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 89,
+   "new": 90,
    "return": 17
   },
   "top_routes": [
@@ -15598,12 +15600,12 @@
     "count": 7
    },
    {
-    "name": "www.bing.com",
+    "name": "Google",
     "count": 5
    },
    {
-    "name": "Google",
-    "count": 4
+    "name": "www.bing.com",
+    "count": 5
    },
    {
     "name": "Yandex",
@@ -16480,24 +16482,6 @@
     "count": 1
    }
   ],
-  "www.bing.com": [
-   {
-    "path": "/",
-    "count": 5
-   },
-   {
-    "path": "/zh.html",
-    "count": 2
-   },
-   {
-    "path": "/nearest-station",
-    "count": 1
-   },
-   {
-    "path": "/ar.html",
-    "count": 1
-   }
-  ],
   "Google": [
    {
     "path": "/nearest-station",
@@ -16568,6 +16552,10 @@
     "count": 6
    },
    {
+    "path": "/",
+    "count": 5
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 5
    },
@@ -16590,10 +16578,6 @@
    {
     "path": "/destinations/dubai-land-department",
     "count": 5
-   },
-   {
-    "path": "/",
-    "count": 4
    },
    {
     "path": "/destinations/dubai-hospital",
@@ -16701,6 +16685,24 @@
    },
    {
     "path": "/stations/city-centre-deira",
+    "count": 1
+   }
+  ],
+  "www.bing.com": [
+   {
+    "path": "/",
+    "count": 5
+   },
+   {
+    "path": "/zh.html",
+    "count": 2
+   },
+   {
+    "path": "/nearest-station",
+    "count": 1
+   },
+   {
+    "path": "/ar.html",
     "count": 1
    }
   ],
@@ -16879,7 +16881,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 457,
+   "count": 459,
    "ref_scheme": "g"
   },
   {
@@ -16973,7 +16975,7 @@
   {
    "id": "deu",
    "name": "German",
-   "count": 14
+   "count": 16
   },
   {
    "id": "ara",
@@ -17030,7 +17032,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1063
+   "count": 1065
   },
   {
    "id": "US",
@@ -17252,7 +17254,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 984
+   "count": 986
   },
   {
    "id": "tablet",
@@ -17284,7 +17286,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 543
+   "count": 545
   },
   {
    "id": "Firefox",
@@ -17300,7 +17302,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 531
+   "count": 533
   },
   {
    "id": "Android",
