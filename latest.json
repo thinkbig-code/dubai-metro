@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-13T03:19:05Z",
+ "generated": "2026-12-13T14:30:17Z",
  "start": "2026-11-13",
  "end": "2026-12-14",
  "total": {
-  "total": 590,
+  "total": 598,
   "total_events": 172,
-  "total_utc": 588,
+  "total_utc": 596,
   "stats": [
    {
     "day": "2026-11-13",
@@ -581,7 +581,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 247
+    "monthly": 255
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 9,
-    "weekly": 30
+    "weekly": 38
    },
    {
     "day": "2026-12-12",
@@ -926,24 +926,24 @@
      1,
      0,
      0,
+     1,
      0,
      0,
+     1,
+     2,
+     1,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     1,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 2
+    "daily": 10
    },
    {
     "day": "2026-12-14",
@@ -1117,7 +1117,7 @@
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
    "event": false,
-   "count": 12,
+   "count": 13,
    "daily": {
     "2026-11-19": 2,
     "2026-11-20": 1,
@@ -1128,7 +1128,27 @@
     "2026-12-04": 1,
     "2026-12-07": 1,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "/destinations/st-mary-s-catholic-church",
+   "path_id": 111037420,
+   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-11-23": 2,
+    "2026-11-24": 1,
+    "2026-12-01": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -1149,24 +1169,6 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-12": 1
-   }
-  },
-  {
-   "path": "/destinations/st-mary-s-catholic-church",
-   "path_id": 111037420,
-   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-11-22": 1,
-    "2026-11-23": 2,
-    "2026-11-24": 1,
-    "2026-12-01": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-09": 1
    }
   },
   {
@@ -1250,6 +1252,21 @@
    }
   },
   {
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 2
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -1311,6 +1328,21 @@
    }
   },
   {
+   "path": "/destinations/pakistan-consulate-dubai",
+   "path_id": 112004545,
+   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-25": 1,
+    "2026-11-27": 1,
+    "2026-11-30": 1,
+    "2026-12-07": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/american-hospital-dubai",
    "path_id": 111868353,
    "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
@@ -1325,17 +1357,17 @@
    }
   },
   {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "path": "/destinations/international-modern-hospital",
+   "path_id": 118056711,
+   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
    "event": false,
    "count": 5,
    "daily": {
-    "2026-11-20": 1,
-    "2026-12-02": 1,
-    "2026-12-03": 1,
+    "2026-11-18": 1,
+    "2026-11-27": 1,
+    "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-13": 1
    }
   },
   {
@@ -1363,20 +1395,6 @@
     "2026-11-16": 2,
     "2026-11-19": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/destinations/pakistan-consulate-dubai",
-   "path_id": 112004545,
-   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-25": 1,
-    "2026-11-27": 1,
-    "2026-11-30": 1,
-    "2026-12-07": 1,
-    "2026-12-10": 1
    }
   },
   {
@@ -1427,19 +1445,6 @@
     "2026-11-28": 1,
     "2026-11-30": 2,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/international-modern-hospital",
-   "path_id": 118056711,
-   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-18": 1,
-    "2026-11-27": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1
    }
   },
   {
@@ -1560,6 +1565,18 @@
    "count": 3,
    "daily": {
     "2026-11-16": 3
+   }
+  },
+  {
+   "path": "/destinations/al-khaleej-centre",
+   "path_id": 115737347,
+   "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -1783,17 +1800,6 @@
    }
   },
   {
-   "path": "/destinations/al-khaleej-centre",
-   "path_id": 115737347,
-   "title": "Al Khaleej Centre Metro Station: Sharaf DG (Green Line), 4 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-06": 1,
-    "2026-12-08": 1
-   }
-  },
-  {
    "path": "/stations",
    "path_id": 115021481,
    "title": "Dubai Metro Stations: Full List with Old and New Names",
@@ -1867,6 +1873,16 @@
    "daily": {
     "2026-11-18": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/alserkal-avenue",
+   "path_id": 135333060,
+   "title": "Alserkal Avenue Metro Station: Garmin (Red Line), 24 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
    }
   },
   {
@@ -3052,9 +3068,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 418,
+  "visits": 426,
   "events_total": 172,
-  "goatcounter_total_with_events": 590,
+  "goatcounter_total_with_events": 598,
   "page_loads_by_day": {
    "2026-11-13": 36,
    "2026-11-14": 28,
@@ -3086,7 +3102,7 @@
    "2026-12-10": 11,
    "2026-12-11": 9,
    "2026-12-12": 11,
-   "2026-12-13": 2
+   "2026-12-13": 10
   },
   "visitor_days_by_day": {
    "2026-11-13": 2,
@@ -3116,7 +3132,7 @@
   "return_rate": 0.195,
   "routes": 19,
   "routes_not_found": 0,
-  "routes_per_visit": 0.05,
+  "routes_per_visit": 0.04,
   "routes_per_visitor_day": 0.37,
   "share_rate": 0.0,
   "shares": {},
@@ -3397,13 +3413,13 @@
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
-    "count": 12
+    "count": 13
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 9
+    "count": 10
    },
    {
     "name": "(direct or unknown)",
@@ -3438,6 +3454,20 @@
     "count": 7
    }
   ],
+  "/destinations/dubai-festival-city-mall": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -3470,6 +3500,16 @@
     "count": 1
    }
   ],
+  "/destinations/pakistan-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/american-hospital-dubai": [
    {
     "name": "Google",
@@ -3480,7 +3520,7 @@
     "count": 2
    }
   ],
-  "/destinations/dubai-festival-city-mall": [
+  "/destinations/international-modern-hospital": [
    {
     "name": "Google",
     "count": 4
@@ -3506,16 +3546,6 @@
     "count": 2
    }
   ],
-  "/destinations/pakistan-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
   "/stations/al-ghubaiba": [
    {
     "name": "(direct or unknown)",
@@ -3536,16 +3566,6 @@
    {
     "name": "Google",
     "count": 4
-   }
-  ],
-  "/destinations/international-modern-hospital": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/destinations/aster-hospital-al-qusais": [
@@ -3619,6 +3639,12 @@
   "/destinations/egyptian-consulate-dubai": [
    {
     "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
+  "/destinations/al-khaleej-centre": [
+   {
+    "name": "Google",
     "count": 3
    }
   ],
@@ -3706,12 +3732,6 @@
     "count": 2
    }
   ],
-  "/destinations/al-khaleej-centre": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
   "/stations": [
    {
     "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
@@ -3744,6 +3764,12 @@
    {
     "name": "Google",
     "count": 2
+   }
+  ],
+  "/destinations/alserkal-avenue": [
+   {
+    "name": "Google",
+    "count": 1
    }
   ],
   "/destinations/dubai-marina": [
@@ -3811,12 +3837,6 @@
     "name": "chatgpt.com",
     "count": 1
    }
-  ],
-  "/destinations/mall-of-the-emirates": [
-   {
-    "name": "Google",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -3874,11 +3894,11 @@
     "count": 2
    },
    {
-    "path": "/destinations/jw-marriott-marquis-dubai",
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 1
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
+    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 1
    },
    {
@@ -3886,11 +3906,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/dubai-hospital",
+    "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/dubai-hospital",
     "count": 1
    },
    {
@@ -3950,16 +3970,16 @@
     "count": 15
    },
    {
+    "path": "/destinations/meena-bazaar",
+    "count": 13
+   },
+   {
     "path": "/destinations/etihad-rail-dubai",
     "count": 12
    },
    {
-    "path": "/destinations/meena-bazaar",
-    "count": 12
-   },
-   {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 9
+    "count": 10
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -3990,6 +4010,14 @@
     "count": 6
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 5
+   },
+   {
+    "path": "/destinations/pakistan-consulate-dubai",
+    "count": 5
+   },
+   {
     "path": "/destinations/aster-hospital-mankhool",
     "count": 5
    },
@@ -3998,11 +4026,7 @@
     "count": 4
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
-    "count": 4
-   },
-   {
-    "path": "/destinations/pakistan-consulate-dubai",
+    "path": "/destinations/international-modern-hospital",
     "count": 4
    },
    {
@@ -4030,11 +4054,11 @@
     "count": 3
    },
    {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/dubai-media-city",
     "count": 3
    },
    {
-    "path": "/destinations/dubai-media-city",
+    "path": "/destinations/al-khaleej-centre",
     "count": 3
    },
    {
@@ -4082,10 +4106,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/al-khaleej-centre",
-    "count": 2
-   },
-   {
     "path": "/destinations/coca-cola-arena",
     "count": 2
    },
@@ -4114,6 +4134,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/alserkal-avenue",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-marina",
     "count": 1
    },
@@ -4135,10 +4159,6 @@
    },
    {
     "path": "/destinations/dubai-frame",
-    "count": 1
-   },
-   {
-    "path": "/destinations/mall-of-the-emirates",
     "count": 1
    }
   ],
@@ -4226,6 +4246,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 1
+   },
+   {
     "path": "/de.html",
     "count": 1
    },
@@ -4283,7 +4307,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 266,
+   "count": 273,
    "ref_scheme": "g"
   },
   {
@@ -4306,7 +4330,7 @@
   {
    "id": "Yahoo",
    "name": "Yahoo",
-   "count": 7,
+   "count": 8,
    "ref_scheme": "g"
   },
   {
@@ -4338,7 +4362,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 557
+   "count": 565
   },
   {
    "id": "deu",
@@ -4385,7 +4409,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 473
+   "count": 480
   },
   {
    "id": "US",
@@ -4488,6 +4512,11 @@
    "count": 1
   },
   {
+   "id": "IE",
+   "name": "Ireland",
+   "count": 1
+  },
+  {
    "id": "LT",
    "name": "Republic of Lithuania",
    "count": 1
@@ -4512,7 +4541,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 467
+   "count": 475
   },
   {
    "id": "tablet",
@@ -4539,12 +4568,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 317
+   "count": 323
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 269
+   "count": 271
   },
   {
    "id": "Firefox",
@@ -4556,12 +4585,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 261
+   "count": 263
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 205
+   "count": 211
   },
   {
    "id": "Windows",
