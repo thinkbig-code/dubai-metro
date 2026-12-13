@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-13T14:30:17Z",
+ "generated": "2026-12-13T18:29:57Z",
  "start": "2026-11-13",
  "end": "2026-12-14",
  "total": {
-  "total": 598,
-  "total_events": 172,
-  "total_utc": 596,
+  "total": 615,
+  "total_events": 184,
+  "total_utc": 613,
   "stats": [
    {
     "day": "2026-11-13",
@@ -581,7 +581,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 255
+    "monthly": 272
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 9,
-    "weekly": 38
+    "weekly": 55
    },
    {
     "day": "2026-12-12",
@@ -937,13 +937,13 @@
      0,
      1,
      1,
-     0,
-     0,
+     2,
+     15,
      0,
      0,
      0
     ],
-    "daily": 10
+    "daily": 27
    },
    {
     "day": "2026-12-14",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 87,
+   "count": 90,
    "daily": {
     "2026-11-13": 13,
     "2026-11-14": 10,
@@ -1010,7 +1010,8 @@
     "2026-12-08": 6,
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-12": 5
+    "2026-12-12": 5,
+    "2026-12-13": 3
    }
   },
   {
@@ -1051,7 +1052,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 33,
+   "count": 36,
    "daily": {
     "2026-11-13": 1,
     "2026-11-14": 2,
@@ -1071,7 +1072,8 @@
     "2026-12-05": 1,
     "2026-12-07": 1,
     "2026-12-09": 1,
-    "2026-12-12": 5
+    "2026-12-12": 5,
+    "2026-12-13": 3
    }
   },
   {
@@ -1187,6 +1189,23 @@
    }
   },
   {
+   "path": "/destinations/rashid-hospital",
+   "path_id": 112804201,
+   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
+   "event": false,
+   "count": 10,
+   "daily": {
+    "2026-11-14": 1,
+    "2026-11-20": 1,
+    "2026-11-23": 1,
+    "2026-11-26": 1,
+    "2026-12-01": 1,
+    "2026-12-07": 3,
+    "2026-12-09": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/al-ghurair-centre",
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
@@ -1200,22 +1219,6 @@
     "2026-11-25": 1,
     "2026-12-05": 1,
     "2026-12-11": 2
-   }
-  },
-  {
-   "path": "/destinations/rashid-hospital",
-   "path_id": 112804201,
-   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-11-14": 1,
-    "2026-11-20": 1,
-    "2026-11-23": 1,
-    "2026-11-26": 1,
-    "2026-12-01": 1,
-    "2026-12-07": 3,
-    "2026-12-09": 1
    }
   },
   {
@@ -1498,6 +1501,19 @@
    }
   },
   {
+   "path": "/ru.html",
+   "path_id": 109203485,
+   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-23": 1,
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-media-city",
    "path_id": 124832871,
    "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
@@ -1615,18 +1631,6 @@
    }
   },
   {
-   "path": "/ru.html",
-   "path_id": 109203485,
-   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1
-   }
-  },
-  {
    "path": "station_link/to/p_dubai_land_department",
    "path_id": 132894965,
    "title": "en|home",
@@ -1634,6 +1638,17 @@
    "count": 2,
    "daily": {
     "2026-12-07": 2
+   }
+  },
+  {
+   "path": "station/dmcc/from",
+   "path_id": 132630659,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -1854,6 +1869,17 @@
    }
   },
   {
+   "path": "geo/fail/-",
+   "path_id": 110447348,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-15": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "route_from_station_click/sobha/-",
    "path_id": 110294730,
    "title": "en",
@@ -1873,6 +1899,66 @@
    "daily": {
     "2026-11-18": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "view/dmcc/p_etihad_rail_al_yalayis_station",
+   "path_id": 135498529,
+   "title": "ru|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "route/dmcc/p_etihad_rail_al_yalayis_station",
+   "path_id": 135498425,
+   "title": "ru|swap|ok|first_place_search",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "view/p_etihad_rail_al_yalayis_station/dmcc",
+   "path_id": 135498312,
+   "title": "ru|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "route/p_etihad_rail_al_yalayis_station/dmcc",
+   "path_id": 135498195,
+   "title": "ru|search|ok|first_place_search",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "station/dmcc/to",
+   "path_id": 135498194,
+   "title": "ru|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "place/p_etihad_rail_al_yalayis_station/from",
+   "path_id": 135498173,
+   "title": "ru|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
    }
   },
   {
@@ -2129,16 +2215,6 @@
    "path": "route/dmcc/p_al_ghubaiba_bus_station",
    "path_id": 132630660,
    "title": "en|search|ok|first_geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-06": 1
-   }
-  },
-  {
-   "path": "station/dmcc/from",
-   "path_id": 132630659,
-   "title": "en|name",
    "event": true,
    "count": 1,
    "daily": {
@@ -2846,6 +2922,16 @@
    }
   },
   {
+   "path": "place/p_etihad_rail_al_yalayis_station/to",
+   "path_id": 117429587,
+   "title": "en|alias",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/almas-tower",
    "path_id": 116363768,
    "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
@@ -2986,16 +3072,6 @@
    }
   },
   {
-   "path": "geo/fail/-",
-   "path_id": 110447348,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-15": 1
-   }
-  },
-  {
    "path": "place/p_dxb_airport_terminal_3/to",
    "path_id": 110326886,
    "title": "en|name",
@@ -3068,9 +3144,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 426,
-  "events_total": 172,
-  "goatcounter_total_with_events": 598,
+  "visits": 431,
+  "events_total": 184,
+  "goatcounter_total_with_events": 615,
   "page_loads_by_day": {
    "2026-11-13": 36,
    "2026-11-14": 28,
@@ -3102,7 +3178,7 @@
    "2026-12-10": 11,
    "2026-12-11": 9,
    "2026-12-12": 11,
-   "2026-12-13": 10
+   "2026-12-13": 15
   },
   "visitor_days_by_day": {
    "2026-11-13": 2,
@@ -3126,17 +3202,18 @@
    "2026-12-06": 1,
    "2026-12-07": 1,
    "2026-12-09": 2,
-   "2026-12-12": 5
+   "2026-12-12": 5,
+   "2026-12-13": 3
   },
-  "visitor_days": 41,
-  "return_rate": 0.195,
-  "routes": 19,
+  "visitor_days": 44,
+  "return_rate": 0.182,
+  "routes": 21,
   "routes_not_found": 0,
-  "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.37,
+  "routes_per_visit": 0.05,
+  "routes_per_visitor_day": 0.39,
   "share_rate": 0.0,
   "shares": {},
-  "failed_search_rate": 0.071,
+  "failed_search_rate": 0.056,
   "failed_searches": [
    {
     "name": "jumpers",
@@ -3147,14 +3224,22 @@
    "denied": 12,
    "ok": 27,
    "far": 13,
-   "outside": 1,
-   "fail": 1
+   "fail": 2,
+   "outside": 1
   },
   "visitors_new_return": {
-   "new": 33,
+   "new": 36,
    "return": 8
   },
   "top_routes": [
+   {
+    "name": "dmcc > p_etihad_rail_al_yalayis_station",
+    "count": 1
+   },
+   {
+    "name": "p_etihad_rail_al_yalayis_station > dmcc",
+    "count": 1
+   },
    {
     "name": "moe > p_dxb_airport_terminal_3",
     "count": 1
@@ -3206,14 +3291,6 @@
    {
     "name": "p_dxb_airport_terminal_3 > p_al_ghurair_centre",
     "count": 1
-   },
-   {
-    "name": "sobha > moe",
-    "count": 1
-   },
-   {
-    "name": "bk > moe",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -3222,8 +3299,16 @@
     "count": 4
    },
    {
+    "name": "dmcc",
+    "count": 2
+   },
+   {
     "name": "bk",
     "count": 2
+   },
+   {
+    "name": "p_etihad_rail_al_yalayis_station",
+    "count": 1
    },
    {
     "name": "moe",
@@ -3238,10 +3323,6 @@
     "count": 1
    },
    {
-    "name": "dmcc",
-    "count": 1
-   },
-   {
     "name": "burjuman",
     "count": 1
    },
@@ -3251,10 +3332,6 @@
    },
    {
     "name": "at3",
-    "count": 1
-   },
-   {
-    "name": "lp",
     "count": 1
    }
   ],
@@ -3270,6 +3347,14 @@
    {
     "name": "moe",
     "count": 2
+   },
+   {
+    "name": "p_etihad_rail_al_yalayis_station",
+    "count": 1
+   },
+   {
+    "name": "dmcc",
+    "count": 1
    },
    {
     "name": "et",
@@ -3290,14 +3375,6 @@
    {
     "name": "p_dubai_frame",
     "count": 1
-   },
-   {
-    "name": "p_dubai_hospital",
-    "count": 1
-   },
-   {
-    "name": "dhcc",
-    "count": 1
    }
   ]
  },
@@ -3305,7 +3382,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 35
+    "count": 36
    },
    {
     "name": "dubaimetro.fyi",
@@ -3313,11 +3390,11 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 11
+    "count": 12
    },
    {
     "name": "chatgpt.com",
-    "count": 5
+    "count": 6
    },
    {
     "name": "Google",
@@ -3432,6 +3509,12 @@
     "count": 10
    }
   ],
+  "/destinations/rashid-hospital": [
+   {
+    "name": "Google",
+    "count": 10
+   }
+  ],
   "/destinations/al-ghurair-centre": [
    {
     "name": "Google",
@@ -3440,12 +3523,6 @@
    {
     "name": "duckduckgo.com",
     "count": 2
-   }
-  ],
-  "/destinations/rashid-hospital": [
-   {
-    "name": "Google",
-    "count": 9
    }
   ],
   "/destinations/creek-park": [
@@ -3600,6 +3677,16 @@
     "count": 1
    }
   ],
+  "/ru.html": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-media-city": [
    {
     "name": "Google",
@@ -3679,16 +3766,6 @@
    },
    {
     "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
-   }
-  ],
-  "/ru.html": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ],
@@ -3843,7 +3920,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 35
+    "count": 36
    }
   ],
   "dubaimetro.fyi": [
@@ -3859,7 +3936,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/stations/equiti",
@@ -3937,7 +4014,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/ru.html",
@@ -3983,7 +4060,7 @@
    },
    {
     "path": "/destinations/rashid-hospital",
-    "count": 9
+    "count": 10
    },
    {
     "path": "/destinations/al-ghurair-centre",
@@ -4054,6 +4131,10 @@
     "count": 3
    },
    {
+    "path": "/ru.html",
+    "count": 3
+   },
+   {
     "path": "/destinations/dubai-media-city",
     "count": 3
    },
@@ -4079,10 +4160,6 @@
    },
    {
     "path": "/de.html",
-    "count": 2
-   },
-   {
-    "path": "/ru.html",
     "count": 2
    },
    {
@@ -4307,25 +4384,25 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 273,
+   "count": 284,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 88,
+   "count": 90,
    "ref_scheme": "o"
+  },
+  {
+   "id": "chatgpt.com",
+   "name": "chatgpt.com",
+   "count": 13,
+   "ref_scheme": "c"
   },
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
    "count": 12,
    "ref_scheme": "h"
-  },
-  {
-   "id": "chatgpt.com",
-   "name": "chatgpt.com",
-   "count": 12,
-   "ref_scheme": "c"
   },
   {
    "id": "Yahoo",
@@ -4348,7 +4425,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 1,
+   "count": 2,
    "ref_scheme": "h"
   },
   {
@@ -4362,17 +4439,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 565
-  },
-  {
-   "id": "deu",
-   "name": "German",
-   "count": 14
+   "count": 568
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 10
+   "count": 20
+  },
+  {
+   "id": "deu",
+   "name": "German",
+   "count": 18
   },
   {
    "id": "zho",
@@ -4409,7 +4486,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 480
+   "count": 481
   },
   {
    "id": "US",
@@ -4422,6 +4499,11 @@
    "count": 18
   },
   {
+   "id": "CH",
+   "name": "Switzerland",
+   "count": 15
+  },
+  {
    "id": "HK",
    "name": "Hong Kong",
    "count": 11
@@ -4429,6 +4511,11 @@
   {
    "id": "DE",
    "name": "Germany",
+   "count": 10
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
    "count": 6
   },
   {
@@ -4437,18 +4524,8 @@
    "count": 5
   },
   {
-   "id": "CH",
-   "name": "Switzerland",
-   "count": 5
-  },
-  {
    "id": "CN",
    "name": "China",
-   "count": 4
-  },
-  {
-   "id": "GB",
-   "name": "United Kingdom",
    "count": 4
   },
   {
@@ -4541,7 +4618,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 475
+   "count": 488
   },
   {
    "id": "tablet",
@@ -4551,7 +4628,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 96
+   "count": 100
   },
   {
    "id": "desktophd",
@@ -4568,12 +4645,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 323
+   "count": 330
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 271
+   "count": 281
   },
   {
    "id": "Firefox",
@@ -4585,17 +4662,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 263
+   "count": 273
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 211
+   "count": 214
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 71
+   "count": 75
   },
   {
    "id": "Linux",

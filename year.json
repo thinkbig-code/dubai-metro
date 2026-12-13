@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-13T14:31:30Z",
+ "generated": "2026-12-13T18:31:10Z",
  "start": "2025-12-13",
  "end": "2026-12-14",
  "total": {
-  "total": 1355,
-  "total_events": 502,
-  "total_utc": 1355,
+  "total": 1372,
+  "total_events": 514,
+  "total_utc": 1372,
   "stats": [
    {
     "day": "2025-12-13",
@@ -10639,7 +10639,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 255
+    "monthly": 272
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      0
     ],
     "daily": 19,
-    "weekly": 29
+    "weekly": 46
    },
    {
     "day": "2026-12-13",
@@ -10995,13 +10995,13 @@
      0,
      1,
      1,
-     0,
-     0,
+     2,
+     15,
      0,
      0,
      0
     ],
-    "daily": 10
+    "daily": 27
    },
    {
     "day": "2026-12-14",
@@ -11041,7 +11041,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 261,
+   "count": 264,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11105,7 +11105,8 @@
     "2026-12-08": 6,
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-12": 5
+    "2026-12-12": 5,
+    "2026-12-13": 3
    }
   },
   {
@@ -11158,7 +11159,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 94,
+   "count": 97,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11204,7 +11205,8 @@
     "2026-12-05": 1,
     "2026-12-07": 1,
     "2026-12-09": 1,
-    "2026-12-12": 5
+    "2026-12-12": 5,
+    "2026-12-13": 3
    }
   },
   {
@@ -11306,6 +11308,31 @@
    }
   },
   {
+   "path": "/destinations/rashid-hospital",
+   "path_id": 112804201,
+   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
+   "event": false,
+   "count": 19,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-10-26": 2,
+    "2026-10-27": 1,
+    "2026-11-05": 1,
+    "2026-11-07": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 1,
+    "2026-11-12": 1,
+    "2026-11-14": 1,
+    "2026-11-20": 1,
+    "2026-11-23": 1,
+    "2026-11-26": 1,
+    "2026-12-01": 1,
+    "2026-12-07": 3,
+    "2026-12-09": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/indian-consulate-dubai",
    "path_id": 112289662,
    "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
@@ -11350,30 +11377,6 @@
     "2026-12-06": 2,
     "2026-12-07": 1,
     "2026-12-11": 2
-   }
-  },
-  {
-   "path": "/destinations/rashid-hospital",
-   "path_id": 112804201,
-   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
-   "event": false,
-   "count": 18,
-   "daily": {
-    "2026-10-19": 1,
-    "2026-10-26": 2,
-    "2026-10-27": 1,
-    "2026-11-05": 1,
-    "2026-11-07": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-11-12": 1,
-    "2026-11-14": 1,
-    "2026-11-20": 1,
-    "2026-11-23": 1,
-    "2026-11-26": 1,
-    "2026-12-01": 1,
-    "2026-12-07": 3,
-    "2026-12-09": 1
    }
   },
   {
@@ -11529,6 +11532,22 @@
    }
   },
   {
+   "path": "/ru.html",
+   "path_id": 109203485,
+   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-02": 1,
+    "2026-11-02": 2,
+    "2026-11-07": 2,
+    "2026-11-23": 1,
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-festival-city-mall",
    "path_id": 121584169,
    "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
@@ -11590,21 +11609,6 @@
     "2026-11-16": 2,
     "2026-11-19": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/ru.html",
-   "path_id": 109203485,
-   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-02": 1,
-    "2026-11-02": 2,
-    "2026-11-07": 2,
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1
    }
   },
   {
@@ -11727,6 +11731,21 @@
     "2026-11-02": 1,
     "2026-11-05": 1,
     "2026-12-11": 1
+   }
+  },
+  {
+   "path": "geo/fail/-",
+   "path_id": 110447348,
+   "title": "en",
+   "event": true,
+   "count": 6,
+   "daily": {
+    "2026-10-08": 1,
+    "2026-11-07": 1,
+    "2026-11-11": 1,
+    "2026-11-12": 1,
+    "2026-11-15": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -11872,20 +11891,6 @@
     "2026-10-20": 1,
     "2026-11-13": 1,
     "2026-11-29": 1
-   }
-  },
-  {
-   "path": "geo/fail/-",
-   "path_id": 110447348,
-   "title": "en",
-   "event": true,
-   "count": 5,
-   "daily": {
-    "2026-10-08": 1,
-    "2026-11-07": 1,
-    "2026-11-11": 1,
-    "2026-11-12": 1,
-    "2026-11-15": 1
    }
   },
   {
@@ -12348,6 +12353,17 @@
    }
   },
   {
+   "path": "station/dmcc/from",
+   "path_id": 132630659,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/jbr",
    "path_id": 130931362,
    "title": "JBR (Jumeirah Beach Residence) Tram Stop: Jumeirah Beach Residence 2",
@@ -12519,6 +12535,17 @@
    "daily": {
     "2026-11-02": 1,
     "2026-11-13": 1
+   }
+  },
+  {
+   "path": "place/p_etihad_rail_al_yalayis_station/to",
+   "path_id": 117429587,
+   "title": "en|alias",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -12795,6 +12822,66 @@
    }
   },
   {
+   "path": "view/dmcc/p_etihad_rail_al_yalayis_station",
+   "path_id": 135498529,
+   "title": "ru|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "route/dmcc/p_etihad_rail_al_yalayis_station",
+   "path_id": 135498425,
+   "title": "ru|swap|ok|first_place_search",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "view/p_etihad_rail_al_yalayis_station/dmcc",
+   "path_id": 135498312,
+   "title": "ru|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "route/p_etihad_rail_al_yalayis_station/dmcc",
+   "path_id": 135498195,
+   "title": "ru|search|ok|first_place_search",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "station/dmcc/to",
+   "path_id": 135498194,
+   "title": "ru|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
+   "path": "place/p_etihad_rail_al_yalayis_station/from",
+   "path_id": 135498173,
+   "title": "ru|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/destinations/alserkal-avenue",
    "path_id": 135333060,
    "title": "Alserkal Avenue Metro Station: Garmin (Red Line), 24 min walk",
@@ -13048,16 +13135,6 @@
    "path": "route/dmcc/p_al_ghubaiba_bus_station",
    "path_id": 132630660,
    "title": "en|search|ok|first_geo",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-06": 1
-   }
-  },
-  {
-   "path": "station/dmcc/from",
-   "path_id": 132630659,
-   "title": "en|name",
    "event": true,
    "count": 1,
    "daily": {
@@ -13978,16 +14055,6 @@
    "path": "route/p_dubai_internet_city/p_etihad_rail_al_yalayis_station",
    "path_id": 117429588,
    "title": "en|search|ok|first_landing",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-01": 1
-   }
-  },
-  {
-   "path": "place/p_etihad_rail_al_yalayis_station/to",
-   "path_id": 117429587,
-   "title": "en|alias",
    "event": true,
    "count": 1,
    "daily": {
@@ -15287,9 +15354,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 853,
-  "events_total": 502,
-  "goatcounter_total_with_events": 1355,
+  "visits": 858,
+  "events_total": 514,
+  "goatcounter_total_with_events": 1372,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15363,7 +15430,7 @@
    "2026-12-10": 11,
    "2026-12-11": 9,
    "2026-12-12": 11,
-   "2026-12-13": 10
+   "2026-12-13": 15
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15415,21 +15482,22 @@
    "2026-12-06": 1,
    "2026-12-07": 1,
    "2026-12-09": 2,
-   "2026-12-12": 5
+   "2026-12-12": 5,
+   "2026-12-13": 3
   },
-  "visitor_days": 111,
-  "return_rate": 0.153,
-  "routes": 67,
+  "visitor_days": 114,
+  "return_rate": 0.149,
+  "routes": 69,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
-  "routes_per_visitor_day": 0.42,
-  "share_rate": 0.045,
+  "routes_per_visitor_day": 0.43,
+  "share_rate": 0.043,
   "shares": {
    "qr": 1,
    "copy": 1,
    "whatsapp": 1
   },
-  "failed_search_rate": 0.052,
+  "failed_search_rate": 0.048,
   "failed_searches": [
    {
     "name": "jumpers",
@@ -15446,13 +15514,13 @@
   ],
   "nearest_station": {
    "denied": 25,
+   "fail": 6,
    "ok": 54,
    "far": 20,
-   "fail": 5,
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 94,
+   "new": 97,
    "return": 17
   },
   "top_routes": [
@@ -15467,6 +15535,14 @@
    {
     "name": "p_dubai_mall > p_dxb_airport_terminal_3",
     "count": 2
+   },
+   {
+    "name": "dmcc > p_etihad_rail_al_yalayis_station",
+    "count": 1
+   },
+   {
+    "name": "p_etihad_rail_al_yalayis_station > dmcc",
+    "count": 1
    },
    {
     "name": "moe > p_dxb_airport_terminal_3",
@@ -15507,14 +15583,6 @@
    {
     "name": "lp > union",
     "count": 1
-   },
-   {
-    "name": "danube > p_dxb_airport_terminal_3",
-    "count": 1
-   },
-   {
-    "name": "garmin > danube",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -15551,11 +15619,11 @@
     "count": 2
    },
    {
-    "name": "qiyadah",
+    "name": "dmcc",
     "count": 2
    },
    {
-    "name": "wtc",
+    "name": "qiyadah",
     "count": 2
    }
   ],
@@ -15577,6 +15645,14 @@
     "count": 4
    },
    {
+    "name": "p_etihad_rail_al_yalayis_station",
+    "count": 3
+   },
+   {
+    "name": "dmcc",
+    "count": 3
+   },
+   {
     "name": "union",
     "count": 3
    },
@@ -15591,14 +15667,6 @@
    {
     "name": "bk",
     "count": 2
-   },
-   {
-    "name": "dhcc",
-    "count": 2
-   },
-   {
-    "name": "adcb",
-    "count": 2
    }
   ]
  },
@@ -15606,11 +15674,11 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 108
+    "count": 109
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 65
+    "count": 66
    },
    {
     "name": "dubaimetro.fyi",
@@ -15622,7 +15690,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 7
+    "count": 8
    },
    {
     "name": "Google",
@@ -15739,6 +15807,16 @@
     "count": 1
    }
   ],
+  "/destinations/rashid-hospital": [
+   {
+    "name": "Google",
+    "count": 18
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/indian-consulate-dubai": [
    {
     "name": "Google",
@@ -15746,16 +15824,6 @@
    }
   ],
   "/destinations/times-square-center": [
-   {
-    "name": "Google",
-    "count": 17
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/rashid-hospital": [
    {
     "name": "Google",
     "count": 17
@@ -15843,6 +15911,24 @@
     "count": 1
    }
   ],
+  "/ru.html": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-festival-city-mall": [
    {
     "name": "Google",
@@ -15892,24 +15978,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/ru.html": [
-   {
-    "name": "chatgpt.com",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi",
     "count": 1
    }
   ],
@@ -16296,7 +16364,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 108
+    "count": 109
    },
    {
     "path": "/stations/equiti",
@@ -16418,7 +16486,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 65
+    "count": 66
    },
    {
     "path": "/map",
@@ -16456,7 +16524,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 7
+    "count": 8
    },
    {
     "path": "/ru.html",
@@ -16475,11 +16543,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/times-square-center",
+    "path": "/destinations/rashid-hospital",
     "count": 1
    },
    {
-    "path": "/destinations/rashid-hospital",
+    "path": "/destinations/times-square-center",
     "count": 1
    },
    {
@@ -16533,11 +16601,11 @@
     "count": 19
    },
    {
-    "path": "/destinations/times-square-center",
-    "count": 17
+    "path": "/destinations/rashid-hospital",
+    "count": 18
    },
    {
-    "path": "/destinations/rashid-hospital",
+    "path": "/destinations/times-square-center",
     "count": 17
    },
    {
@@ -16633,6 +16701,10 @@
     "count": 4
    },
    {
+    "path": "/ru.html",
+    "count": 3
+   },
+   {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 3
    },
@@ -16663,10 +16735,6 @@
    {
     "path": "/destinations/american-university-in-dubai",
     "count": 3
-   },
-   {
-    "path": "/ru.html",
-    "count": 2
    },
    {
     "path": "/lines/red-line",
@@ -16922,12 +16990,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 469,
+   "count": 480,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 392,
+   "count": 394,
    "ref_scheme": "o"
   },
   {
@@ -16939,7 +17007,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 35,
+   "count": 36,
    "ref_scheme": "c"
   },
   {
@@ -16979,14 +17047,14 @@
    "ref_scheme": "c"
   },
   {
-   "id": "web.telegram.org",
-   "name": "web.telegram.org",
-   "count": 1,
+   "id": "chatgpt.com",
+   "name": "chatgpt.com",
+   "count": 2,
    "ref_scheme": "h"
   },
   {
-   "id": "chatgpt.com",
-   "name": "chatgpt.com",
+   "id": "web.telegram.org",
+   "name": "web.telegram.org",
    "count": 1,
    "ref_scheme": "h"
   },
@@ -17001,22 +17069,22 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1264
+   "count": 1267
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 30
+   "count": 40
+  },
+  {
+   "id": "deu",
+   "name": "German",
+   "count": 20
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
    "count": 17
-  },
-  {
-   "id": "deu",
-   "name": "German",
-   "count": 16
   },
   {
    "id": "ara",
@@ -17073,7 +17141,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1075
+   "count": 1076
   },
   {
    "id": "US",
@@ -17088,17 +17156,22 @@
   {
    "id": "DE",
    "name": "Germany",
-   "count": 13
+   "count": 17
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "count": 15
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "count": 14
   },
   {
    "id": "HK",
    "name": "Hong Kong",
    "count": 13
-  },
-  {
-   "id": "GB",
-   "name": "United Kingdom",
-   "count": 12
   },
   {
    "id": "NL",
@@ -17129,11 +17202,6 @@
    "id": "CA",
    "name": "Canada",
    "count": 6
-  },
-  {
-   "id": "CH",
-   "name": "Switzerland",
-   "count": 5
   },
   {
    "id": "ID",
@@ -17295,7 +17363,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1005
+   "count": 1018
   },
   {
    "id": "tablet",
@@ -17305,7 +17373,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 269
+   "count": 273
   },
   {
    "id": "desktophd",
@@ -17322,12 +17390,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 789
+   "count": 796
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 557
+   "count": 567
   },
   {
    "id": "Firefox",
@@ -17343,17 +17411,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 544
+   "count": 554
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 462
+   "count": 465
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 195
+   "count": 199
   },
   {
    "id": "macOS",
