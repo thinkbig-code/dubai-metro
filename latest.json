@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-16T12:30:32Z",
+ "generated": "2026-12-16T12:53:38Z",
  "start": "2026-11-16",
  "end": "2026-12-17",
  "total": {
-  "total": 580,
+  "total": 581,
   "total_events": 160,
-  "total_utc": 579,
+  "total_utc": 580,
   "stats": [
    {
     "day": "2026-11-16",
@@ -491,7 +491,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 355
+    "monthly": 356
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 26,
-    "weekly": 83
+    "weekly": 84
    },
    {
     "day": "2026-12-15",
@@ -934,7 +934,7 @@
      0,
      2,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 21
+    "daily": 22
    },
    {
     "day": "2026-12-17",
@@ -1398,6 +1398,18 @@
    }
   },
   {
+   "path": "/stations/sharaf-dg",
+   "path_id": 127805294,
+   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 2
+   }
+  },
+  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -1579,18 +1591,6 @@
     "2026-12-02": 1,
     "2026-12-10": 1,
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/stations/sharaf-dg",
-   "path_id": 127805294,
-   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -3055,9 +3055,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 420,
+  "visits": 421,
   "events_total": 160,
-  "goatcounter_total_with_events": 580,
+  "goatcounter_total_with_events": 581,
   "page_loads_by_day": {
    "2026-11-16": 13,
    "2026-11-17": 4,
@@ -3089,7 +3089,7 @@
    "2026-12-13": 15,
    "2026-12-14": 13,
    "2026-12-15": 28,
-   "2026-12-16": 18
+   "2026-12-16": 19
   },
   "visitor_days_by_day": {
    "2026-11-16": 2,
@@ -3535,6 +3535,20 @@
     "count": 4
    }
   ],
+  "/stations/sharaf-dg": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi/lines/green-line",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/destinations/ain-dubai": [
    {
     "name": "(direct or unknown)",
@@ -3647,20 +3661,6 @@
    {
     "name": "Google",
     "count": 3
-   }
-  ],
-  "/stations/sharaf-dg": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
    }
   ],
   "/destinations/dubai-media-city": [
@@ -3933,6 +3933,10 @@
     "count": 2
    },
    {
+    "path": "/stations/sharaf-dg",
+    "count": 2
+   },
+   {
     "path": "/destinations/ain-dubai",
     "count": 2
    },
@@ -3978,10 +3982,6 @@
    },
    {
     "path": "/destinations/dubai-marina",
-    "count": 1
-   },
-   {
-    "path": "/stations/sharaf-dg",
     "count": 1
    },
    {
@@ -4355,19 +4355,19 @@
     "count": 1
    }
   ],
-  "dubaimetro.fyi/stations": [
+  "dubaimetro.fyi/lines/green-line": [
    {
-    "path": "/map",
+    "path": "/stations/sharaf-dg",
     "count": 1
    }
   ],
   "dubaimetro.fyi/destinations/pakistan-consulate-dubai": [
    {
-    "path": "/lines/red-line",
+    "path": "/stations/sharaf-dg",
     "count": 1
    },
    {
-    "path": "/stations/sharaf-dg",
+    "path": "/lines/red-line",
     "count": 1
    },
    {
@@ -4375,9 +4375,9 @@
     "count": 1
    }
   ],
-  "dubaimetro.fyi/lines/green-line": [
+  "dubaimetro.fyi/stations": [
    {
-    "path": "/stations/sharaf-dg",
+    "path": "/map",
     "count": 1
    }
   ],
@@ -4421,7 +4421,7 @@
   },
   {
    "name": "",
-   "count": 135,
+   "count": 136,
    "ref_scheme": "o"
   },
   {
@@ -4477,7 +4477,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 531
+   "count": 532
   },
   {
    "id": "rus",
@@ -4534,7 +4534,7 @@
   {
    "id": "US",
    "name": "United States",
-   "count": 66
+   "count": 67
   },
   {
    "id": "IN",
@@ -4681,7 +4681,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 135
+   "count": 136
   },
   {
    "id": "desktophd",
@@ -4698,7 +4698,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 322
+   "count": 323
   },
   {
    "id": "Safari",
@@ -4730,7 +4730,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 62
+   "count": 63
   },
   {
    "id": "macOS",

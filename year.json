@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-16T12:31:33Z",
+ "generated": "2026-12-16T12:54:39Z",
  "start": "2025-12-16",
  "end": "2026-12-17",
  "total": {
-  "total": 1455,
+  "total": 1456,
   "total_events": 538,
-  "total_utc": 1455,
+  "total_utc": 1456,
   "stats": [
    {
     "day": "2025-12-16",
@@ -10549,7 +10549,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 355
+    "monthly": 356
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      5
     ],
     "daily": 36,
-    "weekly": 57
+    "weekly": 58
    },
    {
     "day": "2026-12-16",
@@ -10992,7 +10992,7 @@
      0,
      2,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 21
+    "daily": 22
    },
    {
     "day": "2026-12-17",
@@ -12004,6 +12004,18 @@
    }
   },
   {
+   "path": "/stations/sharaf-dg",
+   "path_id": 127805294,
+   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 2
+   }
+  },
+  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -12216,18 +12228,6 @@
     "2026-12-02": 1,
     "2026-12-10": 1,
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/stations/sharaf-dg",
-   "path_id": 127805294,
-   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -15558,9 +15558,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 917,
+  "visits": 918,
   "events_total": 538,
-  "goatcounter_total_with_events": 1455,
+  "goatcounter_total_with_events": 1456,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15637,7 +15637,7 @@
    "2026-12-13": 15,
    "2026-12-14": 13,
    "2026-12-15": 28,
-   "2026-12-16": 18
+   "2026-12-16": 19
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16391,6 +16391,20 @@
     "count": 4
    }
   ],
+  "/stations/sharaf-dg": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi/lines/green-line",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/destinations/ain-dubai": [
    {
     "name": "(direct or unknown)",
@@ -16493,20 +16507,6 @@
    {
     "name": "Google",
     "count": 3
-   }
-  ],
-  "/stations/sharaf-dg": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
    }
   ],
   "/destinations/dubai-media-city": [
@@ -16657,6 +16657,10 @@
     "count": 2
    },
    {
+    "path": "/stations/sharaf-dg",
+    "count": 2
+   },
+   {
     "path": "/destinations/ain-dubai",
     "count": 2
    },
@@ -16726,10 +16730,6 @@
    },
    {
     "path": "/destinations/dubai-marina",
-    "count": 1
-   },
-   {
-    "path": "/stations/sharaf-dg",
     "count": 1
    },
    {
@@ -17257,7 +17257,7 @@
   },
   {
    "name": "",
-   "count": 444,
+   "count": 445,
    "ref_scheme": "o"
   },
   {
@@ -17337,7 +17337,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1345
+   "count": 1346
   },
   {
    "id": "rus",
@@ -17419,7 +17419,7 @@
   {
    "id": "US",
    "name": "United States",
-   "count": 128
+   "count": 129
   },
   {
    "id": "IN",
@@ -17656,7 +17656,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 316
+   "count": 317
   },
   {
    "id": "desktophd",
@@ -17673,7 +17673,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 864
+   "count": 865
   },
   {
    "id": "Safari",
@@ -17709,7 +17709,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 94
+   "count": 95
   },
   {
    "id": "macOS",
