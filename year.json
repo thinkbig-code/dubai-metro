@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-16T12:54:39Z",
+ "generated": "2026-12-16T21:57:22Z",
  "start": "2025-12-16",
  "end": "2026-12-17",
  "total": {
-  "total": 1456,
-  "total_events": 538,
-  "total_utc": 1456,
+  "total": 1466,
+  "total_events": 540,
+  "total_utc": 1466,
   "stats": [
    {
     "day": "2025-12-16",
@@ -10549,7 +10549,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 356
+    "monthly": 366
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      5
     ],
     "daily": 36,
-    "weekly": 58
+    "weekly": 68
    },
    {
     "day": "2026-12-16",
@@ -10993,15 +10993,15 @@
      2,
      1,
      1,
+     1,
+     2,
+     5,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0
     ],
-    "daily": 22
+    "daily": 32
    },
    {
     "day": "2026-12-17",
@@ -11041,7 +11041,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 270,
+   "count": 271,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11109,7 +11109,7 @@
     "2026-12-13": 3,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 3
    }
   },
   {
@@ -11117,7 +11117,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 144,
+   "count": 146,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11156,7 +11156,7 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-15": 4,
-    "2026-12-16": 1
+    "2026-12-16": 3
    }
   },
   {
@@ -11397,7 +11397,7 @@
    "path_id": 110878762,
    "title": "en",
    "event": true,
-   "count": 17,
+   "count": 19,
    "daily": {
     "2026-10-10": 1,
     "2026-11-01": 1,
@@ -11414,7 +11414,8 @@
     "2026-11-24": 1,
     "2026-11-26": 1,
     "2026-12-06": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-16": 2
    }
   },
   {
@@ -11781,6 +11782,19 @@
    }
   },
   {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-09": 3,
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-16": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-mall",
    "path_id": 110484997,
    "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
@@ -11924,18 +11938,6 @@
     "2026-11-24": 1,
     "2026-11-27": 1,
     "2026-12-10": 1
-   }
-  },
-  {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-09": 3,
-    "2026-11-29": 1,
-    "2026-12-15": 1
    }
   },
   {
@@ -12195,6 +12197,17 @@
    }
   },
   {
+   "path": "/stations/union",
+   "path_id": 136229961,
+   "title": "Union Metro Station, Dubai: Red/Green lines",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-15": 1,
+    "2026-12-16": 2
+   }
+  },
+  {
    "path": "/destinations/dubai-marina",
    "path_id": 134677259,
    "title": "Dubai Marina Tram Stop: Dubai Marina (Dubai Tram)",
@@ -12310,6 +12323,18 @@
    "daily": {
     "2026-11-08": 1,
     "2026-11-13": 2
+   }
+  },
+  {
+   "path": "/destinations/saudi-german-hospital-dubai",
+   "path_id": 119409679,
+   "title": "Saudi German Hospital Dubai Metro Station: Dubai Internet City, 14 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-06": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1
    }
   },
   {
@@ -12453,17 +12478,6 @@
     "2026-10-07": 1,
     "2026-10-08": 1,
     "2026-11-14": 1
-   }
-  },
-  {
-   "path": "/stations/union",
-   "path_id": 136229961,
-   "title": "Union Metro Station, Dubai: Red/Green lines",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-15": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -12724,17 +12738,6 @@
    "daily": {
     "2026-11-06": 1,
     "2026-11-09": 1
-   }
-  },
-  {
-   "path": "/destinations/saudi-german-hospital-dubai",
-   "path_id": 119409679,
-   "title": "Saudi German Hospital Dubai Metro Station: Dubai Internet City, 14 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-06": 1,
-    "2026-12-14": 1
    }
   },
   {
@@ -13063,6 +13066,26 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/emirates-towers",
+   "path_id": 136707579,
+   "title": "Emirates Towers Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-16": 1
+   }
+  },
+  {
+   "path": "/stations/al-sufouh",
+   "path_id": 136705015,
+   "title": "Al Sufouh Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-16": 1
    }
   },
   {
@@ -15558,9 +15581,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 918,
-  "events_total": 538,
-  "goatcounter_total_with_events": 1456,
+  "visits": 926,
+  "events_total": 540,
+  "goatcounter_total_with_events": 1466,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15637,7 +15660,7 @@
    "2026-12-13": 15,
    "2026-12-14": 13,
    "2026-12-15": 28,
-   "2026-12-16": 19
+   "2026-12-16": 27
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15693,14 +15716,14 @@
    "2026-12-13": 3,
    "2026-12-14": 2,
    "2026-12-15": 2,
-   "2026-12-16": 2
+   "2026-12-16": 4
   },
-  "visitor_days": 120,
-  "return_rate": 0.142,
+  "visitor_days": 122,
+  "return_rate": 0.156,
   "routes": 70,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
-  "routes_per_visitor_day": 0.42,
+  "routes_per_visitor_day": 0.41,
   "share_rate": 0.043,
   "shares": {
    "qr": 1,
@@ -15731,7 +15754,7 @@
   },
   "visitors_new_return": {
    "new": 103,
-   "return": 17
+   "return": 19
   },
   "top_routes": [
    {
@@ -15884,7 +15907,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 112
+    "count": 113
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
@@ -15966,7 +15989,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 131
+    "count": 133
    },
    {
     "name": "(direct or unknown)",
@@ -16283,6 +16306,16 @@
     "count": 6
    }
   ],
+  "/destinations/atlantis-the-palm": [
+   {
+    "name": "(direct or unknown)",
+    "count": 5
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-mall": [
    {
     "name": "Google",
@@ -16362,16 +16395,6 @@
    },
    {
     "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
-   }
-  ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "dubaimetro.fyi",
     "count": 1
    }
   ],
@@ -16493,6 +16516,12 @@
     "count": 1
    }
   ],
+  "/stations/union": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
   "/destinations/dubai-marina": [
    {
     "name": "Google",
@@ -16545,6 +16574,12 @@
     "count": 3
    }
   ],
+  "/destinations/saudi-german-hospital-dubai": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/al-barsha-pond-park": [
    {
     "name": "Google",
@@ -16567,12 +16602,6 @@
     "count": 1
    }
   ],
-  "/stations/union": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   }
-  ],
   "/stations/max": [
    {
     "name": "(direct or unknown)",
@@ -16582,23 +16611,13 @@
     "name": "openai",
     "count": 1
    }
-  ],
-  "/destinations/dubai-internet-city": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/saudi-german-hospital-dubai",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 112
+    "count": 113
    },
    {
     "path": "/stations/equiti",
@@ -16613,6 +16632,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 5
+   },
+   {
     "path": "/destinations/etihad-rail-dubai",
     "count": 4
    },
@@ -16622,10 +16645,6 @@
    },
    {
     "path": "/destinations/egyptian-consulate-dubai",
-    "count": 4
-   },
-   {
-    "path": "/destinations/atlantis-the-palm",
     "count": 4
    },
    {
@@ -16642,6 +16661,10 @@
    },
    {
     "path": "/destinations/city-centre-deira",
+    "count": 3
+   },
+   {
+    "path": "/stations/union",
     "count": 3
    },
    {
@@ -16666,10 +16689,6 @@
    },
    {
     "path": "/zh.html",
-    "count": 2
-   },
-   {
-    "path": "/stations/union",
     "count": 2
    },
    {
@@ -16742,10 +16761,6 @@
    },
    {
     "path": "/stations/max",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-internet-city",
     "count": 1
    }
   ],
@@ -16852,7 +16867,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 131
+    "count": 133
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -16996,6 +17011,10 @@
    },
    {
     "path": "/destinations/knowledge-park",
+    "count": 3
+   },
+   {
+    "path": "/destinations/saudi-german-hospital-dubai",
     "count": 3
    },
    {
@@ -17240,24 +17259,18 @@
     "path": "/stations/max",
     "count": 1
    }
-  ],
-  "dubaimetro.fyi/destinations/saudi-german-hospital-dubai": [
-   {
-    "path": "/destinations/dubai-internet-city",
-    "count": 1
-   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 497,
+   "count": 501,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 445,
+   "count": 451,
    "ref_scheme": "o"
   },
   {
@@ -17337,7 +17350,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1346
+   "count": 1353
   },
   {
    "id": "rus",
@@ -17347,7 +17360,7 @@
   {
    "id": "deu",
    "name": "German",
-   "count": 20
+   "count": 23
   },
   {
    "id": "(unknown)",
@@ -17414,12 +17427,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1122
+   "count": 1126
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 129
+   "count": 132
   },
   {
    "id": "IN",
@@ -17429,7 +17442,7 @@
   {
    "id": "DE",
    "name": "Germany",
-   "count": 17
+   "count": 19
   },
   {
    "id": "CH",
@@ -17572,6 +17585,11 @@
    "count": 1
   },
   {
+   "id": "AT",
+   "name": "Austria",
+   "count": 1
+  },
+  {
    "id": "BD",
    "name": "Bangladesh",
    "count": 1
@@ -17646,7 +17664,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1047
+   "count": 1054
   },
   {
    "id": "tablet",
@@ -17656,7 +17674,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 317
+   "count": 320
   },
   {
    "id": "desktophd",
@@ -17673,12 +17691,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 865
+   "count": 872
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 582
+   "count": 585
   },
   {
    "id": "Firefox",
@@ -17694,12 +17712,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 569
+   "count": 572
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 479
+   "count": 483
   },
   {
    "id": "Windows",
@@ -17709,7 +17727,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 95
+   "count": 98
   },
   {
    "id": "macOS",
