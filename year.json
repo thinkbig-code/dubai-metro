@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-17T07:23:24Z",
+ "generated": "2026-12-17T10:36:32Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 1476,
+  "total": 1477,
   "total_events": 540,
-  "total_utc": 1476,
+  "total_utc": 1477,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 376
+    "monthly": 377
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 42
+    "weekly": 43
    },
    {
     "day": "2026-12-17",
@@ -10988,7 +10988,7 @@
      3,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 10
+    "daily": 11
    },
    {
     "day": "2026-12-18",
@@ -13094,6 +13094,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/financial-centre",
+   "path_id": 136985095,
+   "title": "Financial Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
    }
   },
   {
@@ -15599,9 +15609,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 936,
+  "visits": 937,
   "events_total": 540,
-  "goatcounter_total_with_events": 1476,
+  "goatcounter_total_with_events": 1477,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15679,7 +15689,7 @@
    "2026-12-14": 13,
    "2026-12-15": 28,
    "2026-12-16": 27,
-   "2026-12-17": 10
+   "2026-12-17": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17284,7 +17294,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 507,
+   "count": 508,
    "ref_scheme": "g"
   },
   {
@@ -17369,7 +17379,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1363
+   "count": 1364
   },
   {
    "id": "rus",
@@ -17456,7 +17466,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 39
+   "count": 40
   },
   {
    "id": "DE",
@@ -17688,7 +17698,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1060
+   "count": 1061
   },
   {
    "id": "tablet",
@@ -17715,7 +17725,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 879
+   "count": 880
   },
   {
    "id": "Safari",
@@ -17741,7 +17751,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 486
+   "count": 487
   },
   {
    "id": "Windows",
