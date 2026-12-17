@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-17T16:58:01Z",
+ "generated": "2026-12-17T21:31:38Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 1485,
+  "total": 1488,
   "total_events": 540,
-  "total_utc": 1485,
+  "total_utc": 1488,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 385
+    "monthly": 388
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 51
+    "weekly": 54
    },
    {
     "day": "2026-12-17",
@@ -10999,15 +10999,15 @@
      1,
      0,
      0,
-     0
+     1
     ],
-    "daily": 19
+    "daily": 20
    },
    {
     "day": "2026-12-18",
     "hourly": [
-     0,
-     0,
+     1,
+     1,
      0,
      0,
      0,
@@ -11031,7 +11031,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 2
    }
   ]
  },
@@ -11117,7 +11117,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 146,
+   "count": 147,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11156,7 +11156,8 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-15": 4,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-18": 1
    }
   },
   {
@@ -11619,6 +11620,23 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-mankhool",
+   "path_id": 115758732,
+   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-10-27": 1,
+    "2026-11-23": 1,
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-12-04": 1,
+    "2026-12-13": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/jw-marriott-marquis-dubai",
    "path_id": 113368505,
    "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
@@ -11663,22 +11681,6 @@
     "2026-11-22": 1,
     "2026-12-02": 1,
     "2026-12-07": 1
-   }
-  },
-  {
-   "path": "/destinations/aster-hospital-mankhool",
-   "path_id": 115758732,
-   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-10-27": 1,
-    "2026-11-23": 1,
-    "2026-11-25": 1,
-    "2026-11-26": 1,
-    "2026-12-04": 1,
-    "2026-12-13": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -13099,6 +13101,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/e-and",
+   "path_id": 137168285,
+   "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
    }
   },
   {
@@ -15614,9 +15626,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 945,
+  "visits": 948,
   "events_total": 540,
-  "goatcounter_total_with_events": 1485,
+  "goatcounter_total_with_events": 1488,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15694,7 +15706,8 @@
    "2026-12-14": 13,
    "2026-12-15": 28,
    "2026-12-16": 27,
-   "2026-12-17": 19
+   "2026-12-17": 20,
+   "2026-12-18": 2
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16023,7 +16036,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 133
+    "count": 134
    },
    {
     "name": "(direct or unknown)",
@@ -16242,6 +16255,16 @@
     "count": 1
    }
   ],
+  "/destinations/aster-hospital-mankhool": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
@@ -16266,16 +16289,6 @@
    {
     "name": "Google",
     "count": 7
-   }
-  ],
-  "/destinations/aster-hospital-mankhool": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/map": [
@@ -16762,11 +16775,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/jw-marriott-marquis-dubai",
+    "path": "/destinations/aster-hospital-mankhool",
     "count": 1
    },
    {
-    "path": "/destinations/aster-hospital-mankhool",
+    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 1
    },
    {
@@ -16913,7 +16926,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 133
+    "count": 134
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -16964,6 +16977,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/aster-hospital-mankhool",
+    "count": 7
+   },
+   {
     "path": "/destinations/creek-park",
     "count": 7
    },
@@ -16977,10 +16994,6 @@
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 6
-   },
-   {
-    "path": "/destinations/aster-hospital-mankhool",
     "count": 6
    },
    {
@@ -17323,7 +17336,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 512,
+   "count": 515,
    "ref_scheme": "g"
   },
   {
@@ -17408,7 +17421,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1372
+   "count": 1375
   },
   {
    "id": "rus",
@@ -17485,7 +17498,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1135
+   "count": 1137
   },
   {
    "id": "US",
@@ -17495,7 +17508,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 40
+   "count": 41
   },
   {
    "id": "DE",
@@ -17727,7 +17740,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1065
+   "count": 1068
   },
   {
    "id": "tablet",
@@ -17754,7 +17767,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 885
+   "count": 888
   },
   {
    "id": "Safari",
@@ -17780,7 +17793,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 488
+   "count": 491
   },
   {
    "id": "Windows",
