@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-17T02:51:18Z",
+ "generated": "2026-12-17T07:23:24Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 1468,
+  "total": 1476,
   "total_events": 540,
-  "total_utc": 1468,
+  "total_utc": 1476,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 368
+    "monthly": 376
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 34
+    "weekly": 42
    },
    {
     "day": "2026-12-17",
@@ -10983,9 +10983,9 @@
      0,
      1,
      1,
-     0,
-     0,
-     0,
+     3,
+     2,
+     3,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 10
    },
    {
     "day": "2026-12-18",
@@ -11319,6 +11319,29 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 21,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-11": 2,
+    "2026-12-14": 2,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/destinations/indian-consulate-dubai",
    "path_id": 112289662,
    "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
@@ -11344,28 +11367,6 @@
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 20,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-11": 2,
-    "2026-12-14": 2
    }
   },
   {
@@ -11424,7 +11425,7 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 14,
+   "count": 15,
    "daily": {
     "2026-10-11": 1,
     "2026-10-25": 1,
@@ -11437,7 +11438,8 @@
     "2026-12-06": 2,
     "2026-12-07": 1,
     "2026-12-09": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-17": 1
    }
   },
   {
@@ -11768,6 +11770,20 @@
    }
   },
   {
+   "path": "/destinations/dubai-hospital",
+   "path_id": 120769817,
+   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-10": 1,
+    "2026-11-19": 1,
+    "2026-12-01": 2,
+    "2026-12-08": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/destinations/canadian-specialist-hospital",
    "path_id": 113313760,
    "title": "Canadian Specialist Hospital Metro Station: Abu Hail, 6 min walk",
@@ -11811,6 +11827,19 @@
    }
   },
   {
+   "path": "/stations/sharaf-dg",
+   "path_id": 127805294,
+   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 2,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "geo/far/centrepoint",
    "path_id": 120799654,
    "title": "en",
@@ -11821,19 +11850,6 @@
     "2026-11-11": 2,
     "2026-11-14": 1,
     "2026-12-12": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-hospital",
-   "path_id": 120769817,
-   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-11-19": 1,
-    "2026-12-01": 2,
-    "2026-12-08": 1
    }
   },
   {
@@ -12019,18 +12035,6 @@
    }
   },
   {
-   "path": "/stations/sharaf-dg",
-   "path_id": 127805294,
-   "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 2
-   }
-  },
-  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -12207,6 +12211,17 @@
     "2026-10-18": 1,
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-15": 2,
+    "2026-12-17": 1
    }
   },
   {
@@ -12483,13 +12498,24 @@
    }
   },
   {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "path": "/destinations/dubai-world-trade-centre",
+   "path_id": 136921503,
+   "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
    "event": false,
    "count": 2,
    "daily": {
-    "2026-12-15": 2
+    "2026-12-17": 2
+   }
+  },
+  {
+   "path": "/stations/al-ittihad-park",
+   "path_id": 136456581,
+   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-17": 1
    }
   },
   {
@@ -13104,16 +13130,6 @@
    "path": "/stations/jumeirah-golf-estates",
    "path_id": 136498275,
    "title": "Jumeirah Golf Estates Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/stations/al-ittihad-park",
-   "path_id": 136456581,
-   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
    "event": false,
    "count": 1,
    "daily": {
@@ -15583,9 +15599,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 928,
+  "visits": 936,
   "events_total": 540,
-  "goatcounter_total_with_events": 1468,
+  "goatcounter_total_with_events": 1476,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15663,7 +15679,7 @@
    "2026-12-14": 13,
    "2026-12-15": 28,
    "2026-12-16": 27,
-   "2026-12-17": 2
+   "2026-12-17": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15725,7 +15741,7 @@
   "return_rate": 0.156,
   "routes": 70,
   "routes_not_found": 0,
-  "routes_per_visit": 0.08,
+  "routes_per_visit": 0.07,
   "routes_per_visitor_day": 0.41,
   "share_rate": 0.043,
   "shares": {
@@ -16043,6 +16059,16 @@
     "count": 1
    }
   ],
+  "/destinations/times-square-center": [
+   {
+    "name": "Google",
+    "count": 20
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/indian-consulate-dubai": [
    {
     "name": "Google",
@@ -16050,16 +16076,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/times-square-center": [
-   {
-    "name": "Google",
-    "count": 19
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ],
@@ -16076,7 +16092,7 @@
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 11
+    "count": 12
    },
    {
     "name": "(direct or unknown)",
@@ -16303,6 +16319,16 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-hospital": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/canadian-specialist-hospital": [
    {
     "name": "Google",
@@ -16329,13 +16355,17 @@
     "count": 1
    }
   ],
-  "/destinations/dubai-hospital": [
-   {
-    "name": "Google",
-    "count": 4
-   },
+  "/stations/sharaf-dg": [
    {
     "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi/lines/green-line",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
     "count": 1
    }
   ],
@@ -16421,20 +16451,6 @@
    {
     "name": "(direct or unknown)",
     "count": 4
-   }
-  ],
-  "/stations/sharaf-dg": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
    }
   ],
   "/destinations/ain-dubai": [
@@ -16525,6 +16541,16 @@
     "count": 1
    }
   ],
+  "/stations/max": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "openai",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-marina": [
    {
     "name": "Google",
@@ -16604,16 +16630,6 @@
     "name": "(direct or unknown)",
     "count": 1
    }
-  ],
-  "/stations/max": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "openai",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -16667,6 +16683,10 @@
     "count": 3
    },
    {
+    "path": "/stations/sharaf-dg",
+    "count": 3
+   },
+   {
     "path": "/destinations/city-centre-deira",
     "count": 3
    },
@@ -16683,15 +16703,15 @@
     "count": 2
    },
    {
-    "path": "/stations/sharaf-dg",
-    "count": 2
-   },
-   {
     "path": "/destinations/ain-dubai",
     "count": 2
    },
    {
     "path": "/zh.html",
+    "count": 2
+   },
+   {
+    "path": "/stations/max",
     "count": 2
    },
    {
@@ -16760,10 +16780,6 @@
    },
    {
     "path": "/destinations/palm-jumeirah-mall",
-    "count": 1
-   },
-   {
-    "path": "/stations/max",
     "count": 1
    }
   ],
@@ -16881,12 +16897,12 @@
     "count": 21
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/times-square-center",
     "count": 20
    },
    {
-    "path": "/destinations/times-square-center",
-    "count": 19
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 20
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -16894,7 +16910,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
@@ -16957,6 +16973,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/dubai-hospital",
+    "count": 5
+   },
+   {
     "path": "/destinations/dubai-mall",
     "count": 5
    },
@@ -16975,10 +16995,6 @@
    {
     "path": "/destinations/dubai-land-department",
     "count": 5
-   },
-   {
-    "path": "/destinations/dubai-hospital",
-    "count": 4
    },
    {
     "path": "/destinations/museum-of-the-future",
@@ -17225,11 +17241,11 @@
     "count": 1
    },
    {
-    "path": "/lines/green-line",
+    "path": "/stations/sharaf-dg",
     "count": 1
    },
    {
-    "path": "/stations/sharaf-dg",
+    "path": "/lines/green-line",
     "count": 1
    }
   ],
@@ -17251,15 +17267,15 @@
     "count": 1
    }
   ],
-  "perplexity": [
-   {
-    "path": "/stations/insurancemarket",
-    "count": 1
-   }
-  ],
   "openai": [
    {
     "path": "/stations/max",
+    "count": 1
+   }
+  ],
+  "perplexity": [
+   {
+    "path": "/stations/insurancemarket",
     "count": 1
    }
   ]
@@ -17268,12 +17284,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 502,
+   "count": 507,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 452,
+   "count": 455,
    "ref_scheme": "o"
   },
   {
@@ -17353,7 +17369,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1355
+   "count": 1363
   },
   {
    "id": "rus",
@@ -17430,12 +17446,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1126
+   "count": 1131
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 133
+   "count": 136
   },
   {
    "id": "IN",
@@ -17672,7 +17688,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1055
+   "count": 1060
   },
   {
    "id": "tablet",
@@ -17682,7 +17698,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 321
+   "count": 324
   },
   {
    "id": "desktophd",
@@ -17699,12 +17715,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 874
+   "count": 879
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 585
+   "count": 588
   },
   {
    "id": "Firefox",
@@ -17720,12 +17736,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 572
+   "count": 575
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 484
+   "count": 486
   },
   {
    "id": "Windows",
@@ -17735,7 +17751,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 99
+   "count": 102
   },
   {
    "id": "macOS",
