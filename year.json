@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-17T10:36:32Z",
+ "generated": "2026-12-17T16:58:01Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 1477,
+  "total": 1485,
   "total_events": 540,
-  "total_utc": 1477,
+  "total_utc": 1485,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 377
+    "monthly": 385
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 43
+    "weekly": 51
    },
    {
     "day": "2026-12-17",
@@ -10990,18 +10990,18 @@
      0,
      1,
      0,
+     1,
      0,
+     2,
+     2,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0
     ],
-    "daily": 11
+    "daily": 19
    },
    {
     "day": "2026-12-18",
@@ -11323,7 +11323,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 21,
+   "count": 22,
    "daily": {
     "2026-10-23": 1,
     "2026-10-25": 1,
@@ -11338,7 +11338,7 @@
     "2026-12-07": 1,
     "2026-12-11": 2,
     "2026-12-14": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
    }
   },
   {
@@ -11484,6 +11484,22 @@
    }
   },
   {
+   "path": "/stations/equiti",
+   "path_id": 125292306,
+   "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-23": 2,
+    "2026-11-24": 2,
+    "2026-11-26": 2,
+    "2026-11-27": 1,
+    "2026-12-03": 2,
+    "2026-12-04": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/destinations/al-ghurair-centre",
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
@@ -11502,18 +11518,20 @@
    }
   },
   {
-   "path": "/stations/equiti",
-   "path_id": 125292306,
-   "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
    "event": false,
    "count": 10,
    "daily": {
-    "2026-11-23": 2,
-    "2026-11-24": 2,
-    "2026-11-26": 2,
-    "2026-11-27": 1,
-    "2026-12-03": 2,
-    "2026-12-04": 1
+    "2026-11-13": 1,
+    "2026-11-20": 1,
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 2,
+    "2026-12-17": 2
    }
   },
   {
@@ -11581,22 +11599,6 @@
     "2026-12-04": 1,
     "2026-12-09": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-13": 1,
-    "2026-11-20": 1,
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1,
-    "2026-12-13": 2
    }
   },
   {
@@ -11741,6 +11743,20 @@
    }
   },
   {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-09": 3,
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-16": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "geo/fail/-",
    "path_id": 110447348,
    "title": "en",
@@ -11799,19 +11815,6 @@
    }
   },
   {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-09": 3,
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-16": 1
-   }
-  },
-  {
    "path": "/destinations/dubai-mall",
    "path_id": 110484997,
    "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
@@ -11824,6 +11827,18 @@
     "2026-11-02": 1,
     "2026-11-05": 1,
     "2026-12-11": 1
+   }
+  },
+  {
+   "path": "/stations/union",
+   "path_id": 136229961,
+   "title": "Union Metro Station, Dubai: Red/Green lines",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-15": 1,
+    "2026-12-16": 2,
+    "2026-12-17": 2
    }
   },
   {
@@ -12007,18 +12022,6 @@
     "2026-10-17": 1,
     "2026-12-07": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/stations/union",
-   "path_id": 136229961,
-   "title": "Union Metro Station, Dubai: Red/Green lines",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-15": 1,
-    "2026-12-16": 2,
-    "2026-12-17": 1
    }
   },
   {
@@ -12258,6 +12261,30 @@
     "2026-12-02": 1,
     "2026-12-10": 1,
     "2026-12-15": 1
+   }
+  },
+  {
+   "path": "/palm-monorail",
+   "path_id": 129445581,
+   "title": "Palm Monorail: Is It Running? Stations and Fares",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-11-30": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
+   "path_id": 125019257,
+   "title": "Dubai Ferry Al Ghubaiba Marine Station Metro Station: Al Ghubaiba",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-11-25": 1,
+    "2026-12-17": 1
    }
   },
   {
@@ -12595,17 +12622,6 @@
    }
   },
   {
-   "path": "/palm-monorail",
-   "path_id": 129445581,
-   "title": "Palm Monorail: Is It Running? Stations and Fares",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
    "path": "/destinations/zabeel-park",
    "path_id": 129103234,
    "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
@@ -12636,17 +12652,6 @@
    "daily": {
     "2026-11-27": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
-   "path_id": 125019257,
-   "title": "Dubai Ferry Al Ghubaiba Marine Station Metro Station: Al Ghubaiba",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-22": 1,
-    "2026-11-25": 1
    }
   },
   {
@@ -15609,9 +15614,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 937,
+  "visits": 945,
   "events_total": 540,
-  "goatcounter_total_with_events": 1477,
+  "goatcounter_total_with_events": 1485,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15689,7 +15694,7 @@
    "2026-12-14": 13,
    "2026-12-15": 28,
    "2026-12-16": 27,
-   "2026-12-17": 11
+   "2026-12-17": 19
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16072,7 +16077,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 20
+    "count": 21
    },
    {
     "name": "chatgpt.com",
@@ -16133,6 +16138,16 @@
     "count": 1
    }
   ],
+  "/stations/equiti": [
+   {
+    "name": "(direct or unknown)",
+    "count": 10
+   },
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/destinations/al-ghurair-centre": [
    {
     "name": "Google",
@@ -16143,10 +16158,18 @@
     "count": 2
    }
   ],
-  "/stations/equiti": [
+  "/destinations/dubai-festival-city-mall": [
+   {
+    "name": "Google",
+    "count": 8
+   },
    {
     "name": "(direct or unknown)",
-    "count": 10
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
    }
   ],
   "/destinations/gdrfa-immigration-al-jafiliya": [
@@ -16206,20 +16229,6 @@
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 1
-   }
-  ],
-  "/destinations/dubai-festival-city-mall": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
     "count": 1
    }
   ],
@@ -16329,6 +16338,16 @@
     "count": 1
    }
   ],
+  "/destinations/atlantis-the-palm": [
+   {
+    "name": "(direct or unknown)",
+    "count": 6
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-hospital": [
    {
     "name": "Google",
@@ -16345,16 +16364,6 @@
     "count": 6
    }
   ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 5
-   },
-   {
-    "name": "dubaimetro.fyi",
-    "count": 1
-   }
-  ],
   "/destinations/dubai-mall": [
    {
     "name": "Google",
@@ -16363,6 +16372,12 @@
    {
     "name": "chatgpt.com",
     "count": 1
+   }
+  ],
+  "/stations/union": [
+   {
+    "name": "(direct or unknown)",
+    "count": 5
    }
   ],
   "/stations/sharaf-dg": [
@@ -16449,12 +16464,6 @@
    {
     "name": "Facebook",
     "count": 2
-   }
-  ],
-  "/stations/union": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
    }
   ],
   "/stations/al-ghubaiba": [
@@ -16577,6 +16586,30 @@
     "count": 3
    }
   ],
+  "/palm-monorail": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
+  "/destinations/dubai-ferry-al-ghubaiba-marine-station": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-media-city": [
    {
     "name": "Google",
@@ -16624,22 +16657,6 @@
     "name": "Google",
     "count": 3
    }
-  ],
-  "/destinations/american-university-in-dubai": [
-   {
-    "name": "Google",
-    "count": 3
-   }
-  ],
-  "/destinations/palm-jumeirah-mall": [
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -16657,11 +16674,15 @@
     "count": 8
    },
    {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 6
+   },
+   {
     "path": "/ar.html",
     "count": 5
    },
    {
-    "path": "/destinations/atlantis-the-palm",
+    "path": "/stations/union",
     "count": 5
    },
    {
@@ -16674,10 +16695,6 @@
    },
    {
     "path": "/destinations/egyptian-consulate-dubai",
-    "count": 4
-   },
-   {
-    "path": "/stations/union",
     "count": 4
    },
    {
@@ -16733,11 +16750,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/al-jalila-children-s-specialty-hospital",
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 1
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
+    "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 1
    },
    {
@@ -16785,11 +16802,15 @@
     "count": 1
    },
    {
-    "path": "/stations/insurancemarket",
+    "path": "/palm-monorail",
     "count": 1
    },
    {
-    "path": "/destinations/palm-jumeirah-mall",
+    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
+    "count": 1
+   },
+   {
+    "path": "/stations/insurancemarket",
     "count": 1
    }
   ],
@@ -16842,10 +16863,6 @@
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 2
-   },
-   {
-    "path": "/destinations/palm-jumeirah-mall",
     "count": 2
    },
    {
@@ -16908,7 +16925,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 20
+    "count": 21
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -16935,6 +16952,10 @@
     "count": 9
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 8
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 7
    },
@@ -16952,10 +16973,6 @@
    },
    {
     "path": "/destinations/american-hospital-dubai",
-    "count": 6
-   },
-   {
-    "path": "/destinations/dubai-festival-city-mall",
     "count": 6
    },
    {
@@ -17051,10 +17068,6 @@
     "count": 3
    },
    {
-    "path": "/destinations/american-university-in-dubai",
-    "count": 3
-   },
-   {
     "path": "/lines/red-line",
     "count": 2
    },
@@ -17075,8 +17088,16 @@
     "count": 2
    },
    {
+    "path": "/palm-monorail",
+    "count": 2
+   },
+   {
     "path": "/de.html",
     "count": 2
+   },
+   {
+    "path": "/stations/equiti",
+    "count": 1
    },
    {
     "path": "/destinations/egyptian-consulate-dubai",
@@ -17084,6 +17105,10 @@
    },
    {
     "path": "/destinations/city-centre-deira",
+    "count": 1
+   },
+   {
+    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    }
   ],
@@ -17154,6 +17179,10 @@
    },
    {
     "path": "/stations",
+    "count": 1
+   },
+   {
+    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    },
    {
@@ -17294,12 +17323,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 508,
+   "count": 512,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 455,
+   "count": 459,
    "ref_scheme": "o"
   },
   {
@@ -17379,7 +17408,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1364
+   "count": 1372
   },
   {
    "id": "rus",
@@ -17456,12 +17485,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1131
+   "count": 1135
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 136
+   "count": 140
   },
   {
    "id": "IN",
@@ -17698,7 +17727,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1061
+   "count": 1065
   },
   {
    "id": "tablet",
@@ -17708,7 +17737,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 324
+   "count": 328
   },
   {
    "id": "desktophd",
@@ -17725,12 +17754,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 880
+   "count": 885
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 588
+   "count": 591
   },
   {
    "id": "Firefox",
@@ -17746,12 +17775,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 575
+   "count": 578
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 487
+   "count": 488
   },
   {
    "id": "Windows",
@@ -17761,7 +17790,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 102
+   "count": 106
   },
   {
    "id": "macOS",
