@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-18T14:25:38Z",
+ "generated": "2026-12-18T19:17:17Z",
  "start": "2026-11-18",
  "end": "2026-12-19",
  "total": {
-  "total": 612,
-  "total_events": 164,
-  "total_utc": 610,
+  "total": 617,
+  "total_events": 165,
+  "total_utc": 615,
   "stats": [
    {
     "day": "2026-11-18",
@@ -430,7 +430,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 408
+    "monthly": 413
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 74
+    "weekly": 79
    },
    {
     "day": "2026-12-17",
@@ -938,12 +938,12 @@
      1,
      3,
      0,
-     0,
-     0,
+     2,
+     3,
      0,
      0
     ],
-    "daily": 22
+    "daily": 27
    },
    {
     "day": "2026-12-19",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 73,
+   "count": 74,
    "daily": {
     "2026-11-18": 1,
     "2026-11-20": 3,
@@ -1010,7 +1010,7 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 3,
-    "2026-12-18": 3
+    "2026-12-18": 4
    }
   },
   {
@@ -1018,7 +1018,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 61,
+   "count": 62,
    "daily": {
     "2026-11-19": 2,
     "2026-11-20": 3,
@@ -1043,7 +1043,7 @@
     "2026-12-13": 1,
     "2026-12-15": 4,
     "2026-12-16": 3,
-    "2026-12-18": 4
+    "2026-12-18": 5
    }
   },
   {
@@ -1051,7 +1051,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 38,
+   "count": 39,
    "daily": {
     "2026-11-20": 1,
     "2026-11-21": 1,
@@ -1072,7 +1072,8 @@
     "2026-12-13": 3,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-18": 1
    }
   },
   {
@@ -1426,6 +1427,20 @@
    }
   },
   {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-16": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/stations/al-ghubaiba",
    "path_id": 130646383,
    "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
@@ -1436,6 +1451,19 @@
     "2026-12-03": 1,
     "2026-12-05": 1,
     "2026-12-12": 1
+   }
+  },
+  {
+   "path": "/palm-monorail",
+   "path_id": 129445581,
+   "title": "Palm Monorail: Is It Running? Stations and Fares",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-11-30": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -1525,19 +1553,6 @@
    }
   },
   {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-16": 1,
-    "2026-12-17": 1
-   }
-  },
-  {
    "path": "/ru.html",
    "path_id": 109203485,
    "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
@@ -1607,18 +1622,6 @@
     "2026-12-02": 1,
     "2026-12-10": 1,
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/palm-monorail",
-   "path_id": 129445581,
-   "title": "Palm Monorail: Is It Running? Stations and Fares",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-11-30": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -3139,9 +3142,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 448,
-  "events_total": 164,
-  "goatcounter_total_with_events": 612,
+  "visits": 452,
+  "events_total": 165,
+  "goatcounter_total_with_events": 617,
   "page_loads_by_day": {
    "2026-11-18": 6,
    "2026-11-19": 7,
@@ -3173,7 +3176,7 @@
    "2026-12-15": 28,
    "2026-12-16": 27,
    "2026-12-17": 20,
-   "2026-12-18": 16
+   "2026-12-18": 20
   },
   "visitor_days_by_day": {
    "2026-11-18": 1,
@@ -3198,10 +3201,10 @@
    "2026-12-14": 2,
    "2026-12-15": 2,
    "2026-12-16": 4,
-   "2026-12-18": 1
+   "2026-12-18": 2
   },
-  "visitor_days": 46,
-  "return_rate": 0.174,
+  "visitor_days": 47,
+  "return_rate": 0.17,
   "routes": 17,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
@@ -3223,7 +3226,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 38,
+   "new": 39,
    "return": 8
   },
   "top_routes": [
@@ -3380,12 +3383,12 @@
     "count": 25
    },
    {
-    "name": "dubaimetro.fyi",
+    "name": "(direct or unknown)",
     "count": 15
    },
    {
-    "name": "(direct or unknown)",
-    "count": 14
+    "name": "dubaimetro.fyi",
+    "count": 15
    },
    {
     "name": "chatgpt.com",
@@ -3435,7 +3438,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 49
+    "count": 50
    },
    {
     "name": "(direct or unknown)",
@@ -3638,10 +3641,30 @@
     "count": 1
    }
   ],
+  "/destinations/atlantis-the-palm": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 2
+   }
+  ],
   "/stations/al-ghubaiba": [
    {
     "name": "(direct or unknown)",
     "count": 4
+   }
+  ],
+  "/palm-monorail": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 2
    }
   ],
   "/map": [
@@ -3700,16 +3723,6 @@
     "count": 4
    }
   ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "dubaimetro.fyi",
-    "count": 1
-   }
-  ],
   "/ru.html": [
    {
     "name": "Google",
@@ -3750,16 +3763,6 @@
    {
     "name": "Google",
     "count": 3
-   }
-  ],
-  "/palm-monorail": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/destinations/zabeel-park": [
@@ -3978,24 +3981,10 @@
     "count": 25
    }
   ],
-  "dubaimetro.fyi": [
-   {
-    "path": "/",
-    "count": 15
-   },
-   {
-    "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 1
-   },
-   {
-    "path": "/destinations/atlantis-the-palm",
-    "count": 1
-   }
-  ],
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/stations/equiti",
@@ -4039,6 +4028,10 @@
    },
    {
     "path": "/destinations/american-hospital-dubai",
+    "count": 2
+   },
+   {
+    "path": "/palm-monorail",
     "count": 2
    },
    {
@@ -4094,10 +4087,6 @@
     "count": 1
    },
    {
-    "path": "/palm-monorail",
-    "count": 1
-   },
-   {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    },
@@ -4134,6 +4123,20 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi": [
+   {
+    "path": "/",
+    "count": 15
+   },
+   {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 2
+   },
+   {
+    "path": "/destinations/al-zahra-hospital-dubai",
+    "count": 1
+   }
+  ],
   "chatgpt.com": [
    {
     "path": "/",
@@ -4155,7 +4158,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 49
+    "count": 50
    },
    {
     "path": "/destinations/times-square-center",
@@ -4270,15 +4273,15 @@
     "count": 3
    },
    {
+    "path": "/palm-monorail",
+    "count": 2
+   },
+   {
     "path": "/lines/red-line",
     "count": 2
    },
    {
     "path": "/destinations/dubai-marina",
-    "count": 2
-   },
-   {
-    "path": "/palm-monorail",
     "count": 2
    },
    {
@@ -4503,12 +4506,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 275,
+   "count": 276,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 147,
+   "count": 150,
    "ref_scheme": "o"
   },
   {
@@ -4564,7 +4567,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 558
+   "count": 563
   },
   {
    "id": "rus",
@@ -4621,7 +4624,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 429
+   "count": 434
   },
   {
    "id": "US",
@@ -4773,7 +4776,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 433
+   "count": 438
   },
   {
    "id": "tablet",
@@ -4800,12 +4803,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 346
+   "count": 347
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 262
+   "count": 266
   },
   {
    "id": "Firefox",
@@ -4817,12 +4820,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 259
+   "count": 263
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 173
+   "count": 174
   },
   {
    "id": "Windows",
