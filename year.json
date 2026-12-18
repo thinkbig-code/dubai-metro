@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-18T19:18:29Z",
+ "generated": "2026-12-18T23:07:17Z",
  "start": "2025-12-18",
  "end": "2026-12-19",
  "total": {
-  "total": 1513,
+  "total": 1516,
   "total_events": 547,
-  "total_utc": 1513,
+  "total_utc": 1516,
   "stats": [
    {
     "day": "2025-12-18",
@@ -10488,7 +10488,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 413
+    "monthly": 416
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 20,
-    "weekly": 47
+    "weekly": 50
    },
    {
     "day": "2026-12-18",
@@ -10999,15 +10999,15 @@
      2,
      3,
      0,
-     0
+     2
     ],
-    "daily": 27
+    "daily": 29
    },
    {
     "day": "2026-12-19",
     "hourly": [
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11031,7 +11031,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -11294,6 +11294,30 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 23,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-11": 2,
+    "2026-12-14": 2,
+    "2026-12-17": 2,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/meena-bazaar",
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
@@ -11319,29 +11343,6 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 22,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-11": 2,
-    "2026-12-14": 2,
-    "2026-12-17": 2
    }
   },
   {
@@ -11447,6 +11448,25 @@
    }
   },
   {
+   "path": "/destinations/al-ghurair-centre",
+   "path_id": 117012967,
+   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-10-31": 1,
+    "2026-11-08": 1,
+    "2026-11-14": 1,
+    "2026-11-16": 1,
+    "2026-11-23": 1,
+    "2026-11-24": 2,
+    "2026-11-25": 1,
+    "2026-12-05": 1,
+    "2026-12-11": 2,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/pakistan-consulate-dubai",
    "path_id": 112004545,
    "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
@@ -11501,24 +11521,6 @@
     "2026-12-03": 2,
     "2026-12-04": 1,
     "2026-12-17": 1
-   }
-  },
-  {
-   "path": "/destinations/al-ghurair-centre",
-   "path_id": 117012967,
-   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-10-31": 1,
-    "2026-11-08": 1,
-    "2026-11-14": 1,
-    "2026-11-16": 1,
-    "2026-11-23": 1,
-    "2026-11-24": 2,
-    "2026-11-25": 1,
-    "2026-12-05": 1,
-    "2026-12-11": 2
    }
   },
   {
@@ -11891,6 +11893,19 @@
    }
   },
   {
+   "path": "/destinations/city-centre-deira",
+   "path_id": 120647952,
+   "title": "City Centre Deira Metro Station: City Centre Deira (Red Line), 3 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-10": 1,
+    "2026-12-14": 2,
+    "2026-12-15": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/egyptian-consulate-dubai",
    "path_id": 119206104,
    "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
@@ -12084,18 +12099,6 @@
     "2026-11-27": 1,
     "2026-12-05": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/destinations/city-centre-deira",
-   "path_id": 120647952,
-   "title": "City Centre Deira Metro Station: City Centre Deira (Red Line), 3 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-12-14": 2,
-    "2026-12-15": 1
    }
   },
   {
@@ -15670,9 +15673,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 966,
+  "visits": 969,
   "events_total": 547,
-  "goatcounter_total_with_events": 1513,
+  "goatcounter_total_with_events": 1516,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15751,7 +15754,8 @@
    "2026-12-15": 28,
    "2026-12-16": 27,
    "2026-12-17": 20,
-   "2026-12-18": 20
+   "2026-12-18": 22,
+   "2026-12-19": 1
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16122,17 +16126,17 @@
     "count": 2
    }
   ],
-  "/destinations/meena-bazaar": [
+  "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 21
+    "count": 22
    },
    {
     "name": "chatgpt.com",
     "count": 1
    }
   ],
-  "/destinations/times-square-center": [
+  "/destinations/meena-bazaar": [
    {
     "name": "Google",
     "count": 21
@@ -16172,6 +16176,16 @@
     "count": 3
    }
   ],
+  "/destinations/al-ghurair-centre": [
+   {
+    "name": "Google",
+    "count": 10
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 2
+   }
+  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
@@ -16204,16 +16218,6 @@
    {
     "name": "Google",
     "count": 1
-   }
-  ],
-  "/destinations/al-ghurair-centre": [
-   {
-    "name": "Google",
-    "count": 9
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 2
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -16462,6 +16466,16 @@
     "count": 1
    }
   ],
+  "/destinations/city-centre-deira": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/destinations/egyptian-consulate-dubai": [
    {
     "name": "(direct or unknown)",
@@ -16552,16 +16566,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/city-centre-deira": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "Google",
-    "count": 1
    }
   ],
   "/zh.html": [
@@ -16936,11 +16940,11 @@
     "count": 2
    },
    {
-    "path": "/destinations/meena-bazaar",
+    "path": "/destinations/times-square-center",
     "count": 1
    },
    {
-    "path": "/destinations/times-square-center",
+    "path": "/destinations/meena-bazaar",
     "count": 1
    },
    {
@@ -16990,11 +16994,11 @@
     "count": 47
    },
    {
-    "path": "/destinations/meena-bazaar",
-    "count": 21
+    "path": "/destinations/times-square-center",
+    "count": 22
    },
    {
-    "path": "/destinations/times-square-center",
+    "path": "/destinations/meena-bazaar",
     "count": 21
    },
    {
@@ -17014,12 +17018,12 @@
     "count": 11
    },
    {
-    "path": "/destinations/al-zahra-hospital-dubai",
+    "path": "/destinations/al-ghurair-centre",
     "count": 10
    },
    {
-    "path": "/destinations/al-ghurair-centre",
-    "count": 9
+    "path": "/destinations/al-zahra-hospital-dubai",
+    "count": 10
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
@@ -17138,6 +17142,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/city-centre-deira",
+    "count": 2
+   },
+   {
     "path": "/lines/green-line",
     "count": 2
    },
@@ -17167,10 +17175,6 @@
    },
    {
     "path": "/destinations/egyptian-consulate-dubai",
-    "count": 1
-   },
-   {
-    "path": "/destinations/city-centre-deira",
     "count": 1
    },
    {
@@ -17389,7 +17393,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 524,
+   "count": 527,
    "ref_scheme": "g"
   },
   {
@@ -17474,7 +17478,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1398
+   "count": 1401
   },
   {
    "id": "rus",
@@ -17556,7 +17560,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1154
+   "count": 1157
   },
   {
    "id": "US",
@@ -17798,7 +17802,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1087
+   "count": 1090
   },
   {
    "id": "tablet",
@@ -17825,12 +17829,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 903
+   "count": 905
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 601
+   "count": 602
   },
   {
    "id": "Firefox",
@@ -17846,12 +17850,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 588
+   "count": 589
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 500
+   "count": 502
   },
   {
    "id": "Windows",
