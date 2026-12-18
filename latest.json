@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-18T01:00:01Z",
+ "generated": "2026-12-18T06:42:34Z",
  "start": "2026-11-18",
  "end": "2026-12-19",
  "total": {
-  "total": 593,
-  "total_events": 158,
-  "total_utc": 591,
+  "total": 599,
+  "total_events": 159,
+  "total_utc": 597,
   "stats": [
    {
     "day": "2026-11-18",
@@ -430,7 +430,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 389
+    "monthly": 395
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 32,
-    "weekly": 55
+    "weekly": 61
    },
    {
     "day": "2026-12-17",
@@ -924,11 +924,11 @@
      1,
      0,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 9
    },
    {
     "day": "2026-12-19",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 70,
+   "count": 71,
    "daily": {
     "2026-11-18": 1,
     "2026-11-20": 3,
@@ -1009,7 +1009,8 @@
     "2026-12-13": 3,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-18": 1
    }
   },
   {
@@ -1017,7 +1018,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 58,
+   "count": 59,
    "daily": {
     "2026-11-19": 2,
     "2026-11-20": 3,
@@ -1042,7 +1043,7 @@
     "2026-12-13": 1,
     "2026-12-15": 4,
     "2026-12-16": 3,
-    "2026-12-18": 1
+    "2026-12-18": 2
    }
   },
   {
@@ -1315,6 +1316,19 @@
    }
   },
   {
+   "path": "/stations/union",
+   "path_id": 136229961,
+   "title": "Union Metro Station, Dubai: Red/Green lines",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-12-15": 1,
+    "2026-12-16": 2,
+    "2026-12-17": 2,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -1340,18 +1354,6 @@
     "2026-12-08": 1,
     "2026-12-10": 1,
     "2026-12-12": 1
-   }
-  },
-  {
-   "path": "/stations/union",
-   "path_id": 136229961,
-   "title": "Union Metro Station, Dubai: Red/Green lines",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-12-15": 1,
-    "2026-12-16": 2,
-    "2026-12-17": 2
    }
   },
   {
@@ -1546,6 +1548,18 @@
    }
   },
   {
+   "path": "/stations/al-ittihad-park",
+   "path_id": 136456581,
+   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/stations/max",
    "path_id": 136148310,
    "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
@@ -1734,17 +1748,6 @@
    }
   },
   {
-   "path": "/stations/al-ittihad-park",
-   "path_id": 136456581,
-   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-16": 1,
-    "2026-12-17": 1
-   }
-  },
-  {
    "path": "/destinations/dubai-internet-city",
    "path_id": 135680477,
    "title": "Dubai Internet City Metro Station: Dubai Internet City (Red Line)",
@@ -1887,6 +1890,17 @@
    }
   },
   {
+   "path": "geo/ok/adcb",
+   "path_id": 121131925,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/knowledge-park",
    "path_id": 120289423,
    "title": "Knowledge Park Tram Stop: Knowledge Village (Dubai Tram)",
@@ -2005,6 +2019,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/palm-gateway",
+   "path_id": 137341385,
+   "title": "Palm Gateway Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-18": 1
    }
   },
   {
@@ -2798,16 +2822,6 @@
    }
   },
   {
-   "path": "geo/ok/adcb",
-   "path_id": 121131925,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-16": 1
-   }
-  },
-  {
    "path": "geo/ok/sharafdg",
    "path_id": 120833235,
    "title": "en",
@@ -3090,9 +3104,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 435,
-  "events_total": 158,
-  "goatcounter_total_with_events": 593,
+  "visits": 440,
+  "events_total": 159,
+  "goatcounter_total_with_events": 599,
   "page_loads_by_day": {
    "2026-11-18": 6,
    "2026-11-19": 7,
@@ -3124,7 +3138,7 @@
    "2026-12-15": 28,
    "2026-12-16": 27,
    "2026-12-17": 20,
-   "2026-12-18": 3
+   "2026-12-18": 8
   },
   "visitor_days_by_day": {
    "2026-11-18": 1,
@@ -3167,7 +3181,7 @@
   ],
   "nearest_station": {
    "denied": 11,
-   "ok": 14,
+   "ok": 15,
    "fail": 2,
    "far": 6,
    "outside": 1
@@ -3327,7 +3341,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 23
+    "count": 24
    },
    {
     "name": "(direct or unknown)",
@@ -3385,7 +3399,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 46
+    "count": 47
    },
    {
     "name": "(direct or unknown)",
@@ -3512,6 +3526,12 @@
     "count": 1
    }
   ],
+  "/stations/union": [
+   {
+    "name": "(direct or unknown)",
+    "count": 6
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -3526,12 +3546,6 @@
    {
     "name": "(direct or unknown)",
     "count": 2
-   }
-  ],
-  "/stations/union": [
-   {
-    "name": "(direct or unknown)",
-    "count": 5
    }
   ],
   "/stations/sharaf-dg": [
@@ -3664,6 +3678,12 @@
    {
     "name": "chatgpt.com",
     "count": 1
+   }
+  ],
+  "/stations/al-ittihad-park": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
    }
   ],
   "/stations/max": [
@@ -3800,12 +3820,6 @@
     "count": 2
    }
   ],
-  "/stations/al-ittihad-park": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   }
-  ],
   "/destinations/dubai-internet-city": [
    {
     "name": "(direct or unknown)",
@@ -3921,7 +3935,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 23
+    "count": 24
    }
   ],
   "(direct or unknown)": [
@@ -3939,7 +3953,7 @@
    },
    {
     "path": "/stations/union",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/stations/al-ghubaiba",
@@ -3955,6 +3969,10 @@
    },
    {
     "path": "/destinations/atlantis-the-palm",
+    "count": 3
+   },
+   {
+    "path": "/stations/al-ittihad-park",
     "count": 3
    },
    {
@@ -3983,10 +4001,6 @@
    },
    {
     "path": "/zh.html",
-    "count": 2
-   },
-   {
-    "path": "/stations/al-ittihad-park",
     "count": 2
    },
    {
@@ -4097,7 +4111,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 46
+    "count": 47
    },
    {
     "path": "/destinations/times-square-center",
@@ -4445,12 +4459,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 268,
+   "count": 270,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 141,
+   "count": 143,
    "ref_scheme": "o"
   },
   {
@@ -4506,7 +4520,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 540
+   "count": 546
   },
   {
    "id": "rus",
@@ -4563,17 +4577,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 418
+   "count": 421
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 75
+   "count": 77
   },
   {
    "id": "IN",
    "name": "India",
-   "count": 19
+   "count": 20
   },
   {
    "id": "CH",
@@ -4710,7 +4724,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 420
+   "count": 424
   },
   {
    "id": "tablet",
@@ -4720,7 +4734,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 144
+   "count": 146
   },
   {
    "id": "desktophd",
@@ -4737,7 +4751,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 333
+   "count": 339
   },
   {
    "id": "Safari",
@@ -4759,7 +4773,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 166
+   "count": 170
   },
   {
    "id": "Windows",
@@ -4769,7 +4783,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 74
+   "count": 76
   },
   {
    "id": "macOS",

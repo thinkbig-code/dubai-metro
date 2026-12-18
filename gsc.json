@@ -1,21 +1,14 @@
 {
  "host": "dubaimetro.fyi",
- "generated": "2026-12-17T07:24:50Z",
+ "generated": "2026-12-18T06:45:15Z",
  "property": "sc-domain:dubaimetro.fyi",
  "properties_visible": [
   "sc-domain:dubaimetro.fyi",
   "sc-domain:riyadhmetro.fyi"
  ],
- "start": "2026-11-19",
- "end": "2026-12-17",
+ "start": "2026-11-20",
+ "end": "2026-12-18",
  "by_date": [
-  {
-   "date": "2026-11-19",
-   "clicks": 8,
-   "impressions": 1418,
-   "ctr": 0.0056,
-   "position": 9.9
-  },
   {
    "date": "2026-11-20",
    "clicks": 8,
@@ -200,54 +193,61 @@
   },
   {
    "date": "2026-12-16",
-   "clicks": 8,
-   "impressions": 3357,
-   "ctr": 0.0024,
-   "position": 7.2
+   "clicks": 12,
+   "impressions": 4276,
+   "ctr": 0.0028,
+   "position": 7.1
+  },
+  {
+   "date": "2026-12-17",
+   "clicks": 7,
+   "impressions": 3310,
+   "ctr": 0.0021,
+   "position": 7.5
   }
  ],
  "queries": [
   {
    "query": "near metro station to me",
-   "clicks": 7,
-   "impressions": 2588,
-   "ctr": 0.0027,
-   "position": 5.3
+   "clicks": 8,
+   "impressions": 2575,
+   "ctr": 0.0031,
+   "position": 5.1
   },
   {
    "query": "nearest metro",
    "clicks": 4,
-   "impressions": 640,
-   "ctr": 0.0063,
-   "position": 8.2
+   "impressions": 669,
+   "ctr": 0.006,
+   "position": 8.1
   },
   {
    "query": "nearest metro station",
    "clicks": 4,
-   "impressions": 12137,
+   "impressions": 12580,
    "ctr": 0.0003,
-   "position": 6.5
+   "position": 6.4
   },
   {
    "query": "metro near me",
    "clicks": 3,
-   "impressions": 1507,
-   "ctr": 0.002,
-   "position": 8.9
+   "impressions": 1658,
+   "ctr": 0.0018,
+   "position": 8.6
   },
   {
    "query": "international modern hospital nearest metro station",
    "clicks": 2,
-   "impressions": 36,
-   "ctr": 0.0556,
+   "impressions": 37,
+   "ctr": 0.0541,
    "position": 6.3
   },
   {
    "query": "metro station near me",
    "clicks": 2,
-   "impressions": 2050,
-   "ctr": 0.001,
-   "position": 9.0
+   "impressions": 2310,
+   "ctr": 0.0009,
+   "position": 9.1
   },
   {
    "query": "rashid hospital near metro station",
@@ -266,30 +266,37 @@
   {
    "query": "ain dubai nearest metro station",
    "clicks": 1,
-   "impressions": 22,
-   "ctr": 0.0455,
-   "position": 5.9
+   "impressions": 23,
+   "ctr": 0.0435,
+   "position": 6.2
+  },
+  {
+   "query": "al ghazal center metro station",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 1
   },
   {
    "query": "al ghurair metro station",
    "clicks": 1,
-   "impressions": 132,
+   "impressions": 131,
    "ctr": 0.0076,
-   "position": 4.8
+   "position": 4.4
   },
   {
    "query": "al yalayis station etihad rail nearest metro station",
    "clicks": 1,
-   "impressions": 43,
-   "ctr": 0.0233,
+   "impressions": 41,
+   "ctr": 0.0244,
    "position": 3.0
   },
   {
    "query": "al zahra hospital nearest metro station",
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 0.0833,
-   "position": 2.2
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 2.1
   },
   {
    "query": "closest metro from me",
@@ -301,44 +308,44 @@
   {
    "query": "closest metro station to me",
    "clicks": 1,
-   "impressions": 225,
+   "impressions": 228,
    "ctr": 0.0044,
-   "position": 5.6
+   "position": 5.5
   },
   {
    "query": "closest metro to me",
    "clicks": 1,
-   "impressions": 50,
-   "ctr": 0.02,
-   "position": 6.3
+   "impressions": 51,
+   "ctr": 0.0196,
+   "position": 6.2
   },
   {
    "query": "creek park near metro station",
    "clicks": 1,
-   "impressions": 36,
-   "ctr": 0.0278,
+   "impressions": 37,
+   "ctr": 0.027,
    "position": 7.7
   },
   {
    "query": "dubai healthcare city metro station to creek park",
    "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.0476,
-   "position": 12.4
+   "impressions": 24,
+   "ctr": 0.0417,
+   "position": 11.7
   },
   {
    "query": "dubai media city metro station",
    "clicks": 1,
-   "impressions": 39,
-   "ctr": 0.0256,
-   "position": 5.9
+   "impressions": 38,
+   "ctr": 0.0263,
+   "position": 6.0
   },
   {
    "query": "dubai metro station near me",
    "clicks": 1,
-   "impressions": 218,
-   "ctr": 0.0046,
-   "position": 7.5
+   "impressions": 277,
+   "ctr": 0.0036,
+   "position": 6.9
   },
   {
    "query": "dubai police headquarters al qiyadah",
@@ -355,6 +362,13 @@
    "position": 8.7
   },
   {
+   "query": "dusit thani dubai nearest metro station",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 1
+  },
+  {
    "query": "etihad rail dubai station nearest metro",
    "clicks": 1,
    "impressions": 26,
@@ -364,16 +378,9 @@
   {
    "query": "festival city mall metro station",
    "clicks": 1,
-   "impressions": 31,
-   "ctr": 0.0323,
+   "impressions": 32,
+   "ctr": 0.0312,
    "position": 8.8
-  },
-  {
-   "query": "future museum metro station",
-   "clicks": 1,
-   "impressions": 130,
-   "ctr": 0.0077,
-   "position": 8.2
   },
   {
    "query": "ghubaiba marine station",
@@ -399,16 +406,16 @@
   {
    "query": "meena bazaar bur dubai nearest metro station",
    "clicks": 1,
-   "impressions": 43,
-   "ctr": 0.0233,
-   "position": 7.6
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 7.9
   },
   {
    "query": "meena bazaar metro station",
    "clicks": 1,
-   "impressions": 66,
-   "ctr": 0.0152,
-   "position": 4.2
+   "impressions": 65,
+   "ctr": 0.0154,
+   "position": 4.1
   },
   {
    "query": "metro location",
@@ -420,30 +427,30 @@
   {
    "query": "metro near me now",
    "clicks": 1,
-   "impressions": 222,
+   "impressions": 220,
    "ctr": 0.0045,
-   "position": 7.5
+   "position": 7.4
   },
   {
    "query": "monorail dubai fahrplan",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 0.0588,
+   "impressions": 19,
+   "ctr": 0.0526,
    "position": 8.4
   },
   {
    "query": "near me metro station",
    "clicks": 1,
-   "impressions": 1503,
-   "ctr": 0.0007,
-   "position": 7.8
+   "impressions": 1550,
+   "ctr": 0.0006,
+   "position": 7.9
   },
   {
    "query": "near metro",
    "clicks": 1,
-   "impressions": 165,
-   "ctr": 0.0061,
-   "position": 7.7
+   "impressions": 175,
+   "ctr": 0.0057,
+   "position": 7.6
   },
   {
    "query": "near train station",
@@ -462,22 +469,22 @@
   {
    "query": "nearest metro station for me",
    "clicks": 1,
-   "impressions": 16,
-   "ctr": 0.0625,
-   "position": 6
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 5.6
   },
   {
    "query": "nearest metro station near me",
    "clicks": 1,
-   "impressions": 501,
+   "impressions": 497,
    "ctr": 0.002,
-   "position": 6.7
+   "position": 6.6
   },
   {
    "query": "nearest metro to dubai festival city",
    "clicks": 1,
-   "impressions": 46,
-   "ctr": 0.0217,
+   "impressions": 48,
+   "ctr": 0.0208,
    "position": 8.7
   },
   {
@@ -518,8 +525,8 @@
   {
    "query": "what's the nearest metro station to me",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 0.0588,
+   "impressions": 19,
+   "ctr": 0.0526,
    "position": 4.6
   },
   {
@@ -539,15 +546,15 @@
   {
    "query": "which metro station is near to pakistan embassy dubai",
    "clicks": 1,
-   "impressions": 11,
-   "ctr": 0.0909,
-   "position": 4.7
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 4.6
   },
   {
    "query": "اقرب مترو من موقعي",
    "clicks": 1,
-   "impressions": 61,
-   "ctr": 0.0164,
+   "impressions": 60,
+   "ctr": 0.0167,
    "position": 8.2
   },
   {
@@ -628,6 +635,13 @@
    "position": 5
   },
   {
+   "query": ".metro near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
    "query": "89 mapa linije",
    "clicks": 0,
    "impressions": 1,
@@ -684,6 +698,13 @@
    "position": 54
   },
   {
+   "query": "abu hail metro station map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "abu hail police station",
    "clicks": 0,
    "impressions": 1,
@@ -703,6 +724,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 85
+  },
+  {
+   "query": "adcb metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
   },
   {
    "query": "adcb metro station dubai",
@@ -756,16 +784,16 @@
   {
    "query": "ain dubai metro station",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 13,
    "ctr": 0,
    "position": 8.3
   },
   {
    "query": "airport free zone metro station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 13
+   "position": 7.7
   },
   {
    "query": "airport metro station",
@@ -803,6 +831,13 @@
    "position": 5.5
   },
   {
+   "query": "al baraha metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "query": "al baraha nearest metro station",
    "clicks": 0,
    "impressions": 3,
@@ -819,9 +854,9 @@
   {
    "query": "al barsha metro station",
    "clicks": 0,
-   "impressions": 42,
+   "impressions": 46,
    "ctr": 0,
-   "position": 12.7
+   "position": 12.3
   },
   {
    "query": "al barsha metro station name",
@@ -847,9 +882,9 @@
   {
    "query": "al barsha nearest metro station",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 24
+   "position": 22
   },
   {
    "query": "al barsha police station nearest metro",
@@ -864,6 +899,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 40
+  },
+  {
+   "query": "al dafza metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "query": "al fahidi historical neighbourhood nearest metro station",
@@ -910,9 +952,9 @@
   {
    "query": "al fahidi metro station to meena bazaar distance",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 36.5
+   "position": 27.5
   },
   {
    "query": "al fahidi station",
@@ -978,14 +1020,14 @@
    "position": 37
   },
   {
-   "query": "al ghazal center fingerprint location nearest metro station",
+   "query": "al ghazal center biometric dubai nearest metro station",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 1
   },
   {
-   "query": "al ghazal center metro station",
+   "query": "al ghazal center fingerprint location nearest metro station",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -994,16 +1036,16 @@
   {
    "query": "al ghazal center nearest metro station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 1
   },
   {
    "query": "al ghubaiba",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 15,
    "ctr": 0,
-   "position": 27.7
+   "position": 25.1
   },
   {
    "query": "al ghubaiba abra station",
@@ -1029,7 +1071,7 @@
   {
    "query": "al ghubaiba bus station",
    "clicks": 0,
-   "impressions": 1086,
+   "impressions": 1087,
    "ctr": 0,
    "position": 8.8
   },
@@ -1057,9 +1099,9 @@
   {
    "query": "al ghubaiba bus station near metro",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 18,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.8
   },
   {
    "query": "al ghubaiba bus station nearest metro station",
@@ -1071,7 +1113,7 @@
   {
    "query": "al ghubaiba bus station to metro station",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -1099,9 +1141,9 @@
   {
    "query": "al ghubaiba marine station",
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 26,
    "ctr": 0,
-   "position": 9.9
+   "position": 9.7
   },
   {
    "query": "al ghubaiba marine transport station 1",
@@ -1141,9 +1183,9 @@
   {
    "query": "al ghubaiba metro station dubai",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 72.3
+   "position": 73.1
   },
   {
    "query": "al ghubaiba metro station timing",
@@ -1211,30 +1253,30 @@
   {
    "query": "al ghurair centre metro station",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 4.2
+   "position": 4.5
   },
   {
    "query": "al ghurair centre near union metro station",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
    "position": 8.6
   },
   {
    "query": "al ghurair centre nearest metro station",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 22,
    "ctr": 0,
    "position": 7.7
   },
   {
    "query": "al ghurair centre union",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7.7
+   "position": 7.5
   },
   {
    "query": "al ghurair mall metro station",
@@ -1246,16 +1288,16 @@
   {
    "query": "al ghurair mall near metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 7.7
+   "position": 8
   },
   {
    "query": "al ghurair mall nearest metro",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 12,
    "ctr": 0,
-   "position": 11.3
+   "position": 10.6
   },
   {
    "query": "al ghurair mall nearest metro station",
@@ -1330,14 +1372,14 @@
   {
    "query": "al jafiliya",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 11,
    "ctr": 0,
-   "position": 64.4
+   "position": 63.1
   },
   {
    "query": "al jafiliya metro station",
    "clicks": 0,
-   "impressions": 94,
+   "impressions": 96,
    "ctr": 0,
    "position": 12.3
   },
@@ -1496,6 +1538,13 @@
    "position": 32
   },
   {
+   "query": "al nasr plaza",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
    "query": "al noor metro station",
    "clicks": 0,
    "impressions": 1,
@@ -1505,9 +1554,9 @@
   {
    "query": "al qaeda metro station dubai map",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 5.3
+   "position": 4.9
   },
   {
    "query": "al qaeda police station",
@@ -1519,9 +1568,9 @@
   {
    "query": "al qaeda police station dubai location",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 12
+   "position": 11
   },
   {
    "query": "al qiddiya metro station",
@@ -1540,23 +1589,23 @@
   {
    "query": "al qiyadah",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 18.6
+   "position": 18.1
   },
   {
    "query": "al qiyadah metro",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 39.6
+   "position": 37.5
   },
   {
    "query": "al qiyadah metro station",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 33,
    "ctr": 0,
-   "position": 31.2
+   "position": 26.7
   },
   {
    "query": "al qiyadah metro station green line",
@@ -1568,9 +1617,9 @@
   {
    "query": "al qiyadah metro station map",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 19,
    "ctr": 0,
-   "position": 10
+   "position": 9.9
   },
   {
    "query": "al qiyadah metro station new name",
@@ -1596,14 +1645,14 @@
   {
    "query": "al qiyadah police station",
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 62,
    "ctr": 0,
-   "position": 12.2
+   "position": 12.1
   },
   {
    "query": "al qiyadah police station dubai",
    "clicks": 0,
-   "impressions": 109,
+   "impressions": 106,
    "ctr": 0,
    "position": 9.7
   },
@@ -1657,13 +1706,6 @@
    "position": 73
   },
   {
-   "query": "al reef mall",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "al reem tower deira nearest metro station",
    "clicks": 0,
    "impressions": 2,
@@ -1701,7 +1743,7 @@
   {
    "query": "al safa park nearest metro station",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
    "position": 6.3
   },
@@ -1713,13 +1755,6 @@
    "position": 10.1
   },
   {
-   "query": "al seef directions",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 25
-  },
-  {
    "query": "al seef dubai direction",
    "clicks": 0,
    "impressions": 1,
@@ -1729,16 +1764,16 @@
   {
    "query": "al seef dubai metro",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.4
   },
   {
    "query": "al seef dubai metro station",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8.1
+   "position": 8.4
   },
   {
    "query": "al seef dubai nearest metro",
@@ -1764,23 +1799,23 @@
   {
    "query": "al seef metro",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 8.7
+   "position": 9.1
   },
   {
    "query": "al seef metro station",
    "clicks": 0,
-   "impressions": 91,
+   "impressions": 92,
    "ctr": 0,
    "position": 7.3
   },
   {
    "query": "al seef nearest metro",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 11
+   "position": 11.0
   },
   {
    "query": "al seef nearest metro station",
@@ -1806,9 +1841,9 @@
   {
    "query": "al sufouh metro station",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 34,
    "ctr": 0,
-   "position": 8.8
+   "position": 8.9
   },
   {
    "query": "al sufouh nearest metro station",
@@ -1820,9 +1855,9 @@
   {
    "query": "al sufouh tram station",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 12,
    "ctr": 0,
-   "position": 24
+   "position": 19.8
   },
   {
    "query": "al twar park 1 nearest metro station",
@@ -1848,7 +1883,7 @@
   {
    "query": "al yalayis center dubai nearest metro station",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
    "position": 6.8
   },
@@ -1862,9 +1897,9 @@
   {
    "query": "al yalayis center nearest metro station",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 9
+   "position": 8.6
   },
   {
    "query": "al yalayis etihad rail station",
@@ -1883,9 +1918,9 @@
   {
    "query": "al yalayis metro station",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 26,
    "ctr": 0,
-   "position": 8.6
+   "position": 8.7
   },
   {
    "query": "al yalayis metro station dubai",
@@ -1897,16 +1932,16 @@
   {
    "query": "al yalayis station",
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 66,
    "ctr": 0,
    "position": 9.1
   },
   {
    "query": "al yalayis station dubai",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 14,
    "ctr": 0,
-   "position": 7.2
+   "position": 7.4
   },
   {
    "query": "al yalayis station etihad rail",
@@ -2023,16 +2058,16 @@
   {
    "query": "almas tower dmcc",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 83
+   "position": 69.5
   },
   {
    "query": "almas tower jlt location",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 80.3
+   "position": 85
   },
   {
    "query": "alserkal avenue map",
@@ -2044,9 +2079,9 @@
   {
    "query": "alserkal avenue nearest metro station",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 2.8
+   "position": 3.5
   },
   {
    "query": "alserkal tower abu dhabi",
@@ -2114,23 +2149,23 @@
   {
    "query": "any metro station near me",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 37,
    "ctr": 0,
-   "position": 7.8
+   "position": 7.7
   },
   {
    "query": "any near metro station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 12
+   "position": 9
   },
   {
    "query": "any nearby metro station",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 10
+   "position": 8.7
   },
   {
    "query": "any other nearby station",
@@ -2177,9 +2212,9 @@
   {
    "query": "aster hospital al qusais nearest metro station",
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 22,
    "ctr": 0,
-   "position": 3.9
+   "position": 4
   },
   {
    "query": "aster hospital free zone",
@@ -2238,11 +2273,18 @@
    "position": 5
   },
   {
+   "query": "atlantis aquaventure waterpark monorail station - dubai",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
    "query": "atlantis metro",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 20
+   "position": 13
   },
   {
    "query": "atlantis monorail",
@@ -2250,6 +2292,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 32
+  },
+  {
+   "query": "atlantis monorail station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "query": "atlantis monorail timings",
@@ -2271,6 +2320,34 @@
    "impressions": 5,
    "ctr": 0,
    "position": 10.2
+  },
+  {
+   "query": "baniyas metro station",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "query": "baniyas metro station dubai",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "baniyas metro station map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "baniyas square metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "query": "baniyas square metro station dubai",
@@ -2296,9 +2373,9 @@
   {
    "query": "baniyas square station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 90
+   "position": 87.3
   },
   {
    "query": "barsha heights nearest metro station",
@@ -2310,9 +2387,9 @@
   {
    "query": "barsha metro station",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 12,
    "ctr": 0,
-   "position": 10.5
+   "position": 10.2
   },
   {
    "query": "battuta mall metro station",
@@ -2553,6 +2630,13 @@
    "position": 68
   },
   {
+   "query": "burjuman metro dubai",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "query": "burjuman metro exit 2",
    "clicks": 0,
    "impressions": 2,
@@ -2625,9 +2709,9 @@
   {
    "query": "burjuman metro station to indian consulate",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 1
+   "position": 2
   },
   {
    "query": "burjuman metro station to meena bazaar",
@@ -2793,9 +2877,9 @@
   {
    "query": "cat de departe este deira de downtown dubai",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 39.7
+   "position": 36.2
   },
   {
    "query": "centrepoint metro station to deira city center",
@@ -2863,9 +2947,9 @@
   {
    "query": "city center deira metro station",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 15,
    "ctr": 0,
-   "position": 12.2
+   "position": 12
   },
   {
    "query": "city center metro",
@@ -2891,7 +2975,7 @@
   {
    "query": "city centre deira (dubai metro)",
    "clicks": 0,
-   "impressions": 49,
+   "impressions": 51,
    "ctr": 0,
    "position": 9.0
   },
@@ -2912,9 +2996,9 @@
   {
    "query": "city centre deira metro station",
    "clicks": 0,
-   "impressions": 42,
+   "impressions": 44,
    "ctr": 0,
-   "position": 12.6
+   "position": 12.5
   },
   {
    "query": "city centre deira metro station 1",
@@ -2975,9 +3059,9 @@
   {
    "query": "close metro station to me",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 18,
    "ctr": 0,
-   "position": 8.8
+   "position": 8.9
   },
   {
    "query": "close to metro station",
@@ -3008,11 +3092,18 @@
    "position": 1
   },
   {
+   "query": "closest location to me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "closest metro",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 29,
    "ctr": 0,
-   "position": 9.8
+   "position": 9.3
   },
   {
    "query": "closest metro from here",
@@ -3024,16 +3115,16 @@
   {
    "query": "closest metro from my location",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 8.5
+   "position": 7.7
   },
   {
    "query": "closest metro near me",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 15,
    "ctr": 0,
-   "position": 7.2
+   "position": 7
   },
   {
    "query": "closest metro near me now",
@@ -3054,12 +3145,12 @@
    "clicks": 0,
    "impressions": 132,
    "ctr": 0,
-   "position": 8.7
+   "position": 8.5
   },
   {
    "query": "closest metro station dubai",
    "clicks": 0,
-   "impressions": 76,
+   "impressions": 78,
    "ctr": 0,
    "position": 8.2
   },
@@ -3087,9 +3178,9 @@
   {
    "query": "closest metro station near me",
    "clicks": 0,
-   "impressions": 206,
+   "impressions": 214,
    "ctr": 0,
-   "position": 8.1
+   "position": 7.9
   },
   {
    "query": "closest metro station to dfc",
@@ -3143,23 +3234,23 @@
   {
    "query": "closest metro to dfc",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
    "position": 8
   },
   {
    "query": "closest metro to dubai festival city",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 7.8
+   "position": 8.1
   },
   {
    "query": "closest metro to festival city mall",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8
+   "position": 8.1
   },
   {
    "query": "closest metro to me now",
@@ -3220,9 +3311,16 @@
   {
    "query": "closest subway",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 17.3
+   "position": 20.5
+  },
+  {
+   "query": "closest subway station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "closest t station to me",
@@ -3255,9 +3353,9 @@
   {
    "query": "closest tram station to me",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 10
   },
   {
    "query": "closest tube station to me",
@@ -3288,13 +3386,6 @@
    "position": 1
   },
   {
-   "query": "closet metro to me",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
    "query": "coca cola arena direction",
    "clicks": 0,
    "impressions": 1,
@@ -3311,9 +3402,9 @@
   {
    "query": "coca cola arena dubai nearest metro station",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 15,
    "ctr": 0,
-   "position": 7.8
+   "position": 8.2
   },
   {
    "query": "coca cola arena metro station",
@@ -3325,16 +3416,16 @@
   {
    "query": "coca cola arena nearest metro",
    "clicks": 0,
-   "impressions": 67,
+   "impressions": 74,
    "ctr": 0,
-   "position": 6.2
+   "position": 6.6
   },
   {
    "query": "coca cola arena nearest metro station",
    "clicks": 0,
    "impressions": 59,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.5
   },
   {
    "query": "concentrix nearest metro station",
@@ -3374,7 +3465,7 @@
   {
    "query": "creek (dubai metro)",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 4,
    "ctr": 0,
    "position": 6
   },
@@ -3388,9 +3479,9 @@
   {
    "query": "creek harbour metro station",
    "clicks": 0,
-   "impressions": 41,
+   "impressions": 43,
    "ctr": 0,
-   "position": 12.2
+   "position": 12.1
   },
   {
    "query": "creek harbour nearest metro",
@@ -3402,30 +3493,37 @@
   {
    "query": "creek metro",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 88
+   "position": 34
   },
   {
    "query": "creek metro station",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 34,
    "ctr": 0,
-   "position": 73.5
+   "position": 31
   },
   {
    "query": "creek metro station dubai",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 87
+   "position": 86.7
+  },
+  {
+   "query": "creek metro station location",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
   },
   {
    "query": "creek metro station to creek harbour",
    "clicks": 0,
    "impressions": 13,
    "ctr": 0,
-   "position": 23.5
+   "position": 22.5
   },
   {
    "query": "creek metro station to creek harbour distance",
@@ -3493,14 +3591,14 @@
   {
    "query": "creek park metro station",
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 45,
    "ctr": 0,
-   "position": 9.2
+   "position": 9.0
   },
   {
    "query": "creek park nearest metro station",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
    "position": 7.3
   },
@@ -3526,11 +3624,25 @@
    "position": 6
   },
   {
+   "query": "current location to nearest metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "d line metro map",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 31
+  },
+  {
+   "query": "dafza",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "dafza metro station dubai",
@@ -3619,7 +3731,7 @@
   {
    "query": "deira city center metro",
    "clicks": 0,
-   "impressions": 68,
+   "impressions": 69,
    "ctr": 0,
    "position": 10.9
   },
@@ -3633,9 +3745,9 @@
   {
    "query": "deira city center metro station",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 14,
    "ctr": 0,
-   "position": 11.9
+   "position": 11.7
   },
   {
    "query": "deira city center metro station exit 04 behind ibis hotel",
@@ -3703,14 +3815,14 @@
   {
    "query": "deira city centre metro",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 11
+   "position": 11.5
   },
   {
    "query": "deira city centre metro station",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 19,
    "ctr": 0,
    "position": 10.3
   },
@@ -3738,16 +3850,16 @@
   {
    "query": "deira dubai near metro station",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
    "position": 6.1
   },
   {
    "query": "deira dubai nearest metro station",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 6
+   "position": 8
   },
   {
    "query": "deira gold souk metro station",
@@ -3759,9 +3871,9 @@
   {
    "query": "deira metro",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 14.2
+   "position": 14.6
   },
   {
    "query": "deira metro station",
@@ -3787,9 +3899,9 @@
   {
    "query": "deira near metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 5,
    "ctr": 0,
-   "position": 9.3
+   "position": 7.4
   },
   {
    "query": "deira nearest metro station",
@@ -3843,7 +3955,7 @@
   {
    "query": "dewa head office",
    "clicks": 0,
-   "impressions": 111,
+   "impressions": 105,
    "ctr": 0,
    "position": 12.5
   },
@@ -3925,9 +4037,16 @@
    "position": 13
   },
   {
+   "query": "dfc metro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dfc metro station",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
    "position": 10.9
   },
@@ -3941,7 +4060,7 @@
   {
    "query": "dfc nearest metro station",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 11,
    "ctr": 0,
    "position": 10
   },
@@ -3951,6 +4070,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 26
+  },
+  {
+   "query": "difc metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "dip metro station route",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
   },
   {
    "query": "direction to nearest metro station",
@@ -4060,9 +4193,9 @@
   {
    "query": "dmcc metro map",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 9.5
   },
   {
    "query": "dmcc metro station",
@@ -4081,9 +4214,9 @@
   {
    "query": "dmcc metro station dubai",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 67.5
+   "position": 66
   },
   {
    "query": "dmcc metro station landside",
@@ -4114,6 +4247,13 @@
    "position": 31
   },
   {
+   "query": "du baniyas metro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "dubai",
    "clicks": 0,
    "impressions": 1,
@@ -4128,18 +4268,32 @@
    "position": 10
   },
   {
+   "query": "dubai airport free zone (dubai metro)",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
    "query": "dubai airport free zone metro",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 30
+   "position": 53
   },
   {
    "query": "dubai airport free zone metro station",
    "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "query": "dubai airport free zone metro station 1",
+   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 10
+   "position": 68
   },
   {
    "query": "dubai airport freezone metro station",
@@ -4179,16 +4333,23 @@
   {
    "query": "dubai airport to dubai mall",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 7.7
+   "position": 7.6
   },
   {
    "query": "dubai airport to dubai mall distance",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 9
+   "position": 9.2
+  },
+  {
+   "query": "dubai airport to dubai mall metro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "dubai airport to meena bazaar distance",
@@ -4221,14 +4382,14 @@
   {
    "query": "dubai al yalayis station",
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 52,
    "ctr": 0,
    "position": 8.5
   },
   {
    "query": "dubai al yalayis station etihad rail",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
    "position": 10.4
   },
@@ -4326,9 +4487,9 @@
   {
    "query": "dubai creek metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 64.3
+   "position": 50
   },
   {
    "query": "dubai creek to dubai mall",
@@ -4352,6 +4513,13 @@
    "position": 1
   },
   {
+   "query": "dubai emirates metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "dubai etihad rail station near metro station",
    "clicks": 0,
    "impressions": 1,
@@ -4364,6 +4532,13 @@
    "impressions": 57,
    "ctr": 0,
    "position": 6.2
+  },
+  {
+   "query": "dubai etihad station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "query": "dubai expo 2020 metro station",
@@ -4382,9 +4557,9 @@
   {
    "query": "dubai ferry station",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 24.6
+   "position": 24.8
   },
   {
    "query": "dubai festival city festival centre 1",
@@ -4424,23 +4599,23 @@
   {
    "query": "dubai festival city mall metro station",
    "clicks": 0,
-   "impressions": 67,
+   "impressions": 66,
    "ctr": 0,
    "position": 9.1
   },
   {
    "query": "dubai festival city mall nearest metro",
    "clicks": 0,
-   "impressions": 112,
+   "impressions": 116,
    "ctr": 0,
    "position": 8.4
   },
   {
    "query": "dubai festival city mall nearest metro station",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 35,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.3
   },
   {
    "query": "dubai festival city metro",
@@ -4452,30 +4627,30 @@
   {
    "query": "dubai festival city metro station",
    "clicks": 0,
-   "impressions": 130,
+   "impressions": 138,
    "ctr": 0,
-   "position": 10.1
+   "position": 10.0
   },
   {
    "query": "dubai festival city near metro station",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.3
   },
   {
    "query": "dubai festival city nearest metro",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 36,
    "ctr": 0,
-   "position": 9.2
+   "position": 9.1
   },
   {
    "query": "dubai festival city nearest metro station",
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 40,
    "ctr": 0,
-   "position": 14.2
+   "position": 15.1
   },
   {
    "query": "dubai frame directions",
@@ -4541,6 +4716,13 @@
    "position": 9
   },
   {
+   "query": "dubai free zone metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dubai freezone metro station",
    "clicks": 0,
    "impressions": 1,
@@ -4597,11 +4779,18 @@
    "position": 12.7
   },
   {
+   "query": "dubai gold souk near metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "dubai gold souk nearest metro station",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 6.5
+   "position": 5.3
   },
   {
    "query": "dubai green line",
@@ -4725,9 +4914,9 @@
   {
    "query": "dubai hospital nearest metro station",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 20,
    "ctr": 0,
-   "position": 2.6
+   "position": 2.8
   },
   {
    "query": "dubai immigration al jafiliya",
@@ -4786,11 +4975,32 @@
    "position": 9
   },
   {
+   "query": "dubai investment park metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "dubai jafiliya",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 55
+  },
+  {
+   "query": "dubai jane ke liye kitna paisa lagta hai",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "dubai jane me kitna kharcha aata hai",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "dubai knowledge park location",
@@ -4816,16 +5026,16 @@
   {
    "query": "dubai land metro station",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 5.4
+   "position": 5.5
   },
   {
    "query": "dubai land nearest metro station",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 17,
    "ctr": 0,
-   "position": 6.1
+   "position": 6
   },
   {
    "query": "dubai mall bus station",
@@ -4907,7 +5117,7 @@
   {
    "query": "dubai mall to dubai airport distance",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
    "position": 11
   },
@@ -5005,16 +5215,16 @@
   {
    "query": "dubai marina metro",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 50.6
+   "position": 45.6
   },
   {
    "query": "dubai marina metro station",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 22,
    "ctr": 0,
-   "position": 22.6
+   "position": 21.3
   },
   {
    "query": "dubai marina near metro station",
@@ -5026,9 +5236,9 @@
   {
    "query": "dubai marina nearest metro station",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.4
   },
   {
    "query": "dubai marina station",
@@ -5068,7 +5278,7 @@
   {
    "query": "dubai me train chalti hai kya",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
    "position": 1
   },
@@ -5124,9 +5334,9 @@
   {
    "query": "dubai metro expo 2020 route map",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 81.7
+   "position": 81.5
   },
   {
    "query": "dubai metro green line",
@@ -5257,9 +5467,9 @@
   {
    "query": "dubai metro map latest",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 85
+   "position": 57
   },
   {
    "query": "dubai metro map photo",
@@ -5285,9 +5495,9 @@
   {
    "query": "dubai metro near me",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
-   "position": 10.9
+   "position": 10.5
   },
   {
    "query": "dubai metro network",
@@ -5313,9 +5523,9 @@
   {
    "query": "dubai metro red line",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 85.8
+   "position": 84.2
   },
   {
    "query": "dubai metro red line map",
@@ -5376,9 +5586,9 @@
   {
    "query": "dubai metro station names",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 70
+   "position": 62.5
   },
   {
    "query": "dubai metro stations",
@@ -5411,9 +5621,9 @@
   {
    "query": "dubai metro stations name",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 88
+   "position": 94
   },
   {
    "query": "dubai metro stations names",
@@ -5460,7 +5670,7 @@
   {
    "query": "dubai monorail",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 20,
    "ctr": 0,
    "position": 20.2
   },
@@ -5509,9 +5719,9 @@
   {
    "query": "dubai municipality head office",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 29,
    "ctr": 0,
-   "position": 11.2
+   "position": 11.1
   },
   {
    "query": "dubai municipality headquarter",
@@ -5575,6 +5785,13 @@
    "impressions": 6,
    "ctr": 0,
    "position": 9.8
+  },
+  {
+   "query": "dubai near metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "query": "dubai pakistani embassy location",
@@ -5705,7 +5922,7 @@
   {
    "query": "dubai red line metro",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
    "position": 1
   },
@@ -5747,9 +5964,9 @@
   {
    "query": "dubai station etihad rail nearest metro station",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.3
   },
   {
    "query": "dubai stations",
@@ -5803,9 +6020,9 @@
   {
    "query": "dubai tram map",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 5,
    "ctr": 0,
-   "position": 31.5
+   "position": 24
   },
   {
    "query": "dubai tram route",
@@ -5871,6 +6088,13 @@
    "position": 9.3
   },
   {
+   "query": "dubailand nearest metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dwc airport metro station",
    "clicks": 0,
    "impressions": 1,
@@ -5880,9 +6104,9 @@
   {
    "query": "dwtc metro",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 13
+   "position": 7.2
   },
   {
    "query": "dwtc metro station",
@@ -5908,9 +6132,16 @@
   {
    "query": "dxb to dubai mall",
    "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5.7
+  },
+  {
+   "query": "e& (dubai metro)",
+   "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 5
   },
   {
    "query": "e400",
@@ -5964,9 +6195,9 @@
   {
    "query": "emirates mall metro station",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 19,
    "ctr": 0,
-   "position": 24
+   "position": 24.7
   },
   {
    "query": "emirates metro station",
@@ -6016,6 +6247,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "query": "emirates tower metro station",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
   },
   {
    "query": "emirates tower metro station map",
@@ -6076,23 +6314,23 @@
   {
    "query": "equiti metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 7,
    "ctr": 0,
-   "position": 63
+   "position": 31
   },
   {
    "query": "equiti metro station dubai",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 53
+   "position": 23.3
   },
   {
    "query": "equiti metro station location",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 31.2
+   "position": 24.8
   },
   {
    "query": "equiti metro station map",
@@ -6100,6 +6338,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 31
+  },
+  {
+   "query": "equiti metro station next station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "query": "equiti station",
@@ -6111,23 +6356,23 @@
   {
    "query": "equity metro",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 9
+   "position": 8.7
   },
   {
    "query": "equity metro station",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 26,
    "ctr": 0,
-   "position": 9.8
+   "position": 10.2
   },
   {
    "query": "equity metro station dubai",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "ctr": 0,
-   "position": 9
+   "position": 7.8
   },
   {
    "query": "equity station",
@@ -6265,9 +6510,9 @@
   {
    "query": "etihad rail nearest metro station",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 19,
    "ctr": 0,
-   "position": 8.0
+   "position": 7.9
   },
   {
    "query": "etihad tram stop",
@@ -6326,11 +6571,18 @@
    "position": 1
   },
   {
+   "query": "expo 2020 metro station new name",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
    "query": "expo 2020 station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 87
+   "position": 85.5
   },
   {
    "query": "expo 2020 station - dubai",
@@ -6482,9 +6734,9 @@
   {
    "query": "festival city metro",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 22,
    "ctr": 0,
-   "position": 9.1
+   "position": 9.0
   },
   {
    "query": "festival city metro station",
@@ -6496,9 +6748,9 @@
   {
    "query": "festival city nearest metro",
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 32,
    "ctr": 0,
-   "position": 9.6
+   "position": 9.5
   },
   {
    "query": "festival city nearest metro station",
@@ -6506,6 +6758,13 @@
    "impressions": 25,
    "ctr": 0,
    "position": 8.3
+  },
+  {
+   "query": "financial center metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "query": "find my nearest metro station",
@@ -6541,6 +6800,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 6
+  },
+  {
+   "query": "find the nearest metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "first gulf bank metro station",
@@ -6608,9 +6874,9 @@
   {
    "query": "from my current location to metro station",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 8
+   "position": 6.2
   },
   {
    "query": "from my location nearest metro station",
@@ -6622,9 +6888,9 @@
   {
    "query": "from my location to metro station",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 16,
    "ctr": 0,
-   "position": 7.9
+   "position": 7.5
   },
   {
    "query": "from my location to nearest metro station",
@@ -6664,9 +6930,9 @@
   {
    "query": "from union station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 9.5
   },
   {
    "query": "furjan metro",
@@ -6678,16 +6944,23 @@
   {
    "query": "future museum dubai metro station",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
-   "position": 6.2
+   "position": 6.4
+  },
+  {
+   "query": "future museum metro station",
+   "clicks": 0,
+   "impressions": 130,
+   "ctr": 0,
+   "position": 7.8
   },
   {
    "query": "future museum metro station name",
    "clicks": 0,
-   "impressions": 40,
+   "impressions": 42,
    "ctr": 0,
-   "position": 5.1
+   "position": 4.9
   },
   {
    "query": "future museum nearest metro",
@@ -6713,7 +6986,7 @@
   {
    "query": "future of museum metro station",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 40,
    "ctr": 0,
    "position": 6.0
   },
@@ -6734,9 +7007,9 @@
   {
    "query": "garden metro station",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 62
+   "position": 59.8
   },
   {
    "query": "garden metro station dubai",
@@ -6818,9 +7091,9 @@
   {
    "query": "german metro station dubai",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 7.2
+   "position": 7.1
   },
   {
    "query": "getting there by metro",
@@ -6930,374 +7203,94 @@
   {
    "query": "gold souk dubai by metro",
    "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 8.9
-  },
-  {
-   "query": "gold souk dubai metro",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 40.8
-  },
-  {
-   "query": "gold souk dubai metro station",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 23.8
-  },
-  {
-   "query": "gold souk dubai nearest metro station",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 9.4
-  },
-  {
-   "query": "gold souk metro",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 16
-  },
-  {
-   "query": "gold souk metro station",
-   "clicks": 0,
-   "impressions": 110,
-   "ctr": 0,
-   "position": 11.3
-  },
-  {
-   "query": "gold souk metro station dubai",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 75
-  },
-  {
-   "query": "gold souk metro station map",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "gold souk near metro station",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "gold souk nearest metro station",
-   "clicks": 0,
-   "impressions": 19,
-   "ctr": 0,
-   "position": 9.3
-  },
-  {
-   "query": "gold souk station",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "gold souk station dubai",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "gold souk to meena bazaar distance",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 10.2
-  },
-  {
-   "query": "gold souq bus station",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 69
-  },
-  {
-   "query": "gold souq bus station dubai",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 67
-  },
-  {
-   "query": "gold souq bus station external",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 69
-  },
-  {
-   "query": "gold souq metro",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 9.5
-  },
-  {
-   "query": "gold souq metro station",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 40.8
-  },
-  {
-   "query": "gold souq metro station 2",
-   "clicks": 0,
-   "impressions": 47,
-   "ctr": 0,
-   "position": 8.3
-  },
-  {
-   "query": "gold souq metro station dubai",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "gold souq metro station exit 1",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 67
-  },
-  {
-   "query": "gold souq metro station map",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "greeline",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 84.7
-  },
-  {
-   "query": "green city oud metha",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 41
-  },
-  {
-   "query": "green lane station",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 12
-  },
-  {
-   "query": "green line",
-   "clicks": 0,
    "impressions": 16,
    "ctr": 0,
-   "position": 22.9
-  },
-  {
-   "query": "green line dubai",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 88
-  },
-  {
-   "query": "green line dubai metro",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 92
-  },
-  {
-   "query": "green line first train",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "green line green line",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "query": "green line map",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 75
-  },
-  {
-   "query": "green line metro",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 44.3
-  },
-  {
-   "query": "green line metro dubai",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 94
-  },
-  {
-   "query": "green line metro hours",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 52
-  },
-  {
-   "query": "green line metro map",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 81.2
-  },
-  {
-   "query": "green line metro route",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 88
-  },
-  {
-   "query": "green line metro route dubai",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 88.7
-  },
-  {
-   "query": "green line metro station",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 92.9
-  },
-  {
-   "query": "green line metro station dubai",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 71
-  },
-  {
-   "query": "green line metro station map",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 77.5
+   "position": 8.4
   }
  ],
  "pages": [
   {
    "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 51,
-   "impressions": 35553,
+   "clicks": 52,
+   "impressions": 37056,
    "ctr": 0.0014,
    "position": 7.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/times-square-center/",
-   "clicks": 16,
-   "impressions": 862,
-   "ctr": 0.0186,
+   "clicks": 18,
+   "impressions": 877,
+   "ctr": 0.0205,
    "position": 5.4
   },
   {
-   "page": "https://dubaimetro.fyi/destinations/meena-bazaar/",
-   "clicks": 13,
-   "impressions": 2217,
-   "ctr": 0.0059,
-   "position": 6.5
+   "page": "https://dubaimetro.fyi/destinations/st-mary-s-catholic-church/",
+   "clicks": 12,
+   "impressions": 1310,
+   "ctr": 0.0092,
+   "position": 7.4
   },
   {
-   "page": "https://dubaimetro.fyi/destinations/st-mary-s-catholic-church/",
+   "page": "https://dubaimetro.fyi/destinations/meena-bazaar/",
    "clicks": 11,
-   "impressions": 1258,
-   "ctr": 0.0087,
-   "position": 7.4
+   "impressions": 2226,
+   "ctr": 0.0049,
+   "position": 6.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/pakistan-consulate-dubai/",
    "clicks": 9,
-   "impressions": 749,
-   "ctr": 0.012,
+   "impressions": 764,
+   "ctr": 0.0118,
    "position": 5.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 8,
-   "impressions": 1713,
-   "ctr": 0.0047,
-   "position": 7.4
+   "impressions": 1727,
+   "ctr": 0.0046,
+   "position": 7.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/rashid-hospital/",
    "clicks": 8,
-   "impressions": 686,
+   "impressions": 683,
    "ctr": 0.0117,
-   "position": 7.7
+   "position": 7.8
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/aster-hospital-mankhool/",
+   "clicks": 7,
+   "impressions": 314,
+   "ctr": 0.0223,
+   "position": 5.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-zahra-hospital-dubai/",
    "clicks": 6,
-   "impressions": 295,
-   "ctr": 0.0203,
-   "position": 5.5
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/aster-hospital-mankhool/",
-   "clicks": 6,
-   "impressions": 317,
-   "ctr": 0.0189,
-   "position": 5.7
+   "impressions": 304,
+   "ctr": 0.0197,
+   "position": 5.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/creek-park/",
    "clicks": 6,
-   "impressions": 830,
-   "ctr": 0.0072,
+   "impressions": 851,
+   "ctr": 0.0071,
    "position": 8.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
-   "clicks": 5,
-   "impressions": 3538,
-   "ctr": 0.0014,
+   "clicks": 6,
+   "impressions": 3658,
+   "ctr": 0.0016,
    "position": 9.4
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/indian-consulate-dubai/",
-   "clicks": 5,
-   "impressions": 495,
-   "ctr": 0.0101,
-   "position": 5.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 4,
-   "impressions": 1393,
-   "ctr": 0.0029,
+   "impressions": 1438,
+   "ctr": 0.0028,
    "position": 7.7
   },
   {
@@ -7305,168 +7298,168 @@
    "clicks": 4,
    "impressions": 275,
    "ctr": 0.0145,
-   "position": 7.8
+   "position": 7.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/american-hospital-dubai/",
    "clicks": 4,
-   "impressions": 515,
-   "ctr": 0.0078,
+   "impressions": 501,
+   "ctr": 0.008,
    "position": 8.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/canadian-specialist-hospital/",
    "clicks": 4,
-   "impressions": 262,
-   "ctr": 0.0153,
+   "impressions": 260,
+   "ctr": 0.0154,
    "position": 6.6
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-hospital/",
    "clicks": 4,
-   "impressions": 427,
-   "ctr": 0.0094,
+   "impressions": 444,
+   "ctr": 0.009,
    "position": 9.1
   },
   {
-   "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
+   "page": "https://dubaimetro.fyi/destinations/indian-consulate-dubai/",
    "clicks": 4,
-   "impressions": 748,
-   "ctr": 0.0053,
-   "position": 10.5
+   "impressions": 501,
+   "ctr": 0.008,
+   "position": 5.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/international-modern-hospital/",
    "clicks": 4,
-   "impressions": 387,
-   "ctr": 0.0103,
-   "position": 5.7
+   "impressions": 380,
+   "ctr": 0.0105,
+   "position": 5.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/jw-marriott-marquis-dubai/",
    "clicks": 4,
-   "impressions": 675,
-   "ctr": 0.0059,
-   "position": 8.5
+   "impressions": 649,
+   "ctr": 0.0062,
+   "position": 8.6
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-khaleej-centre/",
    "clicks": 3,
-   "impressions": 227,
-   "ctr": 0.0132,
-   "position": 6.6
+   "impressions": 218,
+   "ctr": 0.0138,
+   "position": 6.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/aster-hospital-al-qusais/",
    "clicks": 3,
-   "impressions": 574,
+   "impressions": 577,
    "ctr": 0.0052,
-   "position": 7.7
+   "position": 7.6
   },
   {
-   "page": "https://dubaimetro.fyi/destinations/gdrfa-immigration-al-jafiliya/",
+   "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
    "clicks": 3,
-   "impressions": 567,
-   "ctr": 0.0053,
-   "position": 11.9
+   "impressions": 739,
+   "ctr": 0.0041,
+   "position": 10.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/safa-park/",
    "clicks": 3,
-   "impressions": 294,
-   "ctr": 0.0102,
+   "impressions": 297,
+   "ctr": 0.0101,
    "position": 9.1
   },
   {
    "page": "https://dubaimetro.fyi/ru.html",
    "clicks": 3,
-   "impressions": 160,
-   "ctr": 0.0187,
-   "position": 12.1
+   "impressions": 161,
+   "ctr": 0.0186,
+   "position": 11.8
   },
   {
    "page": "https://dubaimetro.fyi/",
    "clicks": 2,
-   "impressions": 1370,
-   "ctr": 0.0015,
-   "position": 12.1
+   "impressions": 1383,
+   "ctr": 0.0014,
+   "position": 12.0
   },
   {
    "page": "https://dubaimetro.fyi/destinations/ain-dubai/",
    "clicks": 2,
-   "impressions": 263,
-   "ctr": 0.0076,
-   "position": 9.5
+   "impressions": 277,
+   "ctr": 0.0072,
+   "position": 9.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
    "clicks": 2,
-   "impressions": 353,
-   "ctr": 0.0057,
-   "position": 11.3
+   "impressions": 367,
+   "ctr": 0.0054,
+   "position": 11.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/alserkal-avenue/",
    "clicks": 2,
-   "impressions": 373,
-   "ctr": 0.0054,
-   "position": 7.3
+   "impressions": 366,
+   "ctr": 0.0055,
+   "position": 7.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/american-university-in-dubai/",
    "clicks": 2,
-   "impressions": 83,
-   "ctr": 0.0241,
-   "position": 6.6
+   "impressions": 89,
+   "ctr": 0.0225,
+   "position": 6.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-land-department/",
    "clicks": 2,
-   "impressions": 386,
+   "impressions": 381,
    "ctr": 0.0052,
    "position": 7.1
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-marina/",
    "clicks": 2,
-   "impressions": 282,
-   "ctr": 0.0071,
-   "position": 20.1
+   "impressions": 300,
+   "ctr": 0.0067,
+   "position": 19.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-media-city/",
    "clicks": 2,
-   "impressions": 848,
-   "ctr": 0.0024,
+   "impressions": 861,
+   "ctr": 0.0023,
    "position": 7.9
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/gdrfa-immigration-al-jafiliya/",
+   "clicks": 2,
+   "impressions": 569,
+   "ctr": 0.0035,
+   "position": 11.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/jbr/",
    "clicks": 2,
-   "impressions": 432,
-   "ctr": 0.0046,
+   "impressions": 453,
+   "ctr": 0.0044,
    "position": 8.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/jebel-ali-free-zone/",
    "clicks": 2,
-   "impressions": 763,
-   "ctr": 0.0026,
-   "position": 10.7
+   "impressions": 795,
+   "ctr": 0.0025,
+   "position": 10.6
   },
   {
    "page": "https://dubaimetro.fyi/destinations/knowledge-park/",
    "clicks": 2,
-   "impressions": 311,
+   "impressions": 313,
    "ctr": 0.0064,
-   "position": 10.8
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/museum-of-the-future/",
-   "clicks": 2,
-   "impressions": 1204,
-   "ctr": 0.0017,
-   "position": 8.0
+   "position": 10.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/saudi-german-hospital-dubai/",
@@ -7478,64 +7471,71 @@
   {
    "page": "https://dubaimetro.fyi/destinations/zabeel-park/",
    "clicks": 2,
-   "impressions": 510,
+   "impressions": 508,
    "ctr": 0.0039,
    "position": 8.5
   },
   {
    "page": "https://dubaimetro.fyi/lines/red-line/",
    "clicks": 2,
-   "impressions": 393,
+   "impressions": 395,
    "ctr": 0.0051,
-   "position": 38.0
+   "position": 36.8
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/oud-metha/",
+   "clicks": 2,
+   "impressions": 800,
+   "ctr": 0.0025,
+   "position": 11.2
   },
   {
    "page": "https://dubaimetro.fyi/de.html",
    "clicks": 1,
-   "impressions": 72,
-   "ctr": 0.0139,
-   "position": 10.2
+   "impressions": 74,
+   "ctr": 0.0135,
+   "position": 10.1
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 1,
-   "impressions": 2130,
+   "impressions": 2137,
    "ctr": 0.0005,
    "position": 11.0
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-sabkha-abra-station/",
    "clicks": 1,
-   "impressions": 226,
-   "ctr": 0.0044,
+   "impressions": 232,
+   "ctr": 0.0043,
    "position": 7.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-shindagha-museum/",
    "clicks": 1,
-   "impressions": 270,
-   "ctr": 0.0037,
+   "impressions": 278,
+   "ctr": 0.0036,
    "position": 8.3
   },
   {
    "page": "https://dubaimetro.fyi/destinations/almas-tower/",
    "clicks": 1,
-   "impressions": 224,
+   "impressions": 223,
    "ctr": 0.0045,
-   "position": 15.5
+   "position": 14.8
   },
   {
    "page": "https://dubaimetro.fyi/destinations/coca-cola-arena/",
    "clicks": 1,
-   "impressions": 1050,
-   "ctr": 0.001,
+   "impressions": 1067,
+   "ctr": 0.0009,
    "position": 7.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dewa-head-office/",
    "clicks": 1,
-   "impressions": 373,
-   "ctr": 0.0027,
+   "impressions": 363,
+   "ctr": 0.0028,
    "position": 10.2
   },
   {
@@ -7548,107 +7548,121 @@
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-frame/",
    "clicks": 1,
-   "impressions": 178,
-   "ctr": 0.0056,
-   "position": 18.7
+   "impressions": 183,
+   "ctr": 0.0055,
+   "position": 18.5
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
+   "clicks": 1,
+   "impressions": 202,
+   "ctr": 0.005,
+   "position": 20.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/iranian-hospital-dubai/",
    "clicks": 1,
-   "impressions": 130,
-   "ctr": 0.0077,
-   "position": 9.5
+   "impressions": 127,
+   "ctr": 0.0079,
+   "position": 9.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/karama-market/",
    "clicks": 1,
-   "impressions": 83,
-   "ctr": 0.012,
-   "position": 6.4
+   "impressions": 82,
+   "ctr": 0.0122,
+   "position": 6.5
   },
   {
    "page": "https://dubaimetro.fyi/destinations/mall-of-the-emirates/",
    "clicks": 1,
-   "impressions": 137,
-   "ctr": 0.0073,
-   "position": 30.1
+   "impressions": 143,
+   "ctr": 0.007,
+   "position": 29.2
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/museum-of-the-future/",
+   "clicks": 1,
+   "impressions": 1234,
+   "ctr": 0.0008,
+   "position": 8.1
   },
   {
    "page": "https://dubaimetro.fyi/destinations/ski-dubai/",
    "clicks": 1,
-   "impressions": 63,
-   "ctr": 0.0159,
-   "position": 8.5
+   "impressions": 70,
+   "ctr": 0.0143,
+   "position": 8.3
   },
   {
    "page": "https://dubaimetro.fyi/lines/green-line/",
    "clicks": 1,
    "impressions": 411,
    "ctr": 0.0024,
-   "position": 35.9
+   "position": 34.7
   },
   {
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 1,
-   "impressions": 611,
-   "ctr": 0.0016,
-   "position": 45.4
+   "impressions": 600,
+   "ctr": 0.0017,
+   "position": 45.5
   },
   {
    "page": "https://dubaimetro.fyi/palm-monorail/",
    "clicks": 1,
-   "impressions": 533,
+   "impressions": 529,
    "ctr": 0.0019,
-   "position": 22.1
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/al-sufouh/",
-   "clicks": 1,
-   "impressions": 224,
-   "ctr": 0.0045,
-   "position": 13.8
+   "position": 21.7
   },
   {
    "page": "https://dubaimetro.fyi/stations/emirates-towers/",
    "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.0263,
-   "position": 22.5
+   "impressions": 46,
+   "ctr": 0.0217,
+   "position": 20.2
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/equiti/",
+   "clicks": 1,
+   "impressions": 101,
+   "ctr": 0.0099,
+   "position": 8.7
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/financial-centre/",
+   "clicks": 1,
+   "impressions": 25,
+   "ctr": 0.04,
+   "position": 6.7
   },
   {
    "page": "https://dubaimetro.fyi/stations/max/",
    "clicks": 1,
-   "impressions": 143,
-   "ctr": 0.007,
-   "position": 7.0
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/oud-metha/",
-   "clicks": 1,
-   "impressions": 770,
-   "ctr": 0.0013,
-   "position": 11.3
+   "impressions": 172,
+   "ctr": 0.0058,
+   "position": 6.6
   },
   {
    "page": "https://dubaimetro.fyi/stations/palm-jumeirah-mall/",
    "clicks": 1,
-   "impressions": 29,
-   "ctr": 0.0345,
-   "position": 10.6
+   "impressions": 75,
+   "ctr": 0.0133,
+   "position": 10.7
   },
   {
    "page": "https://dubaimetro.fyi/tram/",
    "clicks": 1,
-   "impressions": 81,
-   "ctr": 0.0123,
+   "impressions": 82,
+   "ctr": 0.0122,
    "position": 10.2
   },
   {
    "page": "https://dubaimetro.fyi/ar.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 13,
    "ctr": 0,
-   "position": 11
+   "position": 8.7
   },
   {
    "page": "https://dubaimetro.fyi/bn.html",
@@ -7667,9 +7681,9 @@
   {
    "page": "https://dubaimetro.fyi/destinations/al-fahidi/",
    "clicks": 0,
-   "impressions": 158,
+   "impressions": 161,
    "ctr": 0,
-   "position": 13.1
+   "position": 13.0
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-mulla-plaza/",
@@ -7681,49 +7695,49 @@
   {
    "page": "https://dubaimetro.fyi/destinations/al-nasr-leisureland/",
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 66,
    "ctr": 0,
-   "position": 10.1
+   "position": 10.0
   },
   {
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 881,
+   "impressions": 877,
    "ctr": 0,
    "position": 9.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/atlantis-the-palm/",
    "clicks": 0,
-   "impressions": 218,
+   "impressions": 229,
    "ctr": 0,
    "position": 7.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/burj-khalifa/",
    "clicks": 0,
-   "impressions": 63,
+   "impressions": 64,
    "ctr": 0,
-   "position": 28.7
+   "position": 28.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/burjuman-mall/",
    "clicks": 0,
-   "impressions": 218,
+   "impressions": 221,
    "ctr": 0,
-   "position": 25.2
+   "position": 24.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/canadian-university-dubai/",
    "clicks": 0,
-   "impressions": 83,
+   "impressions": 82,
    "ctr": 0,
-   "position": 8.8
+   "position": 9.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 1242,
+   "impressions": 1276,
    "ctr": 0,
    "position": 11.5
   },
@@ -7732,105 +7746,98 @@
    "clicks": 0,
    "impressions": 109,
    "ctr": 0,
-   "position": 38.9
+   "position": 38.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-chamber-of-commerce/",
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 45,
    "ctr": 0,
-   "position": 6.8
+   "position": 6.9
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-creek-harbour/",
    "clicks": 0,
-   "impressions": 578,
+   "impressions": 582,
    "ctr": 0,
-   "position": 16.9
+   "position": 16.7
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-dolphinarium/",
    "clicks": 0,
-   "impressions": 196,
+   "impressions": 198,
    "ctr": 0,
    "position": 7.1
   },
   {
    "page": "https://dubaimetro.fyi/destinations/dubai-garden-glow/",
    "clicks": 0,
-   "impressions": 86,
-   "ctr": 0,
-   "position": 13.3
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/dubai-internet-city/",
-   "clicks": 0,
-   "impressions": 22,
-   "ctr": 0,
-   "position": 8.4
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/dubai-mall/",
-   "clicks": 0,
-   "impressions": 71,
-   "ctr": 0,
-   "position": 44.7
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/dubai-municipality-head-office/",
-   "clicks": 0,
-   "impressions": 229,
-   "ctr": 0,
-   "position": 10.2
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
-   "clicks": 0,
-   "impressions": 190,
-   "ctr": 0,
-   "position": 22.2
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/egyptian-consulate-dubai/",
-   "clicks": 0,
-   "impressions": 212,
-   "ctr": 0,
-   "position": 7.1
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 138,
-   "ctr": 0,
-   "position": 32.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/destinations/gold-souk/",
-   "clicks": 0,
-   "impressions": 664,
+   "impressions": 88,
    "ctr": 0,
    "position": 12.4
   },
   {
+   "page": "https://dubaimetro.fyi/destinations/dubai-internet-city/",
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 8.0
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/dubai-mall/",
+   "clicks": 0,
+   "impressions": 73,
+   "ctr": 0,
+   "position": 43.5
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/dubai-municipality-head-office/",
+   "clicks": 0,
+   "impressions": 223,
+   "ctr": 0,
+   "position": 10.2
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/egyptian-consulate-dubai/",
+   "clicks": 0,
+   "impressions": 214,
+   "ctr": 0,
+   "position": 7.2
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
+   "clicks": 0,
+   "impressions": 137,
+   "ctr": 0,
+   "position": 32.0
+  },
+  {
+   "page": "https://dubaimetro.fyi/destinations/gold-souk/",
+   "clicks": 0,
+   "impressions": 724,
+   "ctr": 0,
+   "position": 12.1
+  },
+  {
    "page": "https://dubaimetro.fyi/destinations/ibn-battuta-mall/",
    "clicks": 0,
-   "impressions": 388,
+   "impressions": 390,
    "ctr": 0,
-   "position": 15.3
+   "position": 15.1
   },
   {
    "page": "https://dubaimetro.fyi/destinations/naif-souk/",
    "clicks": 0,
-   "impressions": 987,
+   "impressions": 1008,
    "ctr": 0,
-   "position": 8.3
+   "position": 8.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/palm-jumeirah-mall/",
    "clicks": 0,
-   "impressions": 279,
+   "impressions": 284,
    "ctr": 0,
-   "position": 15.5
+   "position": 14.6
   },
   {
    "page": "https://dubaimetro.fyi/destinations/reef-mall/",
@@ -7842,9 +7849,9 @@
   {
    "page": "https://dubaimetro.fyi/destinations/sheikh-mohammed-centre-for-cultural-understanding/",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 19,
    "ctr": 0,
-   "position": 14.9
+   "position": 16.2
   },
   {
    "page": "https://dubaimetro.fyi/destinations/spice-souk/",
@@ -7858,229 +7865,222 @@
    "clicks": 0,
    "impressions": 155,
    "ctr": 0,
-   "position": 5.6
+   "position": 5.4
   },
   {
    "page": "https://dubaimetro.fyi/destinations/wafi-city/",
    "clicks": 0,
-   "impressions": 325,
+   "impressions": 333,
    "ctr": 0,
-   "position": 10.3
+   "position": 10.2
   },
   {
    "page": "https://dubaimetro.fyi/hi.html",
    "clicks": 0,
-   "impressions": 55,
+   "impressions": 81,
    "ctr": 0,
-   "position": 2.9
+   "position": 3.1
   },
   {
    "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
    "clicks": 0,
-   "impressions": 102,
+   "impressions": 130,
    "ctr": 0,
    "position": 7.8
   },
   {
    "page": "https://dubaimetro.fyi/rules/",
    "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 8.1
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/abu-hail/",
-   "clicks": 0,
-   "impressions": 14,
-   "ctr": 0,
-   "position": 8.4
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/al-fardan-exchange/",
-   "clicks": 0,
-   "impressions": 36,
-   "ctr": 0,
-   "position": 16.6
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/al-furjan/",
-   "clicks": 0,
-   "impressions": 36,
-   "ctr": 0,
-   "position": 14.0
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
-   "clicks": 0,
-   "impressions": 424,
-   "ctr": 0,
-   "position": 13.6
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/al-ras/",
-   "clicks": 0,
-   "impressions": 30,
-   "ctr": 0,
-   "position": 8.6
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/atlantis-aquaventure/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 5.5
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/burjuman/",
-   "clicks": 0,
-   "impressions": 49,
-   "ctr": 0,
-   "position": 26.4
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
-   "clicks": 0,
-   "impressions": 655,
-   "ctr": 0,
-   "position": 15.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/creek/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 9.4
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/discovery-gardens/",
-   "clicks": 0,
-   "impressions": 49,
-   "ctr": 0,
-   "position": 15.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/dmcc/",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 8.1
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
-   "clicks": 0,
-   "impressions": 19,
-   "ctr": 0,
-   "position": 9.1
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/dubai-internet-city/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 8.7
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/dubai-investment-park/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/dubai-marina/",
-   "clicks": 0,
-   "impressions": 54,
-   "ctr": 0,
-   "position": 19.3
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/e-and/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/emirates/",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 8.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/energy/",
-   "clicks": 0,
-   "impressions": 23,
-   "ctr": 0,
-   "position": 12.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/equiti/",
-   "clicks": 0,
-   "impressions": 48,
-   "ctr": 0,
-   "position": 8.9
-  },
-  {
-   "page": "https://dubaimetro.fyi/stations/expo-2020/",
-   "clicks": 0,
-   "impressions": 24,
+   "impressions": 17,
    "ctr": 0,
    "position": 7.8
   },
   {
-   "page": "https://dubaimetro.fyi/stations/financial-centre/",
+   "page": "https://dubaimetro.fyi/stations/abu-hail/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 38,
    "ctr": 0,
-   "position": 9.8
+   "position": 8.9
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/al-fardan-exchange/",
+   "clicks": 0,
+   "impressions": 45,
+   "ctr": 0,
+   "position": 15.0
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/al-furjan/",
+   "clicks": 0,
+   "impressions": 42,
+   "ctr": 0,
+   "position": 13.0
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
+   "clicks": 0,
+   "impressions": 439,
+   "ctr": 0,
+   "position": 13.3
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/al-ras/",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 8.4
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/al-sufouh/",
+   "clicks": 0,
+   "impressions": 217,
+   "ctr": 0,
+   "position": 13.9
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/atlantis-aquaventure/",
+   "clicks": 0,
+   "impressions": 34,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 9.9
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/burjuman/",
+   "clicks": 0,
+   "impressions": 60,
+   "ctr": 0,
+   "position": 23.1
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
+   "clicks": 0,
+   "impressions": 673,
+   "ctr": 0,
+   "position": 15.7
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/creek/",
+   "clicks": 0,
+   "impressions": 74,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/discovery-gardens/",
+   "clicks": 0,
+   "impressions": 63,
+   "ctr": 0,
+   "position": 14.4
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/dmcc/",
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 7.9
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 50,
+   "ctr": 0,
+   "position": 10.6
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/dubai-internet-city/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 9.0
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/dubai-investment-park/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 7.6
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/dubai-marina/",
+   "clicks": 0,
+   "impressions": 65,
+   "ctr": 0,
+   "position": 17.4
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/e-and/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/emirates/",
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/energy/",
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "page": "https://dubaimetro.fyi/stations/expo-2020/",
+   "clicks": 0,
+   "impressions": 42,
+   "ctr": 0,
+   "position": 8.3
   },
   {
    "page": "https://dubaimetro.fyi/stations/jumeirah-lakes-towers/",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 62,
    "ctr": 0,
-   "position": 7.9
+   "position": 8.1
   },
   {
    "page": "https://dubaimetro.fyi/stations/mall-of-the-emirates/",
    "clicks": 0,
    "impressions": 231,
    "ctr": 0,
-   "position": 30.3
+   "position": 30.2
   },
   {
    "page": "https://dubaimetro.fyi/stations/mina-seyahi/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 24,
    "ctr": 0,
-   "position": 7.1
+   "position": 8.0
   },
   {
    "page": "https://dubaimetro.fyi/stations/palm-gateway/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 19,
    "ctr": 0,
-   "position": 11
+   "position": 8.6
   },
   {
    "page": "https://dubaimetro.fyi/stations/stadium/",
    "clicks": 0,
-   "impressions": 93,
+   "impressions": 117,
    "ctr": 0,
-   "position": 12.3
+   "position": 11.6
   },
   {
    "page": "https://dubaimetro.fyi/stations/the-gardens/",
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 39,
    "ctr": 0,
    "position": 7.4
   },
@@ -8103,50 +8103,50 @@
   {
    "query": "near metro station to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 7,
-   "impressions": 2588,
-   "ctr": 0.0027,
-   "position": 5.3
+   "clicks": 8,
+   "impressions": 2575,
+   "ctr": 0.0031,
+   "position": 5.1
   },
   {
    "query": "nearest metro",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 4,
-   "impressions": 633,
-   "ctr": 0.0063,
-   "position": 8.2
+   "impressions": 662,
+   "ctr": 0.006,
+   "position": 8.1
   },
   {
    "query": "nearest metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 4,
-   "impressions": 12129,
+   "impressions": 12572,
    "ctr": 0.0003,
-   "position": 6.5
+   "position": 6.4
   },
   {
    "query": "metro near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 3,
-   "impressions": 1507,
-   "ctr": 0.002,
-   "position": 8.9
+   "impressions": 1658,
+   "ctr": 0.0018,
+   "position": 8.6
   },
   {
    "query": "international modern hospital nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/international-modern-hospital/",
    "clicks": 2,
-   "impressions": 36,
-   "ctr": 0.0556,
+   "impressions": 37,
+   "ctr": 0.0541,
    "position": 6.3
   },
   {
    "query": "metro station near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 2,
-   "impressions": 2050,
-   "ctr": 0.001,
-   "position": 9.0
+   "impressions": 2310,
+   "ctr": 0.0009,
+   "position": 9.1
   },
   {
    "query": "rashid hospital near metro station",
@@ -8168,33 +8168,41 @@
    "query": "ain dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/ain-dubai/",
    "clicks": 1,
-   "impressions": 22,
-   "ctr": 0.0455,
-   "position": 5.9
+   "impressions": 23,
+   "ctr": 0.0435,
+   "position": 6.2
+  },
+  {
+   "query": "al ghazal center metro station",
+   "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 1
   },
   {
    "query": "al ghurair metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 1,
-   "impressions": 132,
+   "impressions": 131,
    "ctr": 0.0076,
-   "position": 4.8
+   "position": 4.4
   },
   {
    "query": "al yalayis station etihad rail nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 1,
-   "impressions": 43,
-   "ctr": 0.0233,
+   "impressions": 41,
+   "ctr": 0.0244,
    "position": 3.0
   },
   {
    "query": "al zahra hospital nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/al-zahra-hospital-dubai/",
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 0.0833,
-   "position": 2.2
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 2.1
   },
   {
    "query": "closest metro from me",
@@ -8208,49 +8216,49 @@
    "query": "closest metro station to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 225,
+   "impressions": 228,
    "ctr": 0.0044,
-   "position": 5.6
+   "position": 5.5
   },
   {
    "query": "closest metro to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 50,
-   "ctr": 0.02,
-   "position": 6.3
+   "impressions": 51,
+   "ctr": 0.0196,
+   "position": 6.2
   },
   {
    "query": "creek park near metro station",
    "page": "https://dubaimetro.fyi/destinations/creek-park/",
    "clicks": 1,
-   "impressions": 36,
-   "ctr": 0.0278,
+   "impressions": 37,
+   "ctr": 0.027,
    "position": 7.7
   },
   {
    "query": "dubai healthcare city metro station to creek park",
    "page": "https://dubaimetro.fyi/destinations/creek-park/",
    "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.0476,
-   "position": 12.4
+   "impressions": 24,
+   "ctr": 0.0417,
+   "position": 11.7
   },
   {
    "query": "dubai media city metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-media-city/",
    "clicks": 1,
-   "impressions": 39,
-   "ctr": 0.0256,
-   "position": 5.9
+   "impressions": 38,
+   "ctr": 0.0263,
+   "position": 6.0
   },
   {
    "query": "dubai metro station near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 217,
-   "ctr": 0.0046,
-   "position": 7.2
+   "impressions": 276,
+   "ctr": 0.0036,
+   "position": 6.7
   },
   {
    "query": "dubai police headquarters al qiyadah",
@@ -8269,6 +8277,14 @@
    "position": 8.7
   },
   {
+   "query": "dusit thani dubai nearest metro station",
+   "page": "https://dubaimetro.fyi/stations/financial-centre/",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 1
+  },
+  {
    "query": "etihad rail dubai station nearest metro",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 1,
@@ -8280,17 +8296,9 @@
    "query": "festival city mall metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 1,
-   "impressions": 31,
-   "ctr": 0.0323,
+   "impressions": 32,
+   "ctr": 0.0312,
    "position": 8.8
-  },
-  {
-   "query": "future museum metro station",
-   "page": "https://dubaimetro.fyi/destinations/museum-of-the-future/",
-   "clicks": 1,
-   "impressions": 130,
-   "ctr": 0.0077,
-   "position": 8.2
   },
   {
    "query": "ghubaiba marine station",
@@ -8320,17 +8328,17 @@
    "query": "meena bazaar bur dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/meena-bazaar/",
    "clicks": 1,
-   "impressions": 43,
-   "ctr": 0.0233,
-   "position": 7.6
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 7.9
   },
   {
    "query": "meena bazaar metro station",
    "page": "https://dubaimetro.fyi/destinations/meena-bazaar/",
    "clicks": 1,
-   "impressions": 66,
-   "ctr": 0.0152,
-   "position": 4.2
+   "impressions": 65,
+   "ctr": 0.0154,
+   "position": 4.1
   },
   {
    "query": "metro location",
@@ -8344,33 +8352,33 @@
    "query": "metro near me now",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 222,
+   "impressions": 220,
    "ctr": 0.0045,
-   "position": 7.5
+   "position": 7.4
   },
   {
    "query": "monorail dubai fahrplan",
    "page": "https://dubaimetro.fyi/de.html",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 0.0588,
+   "impressions": 19,
+   "ctr": 0.0526,
    "position": 8.4
   },
   {
    "query": "near me metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 1503,
-   "ctr": 0.0007,
-   "position": 7.8
+   "impressions": 1550,
+   "ctr": 0.0006,
+   "position": 7.9
   },
   {
    "query": "near metro",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 165,
-   "ctr": 0.0061,
-   "position": 7.7
+   "impressions": 175,
+   "ctr": 0.0057,
+   "position": 7.6
   },
   {
    "query": "near train station",
@@ -8392,24 +8400,24 @@
    "query": "nearest metro station for me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 16,
-   "ctr": 0.0625,
-   "position": 6
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 5.6
   },
   {
    "query": "nearest metro station near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 501,
+   "impressions": 497,
    "ctr": 0.002,
-   "position": 6.7
+   "position": 6.6
   },
   {
    "query": "nearest metro to dubai festival city",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 1,
-   "impressions": 46,
-   "ctr": 0.0217,
+   "impressions": 48,
+   "ctr": 0.0208,
    "position": 8.7
   },
   {
@@ -8456,8 +8464,8 @@
    "query": "what's the nearest metro station to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 0.0588,
+   "impressions": 19,
+   "ctr": 0.0526,
    "position": 4.6
   },
   {
@@ -8480,16 +8488,16 @@
    "query": "which metro station is near to pakistan embassy dubai",
    "page": "https://dubaimetro.fyi/destinations/pakistan-consulate-dubai/",
    "clicks": 1,
-   "impressions": 11,
-   "ctr": 0.0909,
-   "position": 4.7
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 4.6
   },
   {
    "query": "اقرب مترو من موقعي",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 1,
-   "impressions": 61,
-   "ctr": 0.0164,
+   "impressions": 60,
+   "ctr": 0.0167,
    "position": 8.2
   },
   {
@@ -8669,6 +8677,14 @@
    "position": 6
   },
   {
+   "query": ".metro near me",
+   "page": "https://dubaimetro.fyi/nearest-station/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
    "query": "89 mapa linije",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
@@ -8741,6 +8757,14 @@
    "position": 54
   },
   {
+   "query": "abu hail metro station map",
+   "page": "https://dubaimetro.fyi/stations/abu-hail/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "abu hail police station",
    "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
    "clicks": 0,
@@ -8763,6 +8787,14 @@
    "impressions": 2,
    "ctr": 0,
    "position": 85
+  },
+  {
+   "query": "adcb metro station",
+   "page": "https://dubaimetro.fyi/destinations/international-modern-hospital/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
   },
   {
    "query": "adcb metro station dubai",
@@ -8824,7 +8856,7 @@
    "query": "ain dubai metro station",
    "page": "https://dubaimetro.fyi/destinations/ain-dubai/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 13,
    "ctr": 0,
    "position": 8.3
   },
@@ -8832,9 +8864,9 @@
    "query": "airport free zone metro station",
    "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 13
+   "position": 7.7
   },
   {
    "query": "airport metro station",
@@ -8877,6 +8909,14 @@
    "position": 5.5
   },
   {
+   "query": "al baraha metro station",
+   "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "query": "al baraha nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
    "clicks": 0,
@@ -8896,9 +8936,9 @@
    "query": "al barsha metro station",
    "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
    "clicks": 0,
-   "impressions": 42,
+   "impressions": 46,
    "ctr": 0,
-   "position": 12.7
+   "position": 12.3
   },
   {
    "query": "al barsha metro station name",
@@ -8928,9 +8968,9 @@
    "query": "al barsha nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 24
+   "position": 22
   },
   {
    "query": "al barsha police station nearest metro",
@@ -8947,6 +8987,14 @@
    "impressions": 2,
    "ctr": 0,
    "position": 40
+  },
+  {
+   "query": "al dafza metro station",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "query": "al fahidi historical neighbourhood nearest metro station",
@@ -9000,9 +9048,9 @@
    "query": "al fahidi metro station to meena bazaar distance",
    "page": "https://dubaimetro.fyi/destinations/meena-bazaar/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 36.5
+   "position": 27.5
   },
   {
    "query": "al fahidi station",
@@ -9093,7 +9141,7 @@
    "position": 37
   },
   {
-   "query": "al ghazal center fingerprint location nearest metro station",
+   "query": "al ghazal center biometric dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
    "clicks": 0,
    "impressions": 1,
@@ -9101,7 +9149,7 @@
    "position": 1
   },
   {
-   "query": "al ghazal center metro station",
+   "query": "al ghazal center fingerprint location nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
    "clicks": 0,
    "impressions": 1,
@@ -9112,7 +9160,7 @@
    "query": "al ghazal center nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 1
   },
@@ -9120,9 +9168,9 @@
    "query": "al ghubaiba",
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 15,
    "ctr": 0,
-   "position": 27.7
+   "position": 25.1
   },
   {
    "query": "al ghubaiba abra station",
@@ -9152,7 +9200,7 @@
    "query": "al ghubaiba bus station",
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 0,
-   "impressions": 1086,
+   "impressions": 1087,
    "ctr": 0,
    "position": 8.8
   },
@@ -9184,9 +9232,9 @@
    "query": "al ghubaiba bus station near metro",
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 18,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.8
   },
   {
    "query": "al ghubaiba bus station nearest metro station",
@@ -9200,7 +9248,7 @@
    "query": "al ghubaiba bus station to metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -9232,9 +9280,9 @@
    "query": "al ghubaiba marine station",
    "page": "https://dubaimetro.fyi/destinations/dubai-ferry-al-ghubaiba-marine-station/",
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 26,
    "ctr": 0,
-   "position": 9.9
+   "position": 9.7
   },
   {
    "query": "al ghubaiba marine transport station 1",
@@ -9280,9 +9328,9 @@
    "query": "al ghubaiba metro station dubai",
    "page": "https://dubaimetro.fyi/destinations/al-ghubaiba-bus-station/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 72.3
+   "position": 73.1
   },
   {
    "query": "al ghubaiba metro station timing",
@@ -9368,15 +9416,15 @@
    "query": "al ghurair centre metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 4.2
+   "position": 4.5
   },
   {
    "query": "al ghurair centre near union metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
    "position": 8.6
   },
@@ -9384,7 +9432,7 @@
    "query": "al ghurair centre nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 22,
    "ctr": 0,
    "position": 7.7
   },
@@ -9392,9 +9440,9 @@
    "query": "al ghurair centre union",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7.7
+   "position": 7.5
   },
   {
    "query": "al ghurair mall metro station",
@@ -9408,17 +9456,17 @@
    "query": "al ghurair mall near metro station",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 7.7
+   "position": 8
   },
   {
    "query": "al ghurair mall nearest metro",
    "page": "https://dubaimetro.fyi/destinations/al-ghurair-centre/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 12,
    "ctr": 0,
-   "position": 11.3
+   "position": 10.6
   },
   {
    "query": "al ghurair mall nearest metro station",
@@ -9504,15 +9552,15 @@
    "query": "al jafiliya",
    "page": "https://dubaimetro.fyi/destinations/gdrfa-immigration-al-jafiliya/",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 11,
    "ctr": 0,
-   "position": 64.4
+   "position": 63.1
   },
   {
    "query": "al jafiliya metro station",
    "page": "https://dubaimetro.fyi/destinations/gdrfa-immigration-al-jafiliya/",
    "clicks": 0,
-   "impressions": 90,
+   "impressions": 92,
    "ctr": 0,
    "position": 12.8
   },
@@ -9701,6 +9749,14 @@
    "position": 32
   },
   {
+   "query": "al nasr plaza",
+   "page": "https://dubaimetro.fyi/stations/oud-metha/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
    "query": "al noor metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
@@ -9712,9 +9768,9 @@
    "query": "al qaeda metro station dubai map",
    "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 5.3
+   "position": 4.9
   },
   {
    "query": "al qaeda police station",
@@ -9728,9 +9784,9 @@
    "query": "al qaeda police station dubai location",
    "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 12
+   "position": 11
   },
   {
    "query": "al qiddiya metro station",
@@ -9752,9 +9808,9 @@
    "query": "al qiyadah",
    "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 18.6
+   "position": 18.1
   },
   {
    "query": "al qiyadah metro",
@@ -9768,9 +9824,9 @@
    "query": "al qiyadah metro",
    "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 16,
    "ctr": 0,
-   "position": 37.6
+   "position": 35.6
   },
   {
    "query": "al qiyadah metro station",
@@ -9792,9 +9848,9 @@
    "query": "al qiyadah metro station",
    "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 28,
    "ctr": 0,
-   "position": 31.3
+   "position": 26.0
   },
   {
    "query": "al qiyadah metro station green line",
@@ -9824,9 +9880,9 @@
    "query": "al qiyadah metro station map",
    "page": "https://dubaimetro.fyi/stations/al-qiyadah/",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 18,
    "ctr": 0,
-   "position": 7.5
+   "position": 7.3
   },
   {
    "query": "al qiyadah metro station new name",
@@ -9856,15 +9912,15 @@
    "query": "al qiyadah police station",
    "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 62,
    "ctr": 0,
-   "position": 12.2
+   "position": 12.1
   },
   {
    "query": "al qiyadah police station dubai",
    "page": "https://dubaimetro.fyi/destinations/dubai-police-general-headquarters/",
    "clicks": 0,
-   "impressions": 109,
+   "impressions": 106,
    "ctr": 0,
    "position": 9.7
   },
@@ -9933,14 +9989,6 @@
    "position": 66
   },
   {
-   "query": "al reef mall",
-   "page": "https://dubaimetro.fyi/destinations/reef-mall/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
    "query": "al reem tower deira nearest metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
@@ -9992,7 +10040,7 @@
    "query": "al safa park nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/safa-park/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
    "position": 6.3
   },
@@ -10003,14 +10051,6 @@
    "impressions": 8,
    "ctr": 0,
    "position": 10.1
-  },
-  {
-   "query": "al seef directions",
-   "page": "https://dubaimetro.fyi/destinations/al-seef/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 25
   },
   {
    "query": "al seef dubai direction",
@@ -10024,17 +10064,17 @@
    "query": "al seef dubai metro",
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.4
   },
   {
    "query": "al seef dubai metro station",
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8.1
+   "position": 8.4
   },
   {
    "query": "al seef dubai nearest metro",
@@ -10064,15 +10104,15 @@
    "query": "al seef metro",
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 8.7
+   "position": 9.1
   },
   {
    "query": "al seef metro station",
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 91,
+   "impressions": 92,
    "ctr": 0,
    "position": 7.3
   },
@@ -10080,9 +10120,9 @@
    "query": "al seef nearest metro",
    "page": "https://dubaimetro.fyi/destinations/al-seef/",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 11
+   "position": 11.0
   },
   {
    "query": "al seef nearest metro station",
@@ -10120,9 +10160,9 @@
    "query": "al sufouh metro station",
    "page": "https://dubaimetro.fyi/stations/al-sufouh/",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 32,
    "ctr": 0,
-   "position": 6.3
+   "position": 6.2
   },
   {
    "query": "al sufouh nearest metro station",
@@ -10136,9 +10176,9 @@
    "query": "al sufouh tram station",
    "page": "https://dubaimetro.fyi/stations/al-sufouh/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 12,
    "ctr": 0,
-   "position": 24
+   "position": 19.8
   },
   {
    "query": "al twar park 1 nearest metro station",
@@ -10168,7 +10208,7 @@
    "query": "al yalayis center dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
    "position": 6.8
   },
@@ -10184,9 +10224,9 @@
    "query": "al yalayis center nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 9
+   "position": 8.6
   },
   {
    "query": "al yalayis etihad rail station",
@@ -10208,9 +10248,9 @@
    "query": "al yalayis metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 26,
    "ctr": 0,
-   "position": 8.6
+   "position": 8.7
   },
   {
    "query": "al yalayis metro station dubai",
@@ -10224,7 +10264,7 @@
    "query": "al yalayis station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 66,
    "ctr": 0,
    "position": 9.1
   },
@@ -10232,9 +10272,9 @@
    "query": "al yalayis station dubai",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 14,
    "ctr": 0,
-   "position": 7.2
+   "position": 7.4
   },
   {
    "query": "al yalayis station etihad rail",
@@ -10368,17 +10408,17 @@
    "query": "almas tower dmcc",
    "page": "https://dubaimetro.fyi/destinations/almas-tower/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 83
+   "position": 69.5
   },
   {
    "query": "almas tower jlt location",
    "page": "https://dubaimetro.fyi/destinations/almas-tower/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 80.3
+   "position": 85
   },
   {
    "query": "alserkal avenue map",
@@ -10392,9 +10432,9 @@
    "query": "alserkal avenue nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/alserkal-avenue/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 2.8
+   "position": 3.5
   },
   {
    "query": "alserkal tower abu dhabi",
@@ -10472,17 +10512,17 @@
    "query": "any metro station near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 37,
    "ctr": 0,
-   "position": 7.8
+   "position": 7.7
   },
   {
    "query": "any near metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 12
+   "position": 9
   },
   {
    "query": "any nearby metro station",
@@ -10496,9 +10536,9 @@
    "query": "any nearby metro station",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 8
   },
   {
    "query": "any other nearby station",
@@ -10552,9 +10592,9 @@
    "query": "aster hospital al qusais nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/aster-hospital-al-qusais/",
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 22,
    "ctr": 0,
-   "position": 3.9
+   "position": 4
   },
   {
    "query": "aster hospital free zone",
@@ -10621,6 +10661,14 @@
    "position": 5
   },
   {
+   "query": "atlantis aquaventure waterpark monorail station - dubai",
+   "page": "https://dubaimetro.fyi/stations/atlantis-aquaventure/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
    "query": "atlantis metro",
    "page": "https://dubaimetro.fyi/palm-monorail/",
    "clicks": 0,
@@ -10629,12 +10677,28 @@
    "position": 20
   },
   {
+   "query": "atlantis metro",
+   "page": "https://dubaimetro.fyi/stations/atlantis-aquaventure/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "atlantis monorail",
    "page": "https://dubaimetro.fyi/palm-monorail/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 32
+  },
+  {
+   "query": "atlantis monorail station",
+   "page": "https://dubaimetro.fyi/stations/atlantis-aquaventure/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "query": "atlantis monorail timings",
@@ -10659,6 +10723,38 @@
    "impressions": 5,
    "ctr": 0,
    "position": 10.2
+  },
+  {
+   "query": "baniyas metro station",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "query": "baniyas metro station dubai",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "baniyas metro station map",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "baniyas square metro station",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "query": "baniyas square metro station dubai",
@@ -10688,9 +10784,17 @@
    "query": "baniyas square station",
    "page": "https://dubaimetro.fyi/destinations/naif-souk/",
    "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 93
+  },
+  {
+   "query": "baniyas square station",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 90
+   "position": 76
   },
   {
    "query": "barsha heights nearest metro station",
@@ -10704,9 +10808,9 @@
    "query": "barsha metro station",
    "page": "https://dubaimetro.fyi/destinations/al-barsha-pond-park/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 12,
    "ctr": 0,
-   "position": 10.5
+   "position": 10.2
   },
   {
    "query": "battuta mall metro station",
@@ -11013,6 +11117,14 @@
    "position": 68
   },
   {
+   "query": "burjuman metro dubai",
+   "page": "https://dubaimetro.fyi/stations/burjuman/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "query": "burjuman metro exit 2",
    "page": "https://dubaimetro.fyi/destinations/burjuman-mall/",
    "clicks": 0,
@@ -11128,9 +11240,9 @@
    "query": "burjuman metro station to indian consulate",
    "page": "https://dubaimetro.fyi/destinations/indian-consulate-dubai/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 1
+   "position": 2
   },
   {
    "query": "burjuman metro station to meena bazaar",
@@ -11336,9 +11448,9 @@
    "query": "cat de departe este deira de downtown dubai",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 39.7
+   "position": 36.2
   },
   {
    "query": "centrepoint metro station to deira city center",
@@ -11432,9 +11544,9 @@
    "query": "city center deira metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 10,
    "ctr": 0,
-   "position": 9.4
+   "position": 9.6
   },
   {
    "query": "city center deira metro station",
@@ -11480,7 +11592,7 @@
    "query": "city centre deira (dubai metro)",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 43,
+   "impressions": 45,
    "ctr": 0,
    "position": 8.6
   },
@@ -11528,17 +11640,17 @@
    "query": "city centre deira metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8.8
+   "position": 8.9
   },
   {
    "query": "city centre deira metro station",
    "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 30,
    "ctr": 0,
-   "position": 14.3
+   "position": 14.2
   },
   {
    "query": "city centre deira metro station 1",
@@ -11632,9 +11744,9 @@
    "query": "close metro station to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 18,
    "ctr": 0,
-   "position": 8.8
+   "position": 8.9
   },
   {
    "query": "close to metro station",
@@ -11669,12 +11781,20 @@
    "position": 1
   },
   {
+   "query": "closest location to me",
+   "page": "https://dubaimetro.fyi/nearest-station/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "closest metro",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 29,
    "ctr": 0,
-   "position": 9.8
+   "position": 9.3
   },
   {
    "query": "closest metro from here",
@@ -11688,17 +11808,17 @@
    "query": "closest metro from my location",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 8.5
+   "position": 7.7
   },
   {
    "query": "closest metro near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 15,
    "ctr": 0,
-   "position": 7.2
+   "position": 7
   },
   {
    "query": "closest metro near me now",
@@ -11722,13 +11842,13 @@
    "clicks": 0,
    "impressions": 132,
    "ctr": 0,
-   "position": 8.7
+   "position": 8.5
   },
   {
    "query": "closest metro station dubai",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 76,
+   "impressions": 78,
    "ctr": 0,
    "position": 8.2
   },
@@ -11768,9 +11888,9 @@
    "query": "closest metro station near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 206,
+   "impressions": 214,
    "ctr": 0,
-   "position": 8.1
+   "position": 8.0
   },
   {
    "query": "closest metro station to dfc",
@@ -11832,7 +11952,7 @@
    "query": "closest metro to dfc",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
    "position": 8
   },
@@ -11840,17 +11960,17 @@
    "query": "closest metro to dubai festival city",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 7.8
+   "position": 8.1
   },
   {
    "query": "closest metro to festival city mall",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8
+   "position": 8.1
   },
   {
    "query": "closest metro to me now",
@@ -11920,9 +12040,17 @@
    "query": "closest subway",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 17.3
+   "position": 20.5
+  },
+  {
+   "query": "closest subway station",
+   "page": "https://dubaimetro.fyi/nearest-station/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "closest t station to me",
@@ -11960,9 +12088,9 @@
    "query": "closest tram station to me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 10
   },
   {
    "query": "closest tube station to me",
@@ -11997,14 +12125,6 @@
    "position": 1
   },
   {
-   "query": "closet metro to me",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
    "query": "coca cola arena direction",
    "page": "https://dubaimetro.fyi/destinations/coca-cola-arena/",
    "clicks": 0,
@@ -12024,9 +12144,9 @@
    "query": "coca cola arena dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/coca-cola-arena/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 15,
    "ctr": 0,
-   "position": 7.8
+   "position": 8.2
   },
   {
    "query": "coca cola arena metro station",
@@ -12040,9 +12160,9 @@
    "query": "coca cola arena nearest metro",
    "page": "https://dubaimetro.fyi/destinations/coca-cola-arena/",
    "clicks": 0,
-   "impressions": 67,
+   "impressions": 74,
    "ctr": 0,
-   "position": 6.2
+   "position": 6.6
   },
   {
    "query": "coca cola arena nearest metro station",
@@ -12050,7 +12170,7 @@
    "clicks": 0,
    "impressions": 59,
    "ctr": 0,
-   "position": 6.6
+   "position": 6.5
   },
   {
    "query": "concentrix nearest metro station",
@@ -12096,7 +12216,7 @@
    "query": "creek (dubai metro)",
    "page": "https://dubaimetro.fyi/stations/creek/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 4,
    "ctr": 0,
    "position": 6
   },
@@ -12112,9 +12232,9 @@
    "query": "creek harbour metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-creek-harbour/",
    "clicks": 0,
-   "impressions": 41,
+   "impressions": 43,
    "ctr": 0,
-   "position": 12.2
+   "position": 12.1
   },
   {
    "query": "creek harbour nearest metro",
@@ -12131,6 +12251,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 88
+  },
+  {
+   "query": "creek metro",
+   "page": "https://dubaimetro.fyi/stations/creek/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
   },
   {
    "query": "creek metro station",
@@ -12152,25 +12280,41 @@
    "query": "creek metro station",
    "page": "https://dubaimetro.fyi/stations/creek/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 24,
    "ctr": 0,
-   "position": 9
+   "position": 10.6
   },
   {
    "query": "creek metro station dubai",
    "page": "https://dubaimetro.fyi/destinations/dubai-creek-harbour/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 87
+   "position": 86.7
+  },
+  {
+   "query": "creek metro station location",
+   "page": "https://dubaimetro.fyi/stations/creek/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
   },
   {
    "query": "creek metro station to creek harbour",
    "page": "https://dubaimetro.fyi/destinations/dubai-creek-harbour/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 12,
    "ctr": 0,
-   "position": 23.5
+   "position": 23
+  },
+  {
+   "query": "creek metro station to creek harbour",
+   "page": "https://dubaimetro.fyi/stations/creek/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
   },
   {
    "query": "creek metro station to creek harbour distance",
@@ -12248,15 +12392,15 @@
    "query": "creek park metro station",
    "page": "https://dubaimetro.fyi/destinations/creek-park/",
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 45,
    "ctr": 0,
-   "position": 9.2
+   "position": 9.0
   },
   {
    "query": "creek park nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/creek-park/",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
    "position": 7.3
   },
@@ -12285,12 +12429,28 @@
    "position": 6
   },
   {
+   "query": "current location to nearest metro station",
+   "page": "https://dubaimetro.fyi/nearest-station/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
    "query": "d line metro map",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 31
+  },
+  {
+   "query": "dafza",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "dafza metro station dubai",
@@ -12392,9 +12552,9 @@
    "query": "deira city center metro",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 62,
+   "impressions": 63,
    "ctr": 0,
-   "position": 10.2
+   "position": 10.3
   },
   {
    "query": "deira city center metro",
@@ -12416,17 +12576,17 @@
    "query": "deira city center metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 16.6
+   "position": 15.6
   },
   {
    "query": "deira city center metro station",
    "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 15.5
+   "position": 15
   },
   {
    "query": "deira city center metro station exit 04 behind ibis hotel",
@@ -12528,17 +12688,17 @@
    "query": "deira city centre metro",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 11
+   "position": 11.5
   },
   {
    "query": "deira city centre metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 12,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.3
   },
   {
    "query": "deira city centre metro station",
@@ -12589,12 +12749,20 @@
    "position": 6.1
   },
   {
+   "query": "deira dubai near metro station",
+   "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "deira dubai nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 6
+   "position": 8
   },
   {
    "query": "deira gold souk metro station",
@@ -12608,9 +12776,9 @@
    "query": "deira metro",
    "page": "https://dubaimetro.fyi/stations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 14.2
+   "position": 14.6
   },
   {
    "query": "deira metro station",
@@ -12648,9 +12816,9 @@
    "query": "deira near metro station",
    "page": "https://dubaimetro.fyi/destinations/city-centre-deira/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 5,
    "ctr": 0,
-   "position": 9.3
+   "position": 7.4
   },
   {
    "query": "deira nearest metro station",
@@ -12720,7 +12888,7 @@
    "query": "dewa head office",
    "page": "https://dubaimetro.fyi/destinations/dewa-head-office/",
    "clicks": 0,
-   "impressions": 111,
+   "impressions": 105,
    "ctr": 0,
    "position": 12.5
   },
@@ -12813,10 +12981,18 @@
    "position": 13
   },
   {
+   "query": "dfc metro",
+   "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dfc metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
    "position": 10.9
   },
@@ -12832,7 +13008,7 @@
    "query": "dfc nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 11,
    "ctr": 0,
    "position": 10
   },
@@ -12843,6 +13019,22 @@
    "impressions": 1,
    "ctr": 0,
    "position": 26
+  },
+  {
+   "query": "difc metro station",
+   "page": "https://dubaimetro.fyi/stations/financial-centre/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "dip metro station route",
+   "page": "https://dubaimetro.fyi/stations/dubai-investment-park/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
   },
   {
    "query": "direction to nearest metro station",
@@ -12968,9 +13160,9 @@
    "query": "dmcc metro map",
    "page": "https://dubaimetro.fyi/stations/dmcc/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 9.5
   },
   {
    "query": "dmcc metro station",
@@ -12992,9 +13184,9 @@
    "query": "dmcc metro station dubai",
    "page": "https://dubaimetro.fyi/destinations/almas-tower/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 67.5
+   "position": 66
   },
   {
    "query": "dmcc metro station landside",
@@ -13037,6 +13229,14 @@
    "position": 31
   },
   {
+   "query": "du baniyas metro",
+   "page": "https://dubaimetro.fyi/stations/baniyas-square/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "dubai",
    "page": "https://dubaimetro.fyi/destinations/saudi-german-hospital-dubai/",
    "clicks": 0,
@@ -13053,6 +13253,14 @@
    "position": 10
   },
   {
+   "query": "dubai airport free zone (dubai metro)",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
    "query": "dubai airport free zone metro",
    "page": "https://dubaimetro.fyi/destinations/dubai-airport/",
    "clicks": 0,
@@ -13061,12 +13269,28 @@
    "position": 30
   },
   {
-   "query": "dubai airport free zone metro station",
+   "query": "dubai airport free zone metro",
    "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 10
+   "position": 76
+  },
+  {
+   "query": "dubai airport free zone metro station",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "query": "dubai airport free zone metro station 1",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
   },
   {
    "query": "dubai airport freezone metro station",
@@ -13128,17 +13352,25 @@
    "query": "dubai airport to dubai mall",
    "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 7.7
+   "position": 7.6
   },
   {
    "query": "dubai airport to dubai mall distance",
    "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 9
+   "position": 9.2
+  },
+  {
+   "query": "dubai airport to dubai mall metro",
+   "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "dubai airport to meena bazaar distance",
@@ -13176,7 +13408,7 @@
    "query": "dubai al yalayis station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 52,
    "ctr": 0,
    "position": 8.5
   },
@@ -13184,7 +13416,7 @@
    "query": "dubai al yalayis station etihad rail",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
    "position": 10.4
   },
@@ -13272,9 +13504,17 @@
    "query": "dubai creek harbour nearest metro",
    "page": "https://dubaimetro.fyi/destinations/dubai-creek-harbour/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 27,
    "ctr": 0,
-   "position": 19.6
+   "position": 19.7
+  },
+  {
+   "query": "dubai creek harbour nearest metro",
+   "page": "https://dubaimetro.fyi/stations/creek/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
   },
   {
    "query": "dubai creek harbour nearest metro station",
@@ -13304,9 +13544,9 @@
    "query": "dubai creek metro station",
    "page": "https://dubaimetro.fyi/stations/creek/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 8.5
   },
   {
    "query": "dubai creek to dubai mall",
@@ -13341,6 +13581,14 @@
    "position": 1
   },
   {
+   "query": "dubai emirates metro station",
+   "page": "https://dubaimetro.fyi/stations/emirates/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
    "query": "dubai etihad rail station near metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
@@ -13355,6 +13603,14 @@
    "impressions": 57,
    "ctr": 0,
    "position": 6.2
+  },
+  {
+   "query": "dubai etihad station",
+   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "query": "dubai expo 2020 metro station",
@@ -13392,9 +13648,9 @@
    "query": "dubai ferry station",
    "page": "https://dubaimetro.fyi/destinations/dubai-ferry-al-ghubaiba-marine-station/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 24.6
+   "position": 24.8
   },
   {
    "query": "dubai festival city festival centre 1",
@@ -13440,7 +13696,7 @@
    "query": "dubai festival city mall metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 67,
+   "impressions": 66,
    "ctr": 0,
    "position": 9.1
   },
@@ -13448,7 +13704,7 @@
    "query": "dubai festival city mall nearest metro",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 112,
+   "impressions": 116,
    "ctr": 0,
    "position": 8.4
   },
@@ -13456,9 +13712,9 @@
    "query": "dubai festival city mall nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 35,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.3
   },
   {
    "query": "dubai festival city metro",
@@ -13472,33 +13728,33 @@
    "query": "dubai festival city metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 130,
+   "impressions": 138,
    "ctr": 0,
-   "position": 10.1
+   "position": 10.0
   },
   {
    "query": "dubai festival city near metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.3
   },
   {
    "query": "dubai festival city nearest metro",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 36,
    "ctr": 0,
-   "position": 9.2
+   "position": 9.1
   },
   {
    "query": "dubai festival city nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-festival-city-mall/",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 38,
    "ctr": 0,
-   "position": 11.3
+   "position": 12.4
   },
   {
    "query": "dubai festival city nearest metro station",
@@ -13581,6 +13837,14 @@
    "position": 9
   },
   {
+   "query": "dubai free zone metro station",
+   "page": "https://dubaimetro.fyi/stations/dubai-airport-free-zone/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dubai freezone metro station",
    "page": "https://dubaimetro.fyi/destinations/jebel-ali-free-zone/",
    "clicks": 0,
@@ -13645,12 +13909,20 @@
    "position": 12.7
   },
   {
+   "query": "dubai gold souk near metro station",
+   "page": "https://dubaimetro.fyi/destinations/gold-souk/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "dubai gold souk nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/gold-souk/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 6.5
+   "position": 5.3
   },
   {
    "query": "dubai green line",
@@ -13800,9 +14072,9 @@
    "query": "dubai hospital nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-hospital/",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 20,
    "ctr": 0,
-   "position": 2.6
+   "position": 2.8
   },
   {
    "query": "dubai immigration al jafiliya",
@@ -13869,12 +14141,36 @@
    "position": 9
   },
   {
+   "query": "dubai investment park metro station",
+   "page": "https://dubaimetro.fyi/stations/dubai-investment-park/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "dubai jafiliya",
    "page": "https://dubaimetro.fyi/destinations/gdrfa-immigration-al-jafiliya/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 55
+  },
+  {
+   "query": "dubai jane ke liye kitna paisa lagta hai",
+   "page": "https://dubaimetro.fyi/hi.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "dubai jane me kitna kharcha aata hai",
+   "page": "https://dubaimetro.fyi/hi.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "query": "dubai knowledge park location",
@@ -13904,17 +14200,17 @@
    "query": "dubai land metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-land-department/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 5.4
+   "position": 5.5
   },
   {
    "query": "dubai land nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-land-department/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 17,
    "ctr": 0,
-   "position": 6.1
+   "position": 6
   },
   {
    "query": "dubai mall bus station",
@@ -14040,7 +14336,7 @@
    "query": "dubai mall to dubai airport distance",
    "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
    "position": 11
   },
@@ -14200,9 +14496,9 @@
    "query": "dubai marina metro",
    "page": "https://dubaimetro.fyi/stations/dubai-marina/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 46.5
+   "position": 34.7
   },
   {
    "query": "dubai marina metro station",
@@ -14216,9 +14512,9 @@
    "query": "dubai marina metro station",
    "page": "https://dubaimetro.fyi/stations/dubai-marina/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 12,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.1
   },
   {
    "query": "dubai marina near metro station",
@@ -14232,9 +14528,9 @@
    "query": "dubai marina nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-marina/",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 14,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.4
   },
   {
    "query": "dubai marina station",
@@ -14304,7 +14600,7 @@
    "query": "dubai me train chalti hai kya",
    "page": "https://dubaimetro.fyi/hi.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
    "position": 1
   },
@@ -14392,9 +14688,9 @@
    "query": "dubai metro expo 2020 route map",
    "page": "https://dubaimetro.fyi/lines/red-line/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 81.7
+   "position": 81.5
   },
   {
    "query": "dubai metro green line",
@@ -14576,9 +14872,9 @@
    "query": "dubai metro map latest",
    "page": "https://dubaimetro.fyi/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 99
+   "position": 50
   },
   {
    "query": "dubai metro map latest",
@@ -14624,9 +14920,9 @@
    "query": "dubai metro near me",
    "page": "https://dubaimetro.fyi/nearest-station/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
-   "position": 10.9
+   "position": 10.5
   },
   {
    "query": "dubai metro network",
@@ -14664,9 +14960,9 @@
    "query": "dubai metro red line",
    "page": "https://dubaimetro.fyi/lines/red-line/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 85.8
+   "position": 84.2
   },
   {
    "query": "dubai metro red line map",
@@ -14744,9 +15040,9 @@
    "query": "dubai metro station names",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 70
+   "position": 62.5
   },
   {
    "query": "dubai metro station near me",
@@ -14792,9 +15088,9 @@
    "query": "dubai metro stations name",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 88
+   "position": 94
   },
   {
    "query": "dubai metro stations names",
@@ -14856,7 +15152,7 @@
    "query": "dubai monorail",
    "page": "https://dubaimetro.fyi/palm-monorail/",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 20,
    "ctr": 0,
    "position": 20.2
   },
@@ -14928,9 +15224,9 @@
    "query": "dubai municipality head office",
    "page": "https://dubaimetro.fyi/destinations/dubai-municipality-head-office/",
    "clicks": 0,
-   "impressions": 30,
+   "impressions": 29,
    "ctr": 0,
-   "position": 11.2
+   "position": 11.1
   },
   {
    "query": "dubai municipality headquarter",
@@ -15003,6 +15299,14 @@
    "impressions": 6,
    "ctr": 0,
    "position": 9.8
+  },
+  {
+   "query": "dubai near metro station",
+   "page": "https://dubaimetro.fyi/nearest-station/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "query": "dubai pakistani embassy location",
@@ -15168,7 +15472,7 @@
    "query": "dubai red line metro",
    "page": "https://dubaimetro.fyi/lines/red-line/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
    "position": 1
   },
@@ -15216,9 +15520,9 @@
    "query": "dubai station etihad rail nearest metro station",
    "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.3
   },
   {
    "query": "dubai stations",
@@ -15288,17 +15592,17 @@
    "query": "dubai tram map",
    "page": "https://dubaimetro.fyi/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 39.8
+   "position": 33.7
   },
   {
    "query": "dubai tram map",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 4,
    "ctr": 0,
-   "position": 31.5
+   "position": 28.8
   },
   {
    "query": "dubai tram route",
@@ -15373,6 +15677,14 @@
    "position": 9.3
   },
   {
+   "query": "dubailand nearest metro station",
+   "page": "https://dubaimetro.fyi/destinations/dubai-land-department/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "dwc airport metro station",
    "page": "https://dubaimetro.fyi/destinations/dubai-airport/",
    "clicks": 0,
@@ -15384,9 +15696,9 @@
    "query": "dwtc metro",
    "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 13
+   "position": 7.2
   },
   {
    "query": "dwtc metro station",
@@ -15416,9 +15728,17 @@
    "query": "dxb to dubai mall",
    "page": "https://dubaimetro.fyi/routes/dubai-airport-to-dubai-mall/",
    "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5.7
+  },
+  {
+   "query": "e& (dubai metro)",
+   "page": "https://dubaimetro.fyi/stations/e-and/",
+   "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 5
   },
   {
    "query": "e400",
@@ -15496,9 +15816,9 @@
    "query": "emirates mall metro station",
    "page": "https://dubaimetro.fyi/stations/mall-of-the-emirates/",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 18,
    "ctr": 0,
-   "position": 20.6
+   "position": 21.2
   },
   {
    "query": "emirates metro station",
@@ -15581,6 +15901,14 @@
    "position": 7
   },
   {
+   "query": "emirates tower metro station",
+   "page": "https://dubaimetro.fyi/stations/emirates-towers/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "query": "emirates tower metro station map",
    "page": "https://dubaimetro.fyi/map/",
    "clicks": 0,
@@ -15653,12 +15981,28 @@
    "position": 63
   },
   {
+   "query": "equiti metro station",
+   "page": "https://dubaimetro.fyi/stations/equiti/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7
+  },
+  {
    "query": "equiti metro station dubai",
    "page": "https://dubaimetro.fyi/destinations/times-square-center/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 53
+  },
+  {
+   "query": "equiti metro station dubai",
+   "page": "https://dubaimetro.fyi/stations/equiti/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
   },
   {
    "query": "equiti metro station location",
@@ -15672,9 +16016,9 @@
    "query": "equiti metro station location",
    "page": "https://dubaimetro.fyi/stations/equiti/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 9
+   "position": 10.5
   },
   {
    "query": "equiti metro station map",
@@ -15683,6 +16027,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 31
+  },
+  {
+   "query": "equiti metro station next station",
+   "page": "https://dubaimetro.fyi/stations/equiti/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "query": "equiti station",
@@ -15696,25 +16048,25 @@
    "query": "equity metro",
    "page": "https://dubaimetro.fyi/stations/equiti/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 9
+   "position": 8.7
   },
   {
    "query": "equity metro station",
    "page": "https://dubaimetro.fyi/stations/equiti/",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 26,
    "ctr": 0,
-   "position": 9.8
+   "position": 10.2
   },
   {
    "query": "equity metro station dubai",
    "page": "https://dubaimetro.fyi/stations/equiti/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "ctr": 0,
-   "position": 9
+   "position": 7.8
   },
   {
    "query": "equity station",
@@ -15747,381 +16099,29 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
-  },
-  {
-   "query": "estacao metro perto de mim",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "estacion de metro cerca de mi",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11.5
-  },
-  {
-   "query": "estacion de metro mas cercana",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "query": "estacion de metro mas cercana a mi",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "estacion mas cercana a mi",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "estação de metrô mais próxima a mim",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "estação de metrô perto de mim",
-   "page": "https://dubaimetro.fyi/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "etihad bus station dubai nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 10.5
-  },
-  {
-   "query": "etihad metro station dubai",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 13
-  },
-  {
-   "query": "etihad rail al yalayis station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "etihad rail dubai nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "query": "etihad rail dubai station location",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 11.2
-  },
-  {
-   "query": "etihad rail dubai station near metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 5.7
-  },
-  {
-   "query": "etihad rail dubai station nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 56,
-   "ctr": 0,
-   "position": 5.5
-  },
-  {
-   "query": "etihad rail dubai station to nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 10.3
-  },
-  {
-   "query": "etihad rail nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 20,
-   "ctr": 0,
-   "position": 8.0
-  },
-  {
-   "query": "etihad tram stop",
-   "page": "https://dubaimetro.fyi/destinations/etihad-rail-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "expo 2020 metro",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "query": "expo 2020 metro line",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 93
-  },
-  {
-   "query": "expo 2020 metro route",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 91
-  },
-  {
-   "query": "expo 2020 metro route",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 83.5
-  },
-  {
-   "query": "expo 2020 metro station",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 81
-  },
-  {
-   "query": "expo 2020 metro station",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 99
-  },
-  {
-   "query": "expo 2020 metro station 2",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 61
-  },
-  {
-   "query": "expo 2020 metro station dubai",
-   "page": "https://dubaimetro.fyi/stations/expo-2020/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "expo 2020 metro station map",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "expo 2020 station",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 87
-  },
-  {
-   "query": "expo 2020 station - dubai",
-   "page": "https://dubaimetro.fyi/stations/expo-2020/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "expo city dubai location map",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 20
-  },
-  {
-   "query": "expo city dubai nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 30
-  },
-  {
-   "query": "expo city dubai transfer",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 78.7
-  },
-  {
-   "query": "expo line",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 49
-  },
-  {
-   "query": "expo line stations",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "expo metro",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "expo metro line",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 67.3
-  },
-  {
-   "query": "expo metro line",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "query": "expo metro station",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 95.8
-  },
-  {
-   "query": "expo metro station",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 92
-  },
-  {
-   "query": "expo metro station dubai",
-   "page": "https://dubaimetro.fyi/destinations/expo-city-dubai/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 87
-  },
-  {
-   "query": "expo metro station dubai",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 97
-  },
-  {
-   "query": "expo train schedule",
-   "page": "https://dubaimetro.fyi/lines/red-line/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "f12 bus route",
-   "page": "https://dubaimetro.fyi/stations/max/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "fahidi metro station",
-   "page": "https://dubaimetro.fyi/destinations/al-fahidi/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 40.8
-  },
-  {
-   "query": "fairmont dubai nearest metro station",
-   "page": "https://dubaimetro.fyi/destinations/dubai-world-trade-centre/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
   }
  ],
  "countries": [
   {
    "country": "are",
-   "clicks": 221,
-   "impressions": 76189,
+   "clicks": 225,
+   "impressions": 78822,
    "ctr": 0.0029,
-   "position": 8.9
+   "position": 8.8
   },
   {
    "country": "ind",
-   "clicks": 10,
-   "impressions": 1589,
-   "ctr": 0.0063,
-   "position": 8.4
+   "clicks": 9,
+   "impressions": 1673,
+   "ctr": 0.0054,
+   "position": 8.3
   },
   {
    "country": "deu",
    "clicks": 2,
-   "impressions": 104,
-   "ctr": 0.0192,
-   "position": 13.0
+   "impressions": 106,
+   "ctr": 0.0189,
+   "position": 12.9
   },
   {
    "country": "blr",
@@ -16133,37 +16133,37 @@
   {
    "country": "cze",
    "clicks": 1,
-   "impressions": 8,
-   "ctr": 0.125,
-   "position": 7.8
+   "impressions": 9,
+   "ctr": 0.1111,
+   "position": 8.1
   },
   {
    "country": "fra",
    "clicks": 1,
-   "impressions": 52,
-   "ctr": 0.0192,
-   "position": 9.8
+   "impressions": 59,
+   "ctr": 0.0169,
+   "position": 9.4
   },
   {
    "country": "irl",
    "clicks": 1,
-   "impressions": 17,
-   "ctr": 0.0588,
-   "position": 9.8
+   "impressions": 18,
+   "ctr": 0.0556,
+   "position": 9.9
   },
   {
    "country": "kwt",
    "clicks": 1,
-   "impressions": 55,
-   "ctr": 0.0182,
-   "position": 17
+   "impressions": 56,
+   "ctr": 0.0179,
+   "position": 16.9
   },
   {
    "country": "lka",
    "clicks": 1,
-   "impressions": 33,
-   "ctr": 0.0303,
-   "position": 9.4
+   "impressions": 32,
+   "ctr": 0.0312,
+   "position": 9.6
   },
   {
    "country": "nld",
@@ -16175,23 +16175,23 @@
   {
    "country": "rus",
    "clicks": 1,
-   "impressions": 102,
-   "ctr": 0.0098,
-   "position": 22.5
+   "impressions": 103,
+   "ctr": 0.0097,
+   "position": 21.8
   },
   {
    "country": "swe",
    "clicks": 1,
-   "impressions": 7,
-   "ctr": 0.1429,
-   "position": 9.3
+   "impressions": 8,
+   "ctr": 0.125,
+   "position": 8.2
   },
   {
    "country": "ukr",
    "clicks": 1,
    "impressions": 33,
    "ctr": 0.0303,
-   "position": 18.4
+   "position": 18.3
   },
   {
    "country": "afg",
@@ -16217,37 +16217,37 @@
   {
    "country": "arg",
    "clicks": 0,
-   "impressions": 101,
+   "impressions": 102,
    "ctr": 0,
-   "position": 41.9
+   "position": 41.6
   },
   {
    "country": "arm",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 7.9
+   "position": 8.1
   },
   {
    "country": "aus",
    "clicks": 0,
-   "impressions": 82,
+   "impressions": 85,
    "ctr": 0,
    "position": 11.1
   },
   {
    "country": "aut",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
-   "position": 6.8
+   "position": 6.9
   },
   {
    "country": "aze",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 19,
    "ctr": 0,
-   "position": 23.1
+   "position": 19.7
   },
   {
    "country": "bdi",
@@ -16280,9 +16280,9 @@
   {
    "country": "bhr",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 36,
    "ctr": 0,
-   "position": 12.5
+   "position": 12.8
   },
   {
    "country": "bhs",
@@ -16315,9 +16315,9 @@
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 206,
+   "impressions": 207,
    "ctr": 0,
-   "position": 38.6
+   "position": 38.5
   },
   {
    "country": "brn",
@@ -16336,30 +16336,30 @@
   {
    "country": "can",
    "clicks": 0,
-   "impressions": 94,
+   "impressions": 96,
    "ctr": 0,
    "position": 10.7
   },
   {
    "country": "che",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 25,
    "ctr": 0,
-   "position": 7.4
+   "position": 7.8
   },
   {
    "country": "chl",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 33.5
+   "position": 32.8
   },
   {
    "country": "chn",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 11,
    "ctr": 0,
-   "position": 10.3
+   "position": 10.8
   },
   {
    "country": "civ",
@@ -16385,9 +16385,9 @@
   {
    "country": "col",
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 52,
    "ctr": 0,
-   "position": 33.1
+   "position": 32.6
   },
   {
    "country": "cri",
@@ -16413,9 +16413,9 @@
   {
    "country": "dnk",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 7.8
+   "position": 7.6
   },
   {
    "country": "dom",
@@ -16443,42 +16443,42 @@
    "clicks": 0,
    "impressions": 75,
    "ctr": 0,
-   "position": 9.9
+   "position": 10.0
   },
   {
    "country": "esp",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
-   "position": 10.0
+   "position": 9.9
   }
  ],
  "devices": [
   {
    "device": "MOBILE",
-   "clicks": 211,
-   "impressions": 72678,
+   "clicks": 216,
+   "impressions": 75316,
    "ctr": 0.0029,
-   "position": 8.0
+   "position": 7.9
   },
   {
    "device": "DESKTOP",
-   "clicks": 32,
-   "impressions": 8404,
-   "ctr": 0.0038,
-   "position": 20.4
+   "clicks": 30,
+   "impressions": 8547,
+   "ctr": 0.0035,
+   "position": 20.0
   },
   {
    "device": "TABLET",
    "clicks": 0,
-   "impressions": 478,
+   "impressions": 508,
    "ctr": 0,
    "position": 7.7
   }
  ],
  "totals": {
-  "clicks": 243,
-  "impressions": 81560
+  "clicks": 246,
+  "impressions": 84371
  },
  "sitemaps": [
   {

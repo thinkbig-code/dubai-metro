@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-18T01:01:15Z",
+ "generated": "2026-12-18T06:43:49Z",
  "start": "2025-12-18",
  "end": "2026-12-19",
  "total": {
-  "total": 1489,
-  "total_events": 540,
-  "total_utc": 1489,
+  "total": 1495,
+  "total_events": 541,
+  "total_utc": 1495,
   "stats": [
    {
     "day": "2025-12-18",
@@ -10488,7 +10488,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 389
+    "monthly": 395
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 20,
-    "weekly": 23
+    "weekly": 29
    },
    {
     "day": "2026-12-18",
@@ -10982,11 +10982,11 @@
      1,
      0,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 9
    },
    {
     "day": "2026-12-19",
@@ -11041,7 +11041,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 271,
+   "count": 272,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11109,7 +11109,8 @@
     "2026-12-13": 3,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-18": 1
    }
   },
   {
@@ -11117,7 +11118,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 147,
+   "count": 148,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11157,7 +11158,7 @@
     "2026-12-13": 1,
     "2026-12-15": 4,
     "2026-12-16": 3,
-    "2026-12-18": 1
+    "2026-12-18": 2
    }
   },
   {
@@ -11668,6 +11669,20 @@
    }
   },
   {
+   "path": "geo/ok/adcb",
+   "path_id": 121131925,
+   "title": "en",
+   "event": true,
+   "count": 7,
+   "daily": {
+    "2026-11-11": 1,
+    "2026-11-12": 3,
+    "2026-11-14": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/aster-hospital-al-qusais",
    "path_id": 116157918,
    "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
@@ -11775,16 +11790,16 @@
    }
   },
   {
-   "path": "geo/ok/adcb",
-   "path_id": 121131925,
-   "title": "en",
-   "event": true,
+   "path": "/stations/union",
+   "path_id": 136229961,
+   "title": "Union Metro Station, Dubai: Red/Green lines",
+   "event": false,
    "count": 6,
    "daily": {
-    "2026-11-11": 1,
-    "2026-11-12": 3,
-    "2026-11-14": 1,
-    "2026-12-16": 1
+    "2026-12-15": 1,
+    "2026-12-16": 2,
+    "2026-12-17": 2,
+    "2026-12-18": 1
    }
   },
   {
@@ -11829,18 +11844,6 @@
     "2026-11-02": 1,
     "2026-11-05": 1,
     "2026-12-11": 1
-   }
-  },
-  {
-   "path": "/stations/union",
-   "path_id": 136229961,
-   "title": "Union Metro Station, Dubai: Red/Green lines",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-12-15": 1,
-    "2026-12-16": 2,
-    "2026-12-17": 2
    }
   },
   {
@@ -12219,6 +12222,18 @@
    }
   },
   {
+   "path": "/stations/al-ittihad-park",
+   "path_id": 136456581,
+   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/stations/max",
    "path_id": 136148310,
    "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
@@ -12534,17 +12549,6 @@
    "count": 2,
    "daily": {
     "2026-12-17": 2
-   }
-  },
-  {
-   "path": "/stations/al-ittihad-park",
-   "path_id": 136456581,
-   "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-16": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -13112,6 +13116,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/palm-gateway",
+   "path_id": 137341385,
+   "title": "Palm Gateway Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-18": 1
    }
   },
   {
@@ -15627,9 +15641,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 949,
-  "events_total": 540,
-  "goatcounter_total_with_events": 1489,
+  "visits": 954,
+  "events_total": 541,
+  "goatcounter_total_with_events": 1495,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15708,7 +15722,7 @@
    "2026-12-15": 28,
    "2026-12-16": 27,
    "2026-12-17": 20,
-   "2026-12-18": 3
+   "2026-12-18": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15795,8 +15809,8 @@
   ],
   "nearest_station": {
    "denied": 26,
+   "ok": 56,
    "fail": 7,
-   "ok": 55,
    "far": 20,
    "outside": 2
   },
@@ -15959,7 +15973,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 69
+    "count": 70
    },
    {
     "name": "dubaimetro.fyi",
@@ -16037,7 +16051,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 134
+    "count": 135
    },
    {
     "name": "(direct or unknown)",
@@ -16362,6 +16376,12 @@
     "count": 1
    }
   ],
+  "/stations/union": [
+   {
+    "name": "(direct or unknown)",
+    "count": 6
+   }
+  ],
   "/destinations/dubai-hospital": [
    {
     "name": "Google",
@@ -16386,12 +16406,6 @@
    {
     "name": "chatgpt.com",
     "count": 1
-   }
-  ],
-  "/stations/union": [
-   {
-    "name": "(direct or unknown)",
-    "count": 5
    }
   ],
   "/stations/sharaf-dg": [
@@ -16574,6 +16588,12 @@
     "count": 1
    }
   ],
+  "/stations/al-ittihad-park": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
   "/stations/max": [
    {
     "name": "(direct or unknown)",
@@ -16665,12 +16685,6 @@
     "name": "Google",
     "count": 3
    }
-  ],
-  "/destinations/al-barsha-pond-park": [
-   {
-    "name": "Google",
-    "count": 3
-   }
   ]
  },
  "ref_pages": {
@@ -16692,11 +16706,11 @@
     "count": 6
    },
    {
-    "path": "/ar.html",
-    "count": 5
+    "path": "/stations/union",
+    "count": 6
    },
    {
-    "path": "/stations/union",
+    "path": "/ar.html",
     "count": 5
    },
    {
@@ -16729,6 +16743,10 @@
    },
    {
     "path": "/destinations/city-centre-deira",
+    "count": 3
+   },
+   {
+    "path": "/stations/al-ittihad-park",
     "count": 3
    },
    {
@@ -16831,7 +16849,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 69
+    "count": 70
    },
    {
     "path": "/map",
@@ -16927,7 +16945,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 134
+    "count": 135
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17075,10 +17093,6 @@
    },
    {
     "path": "/destinations/saudi-german-hospital-dubai",
-    "count": 3
-   },
-   {
-    "path": "/destinations/al-barsha-pond-park",
     "count": 3
    },
    {
@@ -17337,12 +17351,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 516,
+   "count": 518,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 459,
+   "count": 461,
    "ref_scheme": "o"
   },
   {
@@ -17422,7 +17436,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1375
+   "count": 1381
   },
   {
    "id": "rus",
@@ -17504,17 +17518,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1138
+   "count": 1141
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 140
+   "count": 142
   },
   {
    "id": "IN",
    "name": "India",
-   "count": 41
+   "count": 42
   },
   {
    "id": "DE",
@@ -17746,7 +17760,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1069
+   "count": 1073
   },
   {
    "id": "tablet",
@@ -17756,7 +17770,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 328
+   "count": 330
   },
   {
    "id": "desktophd",
@@ -17773,7 +17787,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 889
+   "count": 895
   },
   {
    "id": "Safari",
@@ -17799,7 +17813,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 492
+   "count": 496
   },
   {
    "id": "Windows",
@@ -17809,7 +17823,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 106
+   "count": 108
   },
   {
    "id": "macOS",
