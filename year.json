@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-19T02:43:08Z",
+ "generated": "2026-12-19T06:26:41Z",
  "start": "2025-12-19",
  "end": "2026-12-20",
  "total": {
-  "total": 1517,
+  "total": 1520,
   "total_events": 547,
-  "total_utc": 1517,
+  "total_utc": 1520,
   "stats": [
    {
     "day": "2025-12-19",
@@ -10459,7 +10459,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 417
+    "monthly": 420
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 31
+    "weekly": 34
    },
    {
     "day": "2026-12-19",
@@ -10985,9 +10985,9 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
+     1,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 5
    },
    {
     "day": "2026-12-20",
@@ -11624,6 +11624,21 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-28": 1,
+    "2026-11-30": 2,
+    "2026-12-08": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 2
+   }
+  },
+  {
    "path": "/destinations/international-modern-hospital",
    "path_id": 118056711,
    "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
@@ -11821,20 +11836,6 @@
     "2026-12-15": 1,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
     "2026-12-18": 1
    }
   },
@@ -12811,6 +12812,17 @@
    "daily": {
     "2026-11-07": 1,
     "2026-12-06": 1
+   }
+  },
+  {
+   "path": "/destinations/gold-souk",
+   "path_id": 119878633,
+   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-07": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -14273,16 +14285,6 @@
    }
   },
   {
-   "path": "/destinations/gold-souk",
-   "path_id": 119878633,
-   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-07": 1
-   }
-  },
-  {
    "path": "station/dg/to",
    "path_id": 119796379,
    "title": "en|name",
@@ -15675,9 +15677,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 970,
+  "visits": 973,
   "events_total": 547,
-  "goatcounter_total_with_events": 1517,
+  "goatcounter_total_with_events": 1520,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15757,7 +15759,7 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 2
+   "2026-12-19": 5
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16296,6 +16298,16 @@
     "count": 1
    }
   ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
   "/destinations/international-modern-hospital": [
    {
     "name": "Google",
@@ -16426,16 +16438,6 @@
    {
     "name": "(direct or unknown)",
     "count": 6
-   }
-  ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/destinations/canadian-specialist-hospital": [
@@ -16774,6 +16776,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 3
+   },
+   {
     "path": "/lines/red-line",
     "count": 3
    },
@@ -16847,10 +16853,6 @@
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 1
-   },
-   {
-    "path": "/destinations/jebel-ali-free-zone",
     "count": 1
    },
    {
@@ -17395,12 +17397,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 527,
+   "count": 528,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 469,
+   "count": 471,
    "ref_scheme": "o"
   },
   {
@@ -17480,7 +17482,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1402
+   "count": 1405
   },
   {
    "id": "rus",
@@ -17562,12 +17564,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1157
+   "count": 1158
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 143
+   "count": 144
   },
   {
    "id": "IN",
@@ -17597,7 +17599,7 @@
   {
    "id": "NL",
    "name": "Netherlands",
-   "count": 12
+   "count": 13
   },
   {
    "id": "CN",
@@ -17804,12 +17806,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1090
+   "count": 1091
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 63
+   "count": 65
   },
   {
    "id": "desktop",
@@ -17831,7 +17833,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 906
+   "count": 909
   },
   {
    "id": "Safari",
@@ -17857,7 +17859,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 502
+   "count": 503
   },
   {
    "id": "Windows",
@@ -17872,7 +17874,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 88
+   "count": 90
   },
   {
    "id": "Chrome OS",
