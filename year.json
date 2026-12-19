@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-19T08:39:11Z",
+ "generated": "2026-12-19T14:41:56Z",
  "start": "2025-12-19",
  "end": "2026-12-20",
  "total": {
-  "total": 1522,
-  "total_events": 547,
-  "total_utc": 1522,
+  "total": 1533,
+  "total_events": 551,
+  "total_utc": 1533,
   "stats": [
    {
     "day": "2025-12-19",
@@ -10459,7 +10459,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 422
+    "monthly": 433
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 36
+    "weekly": 47
    },
    {
     "day": "2026-12-19",
@@ -10990,9 +10990,9 @@
      1,
      1,
      1,
-     0,
-     0,
-     0,
+     1,
+     9,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 18
    },
    {
     "day": "2026-12-20",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 275,
+   "count": 276,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11111,7 +11111,8 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 3,
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-19": 1
    }
   },
   {
@@ -11119,7 +11120,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 151,
+   "count": 152,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11159,7 +11160,8 @@
     "2026-12-13": 1,
     "2026-12-15": 4,
     "2026-12-16": 3,
-    "2026-12-18": 5
+    "2026-12-18": 5,
+    "2026-12-19": 1
    }
   },
   {
@@ -11299,7 +11301,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 23,
+   "count": 25,
    "daily": {
     "2026-10-23": 1,
     "2026-10-25": 1,
@@ -11315,7 +11317,8 @@
     "2026-12-11": 2,
     "2026-12-14": 2,
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 2
    }
   },
   {
@@ -11578,6 +11581,24 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-mankhool",
+   "path_id": 115758732,
+   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-27": 1,
+    "2026-11-23": 1,
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-12-04": 1,
+    "2026-12-13": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/american-hospital-dubai",
    "path_id": 111868353,
    "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
@@ -11654,23 +11675,6 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/aster-hospital-mankhool",
-   "path_id": 115758732,
-   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-27": 1,
-    "2026-11-23": 1,
-    "2026-11-25": 1,
-    "2026-11-26": 1,
-    "2026-12-04": 1,
-    "2026-12-13": 1,
-    "2026-12-16": 1,
-    "2026-12-18": 1
    }
   },
   {
@@ -12054,6 +12058,18 @@
    }
   },
   {
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-15": 2,
+    "2026-12-17": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/stations/al-ghubaiba",
    "path_id": 130646383,
    "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
@@ -12269,17 +12285,6 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-15": 2,
-    "2026-12-17": 1
    }
   },
   {
@@ -12706,6 +12711,17 @@
    "daily": {
     "2026-11-17": 1,
     "2026-12-15": 1
+   }
+  },
+  {
+   "path": "geo/ok/baniyas",
+   "path_id": 122322270,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-14": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -13164,6 +13180,46 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/creek",
+   "path_id": 137700215,
+   "title": "Creek Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "view/baniyas/p_times_square_center",
+   "path_id": 137693465,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/baniyas/p_times_square_center",
+   "path_id": 137693379,
+   "title": "en|search|ok|first_geo",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "place/p_times_square_center/to",
+   "path_id": 137693378,
+   "title": "en|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
    }
   },
   {
@@ -13934,16 +13990,6 @@
    "count": 1,
    "daily": {
     "2026-11-16": 1
-   }
-  },
-  {
-   "path": "geo/ok/baniyas",
-   "path_id": 122322270,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-14": 1
    }
   },
   {
@@ -15679,9 +15725,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 975,
-  "events_total": 547,
-  "goatcounter_total_with_events": 1522,
+  "visits": 982,
+  "events_total": 551,
+  "goatcounter_total_with_events": 1533,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15761,7 +15807,7 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 7
+   "2026-12-19": 14
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -15822,7 +15868,7 @@
   },
   "visitor_days": 124,
   "return_rate": 0.161,
-  "routes": 71,
+  "routes": 72,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
   "routes_per_visitor_day": 0.41,
@@ -15832,7 +15878,7 @@
    "copy": 1,
    "whatsapp": 1
   },
-  "failed_search_rate": 0.047,
+  "failed_search_rate": 0.046,
   "failed_searches": [
    {
     "name": "jumpers",
@@ -15849,7 +15895,7 @@
   ],
   "nearest_station": {
    "denied": 26,
-   "ok": 57,
+   "ok": 58,
    "fail": 7,
    "far": 21,
    "outside": 2
@@ -15870,6 +15916,10 @@
    {
     "name": "p_dubai_mall > p_dxb_airport_terminal_3",
     "count": 2
+   },
+   {
+    "name": "baniyas > p_times_square_center",
+    "count": 1
    },
    {
     "name": "bb > fardan",
@@ -15914,10 +15964,6 @@
    {
     "name": "p_dxb_airport_terminal_3 > p_dubai_hospital",
     "count": 1
-   },
-   {
-    "name": "wtc > p_burj_khalifa",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -15958,7 +16004,7 @@
     "count": 2
    },
    {
-    "name": "dmcc",
+    "name": "baniyas",
     "count": 2
    }
   ],
@@ -16013,7 +16059,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 71
+    "count": 72
    },
    {
     "name": "dubaimetro.fyi",
@@ -16112,6 +16158,10 @@
    {
     "name": "dubaimetro.fyi/destinations/indian-consulate-dubai",
     "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/times-square-center",
+    "count": 1
    }
   ],
   "/destinations/etihad-rail-dubai": [
@@ -16135,7 +16185,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 22
+    "count": 24
    },
    {
     "name": "chatgpt.com",
@@ -16268,6 +16318,20 @@
     "count": 1
    }
   ],
+  "/destinations/aster-hospital-mankhool": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/destinations/american-hospital-dubai": [
    {
     "name": "Google",
@@ -16311,16 +16375,6 @@
    }
   ],
   "/destinations/international-modern-hospital": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/aster-hospital-mankhool": [
    {
     "name": "Google",
     "count": 7
@@ -16548,6 +16602,20 @@
     "count": 2
    }
   ],
+  "/stations/max": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "openai",
+    "count": 1
+   }
+  ],
   "/stations/al-ghubaiba": [
    {
     "name": "(direct or unknown)",
@@ -16652,16 +16720,6 @@
    {
     "name": "(direct or unknown)",
     "count": 3
-   }
-  ],
-  "/stations/max": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "openai",
-    "count": 1
    }
   ],
   "/destinations/dubai-marina": [
@@ -16810,6 +16868,10 @@
     "count": 2
    },
    {
+    "path": "/stations/max",
+    "count": 2
+   },
+   {
     "path": "/palm-monorail",
     "count": 2
    },
@@ -16819,10 +16881,6 @@
    },
    {
     "path": "/zh.html",
-    "count": 2
-   },
-   {
-    "path": "/stations/max",
     "count": 2
    },
    {
@@ -16842,11 +16900,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/aster-hospital-mankhool",
     "count": 1
    },
    {
-    "path": "/destinations/aster-hospital-mankhool",
+    "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
@@ -16897,7 +16955,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 71
+    "count": 72
    },
    {
     "path": "/map",
@@ -17001,7 +17059,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 22
+    "count": 24
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -17040,11 +17098,11 @@
     "count": 7
    },
    {
-    "path": "/destinations/international-modern-hospital",
+    "path": "/destinations/aster-hospital-mankhool",
     "count": 7
    },
    {
-    "path": "/destinations/aster-hospital-mankhool",
+    "path": "/destinations/international-modern-hospital",
     "count": 7
    },
    {
@@ -17184,6 +17242,10 @@
     "count": 1
    },
    {
+    "path": "/stations/max",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    }
@@ -17200,6 +17262,10 @@
    {
     "path": "/zh.html",
     "count": 2
+   },
+   {
+    "path": "/destinations/aster-hospital-mankhool",
+    "count": 1
    },
    {
     "path": "/ar.html",
@@ -17334,6 +17400,12 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi/destinations/times-square-center": [
+   {
+    "path": "/nearest-station",
+    "count": 1
+   }
+  ],
   "dubaimetro.fyi/stations": [
    {
     "path": "/map",
@@ -17376,15 +17448,15 @@
     "count": 2
    }
   ],
-  "dubaimetro.fyi/stations/mina-seyahi": [
-   {
-    "path": "/stations",
-    "count": 1
-   }
-  ],
   "openai": [
    {
     "path": "/stations/max",
+    "count": 1
+   }
+  ],
+  "dubaimetro.fyi/stations/mina-seyahi": [
+   {
+    "path": "/stations",
     "count": 1
    }
   ],
@@ -17399,7 +17471,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 530,
+   "count": 534,
    "ref_scheme": "g"
   },
   {
@@ -17422,7 +17494,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 33,
+   "count": 34,
    "ref_scheme": "h"
   },
   {
@@ -17484,7 +17556,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1407
+   "count": 1418
   },
   {
    "id": "rus",
@@ -17566,7 +17638,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1160
+   "count": 1171
   },
   {
    "id": "US",
@@ -17808,7 +17880,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1093
+   "count": 1104
   },
   {
    "id": "tablet",
@@ -17835,12 +17907,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 910
+   "count": 920
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 603
+   "count": 604
   },
   {
    "id": "Firefox",
@@ -17856,12 +17928,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 590
+   "count": 591
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 504
+   "count": 514
   },
   {
    "id": "Windows",
