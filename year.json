@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-19T06:26:41Z",
+ "generated": "2026-12-19T08:39:11Z",
  "start": "2025-12-19",
  "end": "2026-12-20",
  "total": {
-  "total": 1520,
+  "total": 1522,
   "total_events": 547,
-  "total_utc": 1520,
+  "total_utc": 1522,
   "stats": [
    {
     "day": "2025-12-19",
@@ -10459,7 +10459,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 420
+    "monthly": 422
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 34
+    "weekly": 36
    },
    {
     "day": "2026-12-19",
@@ -10988,8 +10988,8 @@
      1,
      1,
      1,
-     0,
-     0,
+     1,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 5
+    "daily": 7
    },
    {
     "day": "2026-12-20",
@@ -11449,6 +11449,28 @@
    }
   },
   {
+   "path": "/destinations/pakistan-consulate-dubai",
+   "path_id": 112004545,
+   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-10-14": 1,
+    "2026-11-05": 1,
+    "2026-11-07": 1,
+    "2026-11-10": 1,
+    "2026-11-25": 1,
+    "2026-11-27": 1,
+    "2026-11-30": 1,
+    "2026-12-07": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -11482,27 +11504,6 @@
     "2026-12-05": 1,
     "2026-12-11": 2,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/pakistan-consulate-dubai",
-   "path_id": 112004545,
-   "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-14": 1,
-    "2026-11-05": 1,
-    "2026-11-07": 1,
-    "2026-11-10": 1,
-    "2026-11-25": 1,
-    "2026-11-27": 1,
-    "2026-11-30": 1,
-    "2026-12-07": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -12079,6 +12080,19 @@
    }
   },
   {
+   "path": "/destinations/zabeel-park",
+   "path_id": 129103234,
+   "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -12302,18 +12316,6 @@
     "2026-12-02": 1,
     "2026-12-10": 1,
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/destinations/zabeel-park",
-   "path_id": 129103234,
-   "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-18": 1
    }
   },
   {
@@ -15677,9 +15679,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 973,
+  "visits": 975,
   "events_total": 547,
-  "goatcounter_total_with_events": 1520,
+  "goatcounter_total_with_events": 1522,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -15759,7 +15761,7 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 5
+   "2026-12-19": 7
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16180,6 +16182,16 @@
     "count": 3
    }
   ],
+  "/destinations/pakistan-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 12
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/stations/equiti": [
    {
     "name": "(direct or unknown)",
@@ -16198,16 +16210,6 @@
    {
     "name": "duckduckgo.com",
     "count": 2
-   }
-  ],
-  "/destinations/pakistan-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 11
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -16562,6 +16564,12 @@
     "count": 2
    }
   ],
+  "/destinations/zabeel-park": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
   "/destinations/ain-dubai": [
    {
     "name": "(direct or unknown)",
@@ -16667,12 +16675,6 @@
    }
   ],
   "/destinations/jbr": [
-   {
-    "name": "Google",
-    "count": 3
-   }
-  ],
-  "/destinations/zabeel-park": [
    {
     "name": "Google",
     "count": 3
@@ -17019,7 +17021,7 @@
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/al-ghurair-centre",
@@ -17106,6 +17108,10 @@
     "count": 4
    },
    {
+    "path": "/destinations/zabeel-park",
+    "count": 4
+   },
+   {
     "path": "/destinations/al-mulla-plaza",
     "count": 4
    },
@@ -17127,10 +17133,6 @@
    },
    {
     "path": "/destinations/jbr",
-    "count": 3
-   },
-   {
-    "path": "/destinations/zabeel-park",
     "count": 3
    },
    {
@@ -17397,7 +17399,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 528,
+   "count": 530,
    "ref_scheme": "g"
   },
   {
@@ -17482,7 +17484,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1405
+   "count": 1407
   },
   {
    "id": "rus",
@@ -17564,7 +17566,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1158
+   "count": 1160
   },
   {
    "id": "US",
@@ -17806,7 +17808,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1091
+   "count": 1093
   },
   {
    "id": "tablet",
@@ -17833,12 +17835,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 909
+   "count": 910
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 602
+   "count": 603
   },
   {
    "id": "Firefox",
@@ -17854,12 +17856,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 589
+   "count": 590
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 503
+   "count": 504
   },
   {
    "id": "Windows",
