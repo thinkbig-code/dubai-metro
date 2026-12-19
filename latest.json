@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-19T14:40:50Z",
+ "generated": "2026-12-19T18:51:29Z",
  "start": "2026-11-19",
  "end": "2026-12-20",
  "total": {
-  "total": 630,
-  "total_events": 168,
-  "total_utc": 630,
+  "total": 665,
+  "total_events": 196,
+  "total_utc": 665,
   "stats": [
    {
     "day": "2026-11-19",
@@ -400,7 +400,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 433
+    "monthly": 468
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 20,
-    "weekly": 67
+    "weekly": 102
    },
    {
     "day": "2026-12-18",
@@ -937,13 +937,13 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     4,
+     28,
+     1,
      0
     ],
-    "daily": 18
+    "daily": 53
    },
    {
     "day": "2026-12-20",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 74,
+   "count": 75,
    "daily": {
     "2026-11-20": 3,
     "2026-11-21": 2,
@@ -1010,7 +1010,7 @@
     "2026-12-15": 2,
     "2026-12-16": 3,
     "2026-12-18": 4,
-    "2026-12-19": 1
+    "2026-12-19": 2
    }
   },
   {
@@ -1018,7 +1018,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 63,
+   "count": 64,
    "daily": {
     "2026-11-19": 2,
     "2026-11-20": 3,
@@ -1044,7 +1044,7 @@
     "2026-12-15": 4,
     "2026-12-16": 3,
     "2026-12-18": 5,
-    "2026-12-19": 1
+    "2026-12-19": 2
    }
   },
   {
@@ -1052,7 +1052,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 39,
+   "count": 40,
    "daily": {
     "2026-11-20": 1,
     "2026-11-21": 1,
@@ -1074,7 +1074,8 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -1244,6 +1245,23 @@
    }
   },
   {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-12": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/al-ghurair-centre",
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
@@ -1273,22 +1291,6 @@
     "2026-12-16": 1,
     "2026-12-18": 1,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1,
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-12": 1
    }
   },
   {
@@ -1428,6 +1430,20 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
+   }
+  },
+  {
+   "path": "/ru.html",
+   "path_id": 109203485,
+   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-23": 1,
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -1593,19 +1609,6 @@
    }
   },
   {
-   "path": "/ru.html",
-   "path_id": 109203485,
-   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1
-   }
-  },
-  {
    "path": "/stations/al-ittihad-park",
    "path_id": 136456581,
    "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
@@ -1749,6 +1752,18 @@
    }
   },
   {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-police-general-headquarters",
    "path_id": 111896140,
    "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
@@ -1848,6 +1863,17 @@
    }
   },
   {
+   "path": "route_from_station_click/dmcc/-",
+   "path_id": 132630250,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/karama-market",
    "path_id": 131541238,
    "title": "Karama Market Metro Station: ADCB (Red Line), 12 min walk",
@@ -1925,6 +1951,17 @@
    }
   },
   {
+   "path": "geo/far/jge",
+   "path_id": 121166360,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-18": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/knowledge-park",
    "path_id": 120289423,
    "title": "Knowledge Park Tram Stop: Knowledge Village (Dubai Tram)",
@@ -1991,14 +2028,14 @@
    }
   },
   {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
+   "path": "map_station_click/dmcc/-",
+   "path_id": 110484219,
+   "title": "en|home|desktop",
+   "event": true,
    "count": 2,
    "daily": {
-    "2026-11-20": 1,
-    "2026-11-22": 1
+    "2026-12-06": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -2032,6 +2069,206 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "noresult/сиси",
+   "path_id": 137765493,
+   "title": "ru|сиси",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/expo/lp",
+   "path_id": 137765362,
+   "title": "ru|swap|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/expo/lp",
+   "path_id": 137765361,
+   "title": "ru|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "view/lp/expo",
+   "path_id": 137765307,
+   "title": "ru|opt_3",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/lp/expo",
+   "path_id": 137765287,
+   "title": "ru|map|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/lp/expo",
+   "path_id": 137765286,
+   "title": "ru|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route_to_station_click/expo/-",
+   "path_id": 137765284,
+   "title": "ru",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route_from_station_click/lp/-",
+   "path_id": 137765273,
+   "title": "ru",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "map_station_click/lp/-",
+   "path_id": 137765272,
+   "title": "ru|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/expo/eand",
+   "path_id": 137764266,
+   "title": "ru|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/expo/eand",
+   "path_id": 137764265,
+   "title": "ru|map|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route_to_station_click/eand/-",
+   "path_id": 137764264,
+   "title": "ru",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "map_station_click/eand/-",
+   "path_id": 137764260,
+   "title": "ru|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/dmcc/jlt",
+   "path_id": 137764107,
+   "title": "ru|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/dmcc/jlt",
+   "path_id": 137764106,
+   "title": "ru|map|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route/np/jlt",
+   "path_id": 137764088,
+   "title": "ru|map|ok|first_map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "station_pair_route_search/np/jlt",
+   "path_id": 137764087,
+   "title": "ru|map",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "route_from_station_click/np/-",
+   "path_id": 137764085,
+   "title": "ru",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "map_station_click/np/-",
+   "path_id": 137764082,
+   "title": "ru|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "/stations/atlantis-aquaventure",
+   "path_id": 137738923,
+   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
    }
   },
   {
@@ -2545,16 +2782,6 @@
    }
   },
   {
-   "path": "route_from_station_click/dmcc/-",
-   "path_id": 132630250,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-06": 1
-   }
-  },
-  {
    "path": "/stations/dubai-investment-park",
    "path_id": 132525242,
    "title": "Dubai Investment Park Metro Station, Dubai: Red Line",
@@ -2895,16 +3122,6 @@
    }
   },
   {
-   "path": "geo/far/jge",
-   "path_id": 121166360,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-18": 1
-   }
-  },
-  {
    "path": "geo/ok/sharafdg",
    "path_id": 120833235,
    "title": "en",
@@ -3015,6 +3232,16 @@
    }
   },
   {
+   "path": "/destinations/al-fahidi",
+   "path_id": 115333901,
+   "title": "Al Fahidi Historical District (Al Bastakiya) Metro Station: Sharaf DG",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "station/union/to",
    "path_id": 115031332,
    "title": "ar|name",
@@ -3085,6 +3312,26 @@
    }
   },
   {
+   "path": "route_from_station_click/expo/-",
+   "path_id": 110852513,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "map_station_click/expo/-",
+   "path_id": 110852506,
+   "title": "en|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-mall",
    "path_id": 110484997,
    "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
@@ -3115,13 +3362,23 @@
    }
   },
   {
-   "path": "map_station_click/dmcc/-",
-   "path_id": 110484219,
+   "path": "route_to_station_click/jlt/-",
+   "path_id": 110484213,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "map_station_click/jlt/-",
+   "path_id": 110484203,
    "title": "en|home|desktop",
    "event": true,
    "count": 1,
    "daily": {
-    "2026-12-06": 1
+    "2026-12-19": 1
    }
   },
   {
@@ -3132,6 +3389,16 @@
    "count": 1,
    "daily": {
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "map_station_click/furjan/-",
+   "path_id": 110326925,
+   "title": "en|home|desktop",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
    }
   },
   {
@@ -3207,9 +3474,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 462,
-  "events_total": 168,
-  "goatcounter_total_with_events": 630,
+  "visits": 469,
+  "events_total": 196,
+  "goatcounter_total_with_events": 665,
   "page_loads_by_day": {
    "2026-11-19": 7,
    "2026-11-20": 12,
@@ -3241,7 +3508,7 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 14
+   "2026-12-19": 21
   },
   "visitor_days_by_day": {
    "2026-11-20": 1,
@@ -3265,18 +3532,23 @@
    "2026-12-14": 2,
    "2026-12-15": 2,
    "2026-12-16": 4,
-   "2026-12-18": 2
+   "2026-12-18": 2,
+   "2026-12-19": 1
   },
-  "visitor_days": 46,
-  "return_rate": 0.152,
-  "routes": 18,
+  "visitor_days": 47,
+  "return_rate": 0.149,
+  "routes": 23,
   "routes_not_found": 0,
-  "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.28,
+  "routes_per_visit": 0.05,
+  "routes_per_visitor_day": 0.4,
   "share_rate": 0.0,
   "shares": {},
-  "failed_search_rate": 0.062,
+  "failed_search_rate": 0.118,
   "failed_searches": [
+   {
+    "name": "сиси",
+    "count": 1
+   },
    {
     "name": "jumpers",
     "count": 1
@@ -3285,15 +3557,35 @@
   "nearest_station": {
    "denied": 11,
    "ok": 17,
+   "far": 8,
    "fail": 2,
-   "far": 7,
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 39,
+   "new": 40,
    "return": 7
   },
   "top_routes": [
+   {
+    "name": "expo > lp",
+    "count": 1
+   },
+   {
+    "name": "lp > expo",
+    "count": 1
+   },
+   {
+    "name": "expo > eand",
+    "count": 1
+   },
+   {
+    "name": "dmcc > jlt",
+    "count": 1
+   },
+   {
+    "name": "np > jlt",
+    "count": 1
+   },
    {
     "name": "baniyas > p_times_square_center",
     "count": 1
@@ -3333,36 +3625,28 @@
    {
     "name": "dmcc > p_al_ghubaiba_bus_station",
     "count": 1
-   },
-   {
-    "name": "burjuman > p_dubai_frame",
-    "count": 1
-   },
-   {
-    "name": "p_dxb_airport_terminal_3 > p_dubai_hospital",
-    "count": 1
-   },
-   {
-    "name": "wtc > p_burj_khalifa",
-    "count": 1
-   },
-   {
-    "name": "at3 > dhcc",
-    "count": 1
-   },
-   {
-    "name": "lp > union",
-    "count": 1
    }
   ],
   "top_origins": [
+   {
+    "name": "dmcc",
+    "count": 3
+   },
    {
     "name": "p_dxb_airport_terminal_3",
     "count": 3
    },
    {
-    "name": "dmcc",
+    "name": "expo",
     "count": 2
+   },
+   {
+    "name": "lp",
+    "count": 2
+   },
+   {
+    "name": "np",
+    "count": 1
    },
    {
     "name": "baniyas",
@@ -3383,24 +3667,28 @@
    {
     "name": "moe",
     "count": 1
-   },
-   {
-    "name": "qiyadah",
-    "count": 1
-   },
-   {
-    "name": "fc",
-    "count": 1
-   },
-   {
-    "name": "burjuman",
-    "count": 1
    }
   ],
   "top_destinations": [
    {
+    "name": "jlt",
+    "count": 2
+   },
+   {
     "name": "p_dxb_airport_terminal_3",
     "count": 2
+   },
+   {
+    "name": "lp",
+    "count": 1
+   },
+   {
+    "name": "expo",
+    "count": 1
+   },
+   {
+    "name": "eand",
+    "count": 1
    },
    {
     "name": "p_times_square_center",
@@ -3421,22 +3709,6 @@
    {
     "name": "dmcc",
     "count": 1
-   },
-   {
-    "name": "et",
-    "count": 1
-   },
-   {
-    "name": "p_dubai_festival_city_mall",
-    "count": 1
-   },
-   {
-    "name": "bk",
-    "count": 1
-   },
-   {
-    "name": "p_al_ghubaiba_bus_station",
-    "count": 1
    }
   ]
  },
@@ -3444,7 +3716,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 26
+    "count": 27
    },
    {
     "name": "dubaimetro.fyi",
@@ -3502,7 +3774,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 50
+    "count": 51
    },
    {
     "name": "(direct or unknown)",
@@ -3601,6 +3873,12 @@
     "count": 1
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 8
+   }
+  ],
   "/destinations/al-ghurair-centre": [
    {
     "name": "Google",
@@ -3619,12 +3897,6 @@
    {
     "name": "www.bing.com",
     "count": 1
-   }
-  ],
-  "/destinations/creek-park": [
-   {
-    "name": "Google",
-    "count": 7
    }
   ],
   "/destinations/jebel-ali-free-zone": [
@@ -3710,6 +3982,16 @@
    },
    {
     "name": "dubaimetro.fyi",
+    "count": 2
+   }
+  ],
+  "/ru.html": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
     "count": 2
    }
   ],
@@ -3821,16 +4103,6 @@
     "count": 4
    }
   ],
-  "/ru.html": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
   "/stations/al-ittihad-park": [
    {
     "name": "(direct or unknown)",
@@ -3917,6 +4189,12 @@
    {
     "name": "dubaimetro.fyi/stations/mina-seyahi",
     "count": 1
+   }
+  ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 3
    }
   ],
   "/destinations/dubai-police-general-headquarters": [
@@ -4042,19 +4320,13 @@
     "name": "perplexity",
     "count": 1
    }
-  ],
-  "/destinations/knowledge-park": [
-   {
-    "name": "Google",
-    "count": 2
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 26
+    "count": 27
    }
   ],
   "dubaimetro.fyi": [
@@ -4216,7 +4488,7 @@
    },
    {
     "path": "/ru.html",
-    "count": 1
+    "count": 2
    },
    {
     "path": "/stations/al-fardan-exchange",
@@ -4230,7 +4502,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 50
+    "count": 51
    },
    {
     "path": "/destinations/times-square-center",
@@ -4257,15 +4529,15 @@
     "count": 8
    },
    {
+    "path": "/destinations/creek-park",
+    "count": 8
+   },
+   {
     "path": "/destinations/dubai-festival-city-mall",
     "count": 7
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
-    "count": 7
-   },
-   {
-    "path": "/destinations/creek-park",
     "count": 7
    },
    {
@@ -4317,11 +4589,11 @@
     "count": 3
    },
    {
-    "path": "/destinations/jw-marriott-marquis-dubai",
+    "path": "/ru.html",
     "count": 3
    },
    {
-    "path": "/ru.html",
+    "path": "/destinations/jw-marriott-marquis-dubai",
     "count": 3
    },
    {
@@ -4338,6 +4610,10 @@
    },
    {
     "path": "/destinations/al-khaleej-centre",
+    "count": 3
+   },
+   {
+    "path": "/destinations/museum-of-the-future",
     "count": 3
    },
    {
@@ -4370,10 +4646,6 @@
    },
    {
     "path": "/destinations/safa-park",
-    "count": 2
-   },
-   {
-    "path": "/destinations/knowledge-park",
     "count": 2
    },
    {
@@ -4596,12 +4868,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 282,
+   "count": 287,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 150,
+   "count": 177,
    "ref_scheme": "o"
   },
   {
@@ -4613,7 +4885,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 13,
+   "count": 14,
    "ref_scheme": "c"
   },
   {
@@ -4657,12 +4929,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 576
+   "count": 583
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 21
+   "count": 49
   },
   {
    "id": "deu",
@@ -4714,7 +4986,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 444
+   "count": 450
   },
   {
    "id": "US",
@@ -4722,19 +4994,19 @@
    "count": 79
   },
   {
+   "id": "DE",
+   "name": "Germany",
+   "count": 38
+  },
+  {
    "id": "IN",
    "name": "India",
-   "count": 23
+   "count": 24
   },
   {
    "id": "CH",
    "name": "Switzerland",
    "count": 15
-  },
-  {
-   "id": "DE",
-   "name": "Germany",
-   "count": 10
   },
   {
    "id": "HK",
@@ -4866,7 +5138,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 449
+   "count": 482
   },
   {
    "id": "tablet",
@@ -4876,7 +5148,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 149
+   "count": 151
   },
   {
    "id": "desktophd",
@@ -4893,12 +5165,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 357
+   "count": 360
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 269
+   "count": 301
   },
   {
    "id": "Firefox",
@@ -4910,17 +5182,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 266
+   "count": 297
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 182
+   "count": 184
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 89
+   "count": 90
   },
   {
    "id": "Linux",
@@ -4930,7 +5202,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 15
+   "count": 16
   }
  ],
  "campaigns": []
