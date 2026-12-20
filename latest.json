@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T07:06:42Z",
+ "generated": "2026-12-20T13:48:06Z",
  "start": "2026-11-20",
  "end": "2026-12-21",
  "total": {
-  "total": 662,
-  "total_events": 197,
-  "total_utc": 659,
+  "total": 676,
+  "total_events": 201,
+  "total_utc": 673,
   "stats": [
    {
     "day": "2026-11-20",
@@ -370,7 +370,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 472
+    "monthly": 486
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 86
+    "weekly": 100
    },
    {
     "day": "2026-12-19",
@@ -929,13 +929,13 @@
      0,
      0,
      0,
+     3,
+     3,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     5,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 18
    },
    {
     "day": "2026-12-21",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 76,
+   "count": 78,
    "daily": {
     "2026-11-20": 3,
     "2026-11-21": 2,
@@ -1011,7 +1011,7 @@
     "2026-12-16": 3,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 3
    }
   },
   {
@@ -1053,7 +1053,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 40,
+   "count": 42,
    "daily": {
     "2026-11-20": 1,
     "2026-11-21": 1,
@@ -1076,7 +1076,8 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 2
    }
   },
   {
@@ -1084,7 +1085,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 22,
+   "count": 23,
    "daily": {
     "2026-11-20": 1,
     "2026-11-22": 1,
@@ -1098,7 +1099,8 @@
     "2026-12-14": 2,
     "2026-12-17": 2,
     "2026-12-18": 1,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
    }
   },
   {
@@ -1106,7 +1108,7 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 13,
+   "count": 14,
    "daily": {
     "2026-11-22": 1,
     "2026-11-23": 2,
@@ -1118,7 +1120,8 @@
     "2026-12-07": 1,
     "2026-12-09": 1,
     "2026-12-13": 1,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -1294,6 +1297,22 @@
    }
   },
   {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 8,
+   "daily": {
+    "2026-11-24": 1,
+    "2026-11-26": 1,
+    "2026-12-06": 1,
+    "2026-12-09": 1,
+    "2026-12-16": 2,
+    "2026-12-18": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -1305,21 +1324,6 @@
     "2026-12-08": 1,
     "2026-12-18": 1,
     "2026-12-19": 2
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 7,
-   "daily": {
-    "2026-11-24": 1,
-    "2026-11-26": 1,
-    "2026-12-06": 1,
-    "2026-12-09": 1,
-    "2026-12-16": 2,
-    "2026-12-18": 1
    }
   },
   {
@@ -1347,6 +1351,21 @@
     "2026-12-08": 1,
     "2026-12-10": 1,
     "2026-12-12": 1
+   }
+  },
+  {
+   "path": "/ru.html",
+   "path_id": 109203485,
+   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-23": 1,
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-19": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -1428,20 +1447,6 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/ru.html",
-   "path_id": 109203485,
-   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1,
-    "2026-12-19": 1
    }
   },
   {
@@ -1571,6 +1576,19 @@
    }
   },
   {
+   "path": "/destinations/dubai-police-general-headquarters",
+   "path_id": 111896140,
+   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-11-30": 1,
+    "2026-12-02": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/lines/red-line",
    "path_id": 111681936,
    "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
@@ -1592,6 +1610,17 @@
     "2026-11-26": 1,
     "2026-12-15": 2,
     "2026-12-16": 1
+   }
+  },
+  {
+   "path": "/tram",
+   "path_id": 109752598,
+   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-20": 3
    }
   },
   {
@@ -1761,18 +1790,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-police-general-headquarters",
-   "path_id": 111896140,
-   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-20": 1,
-    "2026-11-30": 1,
-    "2026-12-02": 1
-   }
-  },
-  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -1782,6 +1799,17 @@
     "2026-11-24": 1,
     "2026-11-27": 1,
     "2026-12-10": 1
+   }
+  },
+  {
+   "path": "/stations/atlantis-aquaventure",
+   "path_id": 137738923,
+   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -2047,17 +2075,6 @@
    }
   },
   {
-   "path": "/tram",
-   "path_id": 109752598,
-   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-26": 1,
-    "2026-12-20": 1
-   }
-  },
-  {
    "path": "map_station_click/bk/-",
    "path_id": 109553304,
    "title": "en|home|phone",
@@ -2077,6 +2094,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "map_station_click/im/-",
+   "path_id": 137917228,
+   "title": "en|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
    }
   },
   {
@@ -2264,16 +2291,6 @@
    "path_id": 137764082,
    "title": "ru|home|phone",
    "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/stations/atlantis-aquaventure",
-   "path_id": 137738923,
-   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
-   "event": false,
    "count": 1,
    "daily": {
     "2026-12-19": 1
@@ -3240,6 +3257,16 @@
    }
   },
   {
+   "path": "/destinations/wafi-city",
+   "path_id": 116627826,
+   "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/almas-tower",
    "path_id": 116363768,
    "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
@@ -3482,9 +3509,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 465,
-  "events_total": 197,
-  "goatcounter_total_with_events": 662,
+  "visits": 475,
+  "events_total": 201,
+  "goatcounter_total_with_events": 676,
   "page_loads_by_day": {
    "2026-11-20": 12,
    "2026-11-21": 6,
@@ -3516,7 +3543,7 @@
    "2026-12-17": 20,
    "2026-12-18": 22,
    "2026-12-19": 21,
-   "2026-12-20": 3
+   "2026-12-20": 13
   },
   "visitor_days_by_day": {
    "2026-11-20": 1,
@@ -3541,14 +3568,15 @@
    "2026-12-15": 2,
    "2026-12-16": 4,
    "2026-12-18": 2,
-   "2026-12-19": 1
+   "2026-12-19": 1,
+   "2026-12-20": 3
   },
-  "visitor_days": 47,
-  "return_rate": 0.149,
+  "visitor_days": 50,
+  "return_rate": 0.16,
   "routes": 23,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.4,
+  "routes_per_visitor_day": 0.38,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.118,
@@ -3570,8 +3598,8 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 40,
-   "return": 7
+   "new": 42,
+   "return": 8
   },
   "top_routes": [
    {
@@ -3727,16 +3755,16 @@
     "count": 28
    },
    {
+    "name": "(direct or unknown)",
+    "count": 15
+   },
+   {
     "name": "dubaimetro.fyi",
     "count": 15
    },
    {
-    "name": "(direct or unknown)",
-    "count": 14
-   },
-   {
     "name": "chatgpt.com",
-    "count": 6
+    "count": 7
    },
    {
     "name": "Google",
@@ -3808,13 +3836,13 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 22
+    "count": 23
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 11
+    "count": 12
    },
    {
     "name": "(direct or unknown)",
@@ -3929,6 +3957,16 @@
     "count": 2
    }
   ],
+  "/ru.html": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   }
+  ],
   "/stations/sharaf-dg": [
    {
     "name": "(direct or unknown)",
@@ -3986,16 +4024,6 @@
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 2
-   }
-  ],
-  "/ru.html": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "chatgpt.com",
     "count": 2
    }
   ],
@@ -4081,6 +4109,16 @@
     "count": 4
    }
   ],
+  "/destinations/dubai-police-general-headquarters": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/lines/red-line": [
    {
     "name": "Google",
@@ -4099,6 +4137,16 @@
    {
     "name": "(direct or unknown)",
     "count": 4
+   }
+  ],
+  "/tram": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 1
    }
   ],
   "/stations/al-ittihad-park": [
@@ -4201,12 +4249,6 @@
     "count": 3
    }
   ],
-  "/destinations/dubai-police-general-headquarters": [
-   {
-    "name": "Google",
-    "count": 3
-   }
-  ],
   "/lines/green-line": [
    {
     "name": "(direct or unknown)",
@@ -4219,6 +4261,12 @@
    {
     "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
     "count": 1
+   }
+  ],
+  "/stations/atlantis-aquaventure": [
+   {
+    "name": "Google",
+    "count": 2
    }
   ],
   "/destinations/dubai-world-trade-centre": [
@@ -4304,26 +4352,6 @@
     "name": "Yahoo",
     "count": 1
    }
-  ],
-  "/de.html": [
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   }
-  ],
-  "/stations/insurancemarket": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "perplexity",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -4333,24 +4361,10 @@
     "count": 28
    }
   ],
-  "dubaimetro.fyi": [
-   {
-    "path": "/",
-    "count": 15
-   },
-   {
-    "path": "/destinations/atlantis-the-palm",
-    "count": 2
-   },
-   {
-    "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 1
-   }
-  ],
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/stations/equiti",
@@ -4386,6 +4400,10 @@
    },
    {
     "path": "/destinations/city-centre-deira",
+    "count": 3
+   },
+   {
+    "path": "/tram",
     "count": 3
    },
    {
@@ -4441,6 +4459,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 1
+   },
+   {
     "path": "/lines/red-line",
     "count": 1
    },
@@ -4479,20 +4501,30 @@
    {
     "path": "/stations/danube",
     "count": 1
+   }
+  ],
+  "dubaimetro.fyi": [
+   {
+    "path": "/",
+    "count": 15
    },
    {
-    "path": "/stations/insurancemarket",
+    "path": "/destinations/atlantis-the-palm",
+    "count": 2
+   },
+   {
+    "path": "/destinations/al-zahra-hospital-dubai",
     "count": 1
    }
   ],
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 6
+    "count": 7
    },
    {
     "path": "/ru.html",
-    "count": 2
+    "count": 3
    },
    {
     "path": "/stations/al-fardan-exchange",
@@ -4510,11 +4542,11 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 22
+    "count": 23
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -4597,6 +4629,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 3
+   },
+   {
     "path": "/destinations/jbr",
     "count": 3
    },
@@ -4621,10 +4657,6 @@
     "count": 3
    },
    {
-    "path": "/destinations/dubai-police-general-headquarters",
-    "count": 3
-   },
-   {
     "path": "/palm-monorail",
     "count": 2
    },
@@ -4634,6 +4666,10 @@
    },
    {
     "path": "/destinations/dubai-marina",
+    "count": 2
+   },
+   {
+    "path": "/stations/atlantis-aquaventure",
     "count": 2
    },
    {
@@ -4669,6 +4705,10 @@
     "count": 1
    },
    {
+    "path": "/tram",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    },
@@ -4690,10 +4730,6 @@
    },
    {
     "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
-   },
-   {
-    "path": "/de.html",
     "count": 1
    }
   ],
@@ -4783,10 +4819,6 @@
    {
     "path": "/destinations/al-sabkha-abra-station",
     "count": 1
-   },
-   {
-    "path": "/de.html",
-    "count": 1
    }
   ],
   "duckduckgo.com": [
@@ -4854,25 +4886,25 @@
     "path": "/destinations/dubai-internet-city",
     "count": 1
    }
-  ],
-  "perplexity": [
-   {
-    "path": "/stations/insurancemarket",
-    "count": 1
-   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 282,
+   "count": 285,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 178,
+   "count": 186,
    "ref_scheme": "o"
+  },
+  {
+   "id": "chatgpt.com",
+   "name": "chatgpt.com",
+   "count": 16,
+   "ref_scheme": "c"
   },
   {
    "id": "www.bing.com",
@@ -4881,28 +4913,22 @@
    "ref_scheme": "h"
   },
   {
-   "id": "chatgpt.com",
-   "name": "chatgpt.com",
-   "count": 14,
-   "ref_scheme": "c"
-  },
-  {
    "id": "Yahoo",
    "name": "Yahoo",
    "count": 8,
    "ref_scheme": "g"
   },
   {
+   "id": "duckduckgo.com",
+   "name": "duckduckgo.com",
+   "count": 4,
+   "ref_scheme": "h"
+  },
+  {
    "id": "Yandex",
    "name": "Yandex",
    "count": 4,
    "ref_scheme": "g"
-  },
-  {
-   "id": "duckduckgo.com",
-   "name": "duckduckgo.com",
-   "count": 3,
-   "ref_scheme": "h"
   },
   {
    "id": "chatgpt.com",
@@ -4927,17 +4953,22 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 580
+   "count": 587
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 49
+   "count": 51
   },
   {
    "id": "deu",
    "name": "German",
    "count": 18
+  },
+  {
+   "id": "fin",
+   "name": "Finnish",
+   "count": 5
   },
   {
    "id": "fra",
@@ -4984,7 +5015,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 448
+   "count": 460
   },
   {
    "id": "US",
@@ -4994,7 +5025,7 @@
   {
    "id": "DE",
    "name": "Germany",
-   "count": 38
+   "count": 40
   },
   {
    "id": "IN",
@@ -5136,7 +5167,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 480
+   "count": 494
   },
   {
    "id": "tablet",
@@ -5163,12 +5194,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 361
+   "count": 365
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 297
+   "count": 307
   },
   {
    "id": "Firefox",
@@ -5180,12 +5211,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 293
+   "count": 303
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 186
+   "count": 190
   },
   {
    "id": "Windows",
