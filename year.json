@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T13:49:14Z",
+ "generated": "2026-12-20T18:52:47Z",
  "start": "2025-12-20",
  "end": "2026-12-21",
  "total": {
-  "total": 1586,
-  "total_events": 584,
-  "total_utc": 1586,
+  "total": 1598,
+  "total_events": 591,
+  "total_utc": 1598,
   "stats": [
    {
     "day": "2025-12-20",
@@ -10429,7 +10429,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 486
+    "monthly": 498
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 53,
-    "weekly": 71
+    "weekly": 83
    },
    {
     "day": "2026-12-20",
@@ -10995,14 +10995,14 @@
      2,
      5,
      1,
-     0,
-     0,
+     6,
+     6,
      0,
      0,
      0,
      0
     ],
-    "daily": 18
+    "daily": 30
    },
    {
     "day": "2026-12-21",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 280,
+   "count": 283,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11113,7 +11113,7 @@
     "2026-12-16": 3,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 6
    }
   },
   {
@@ -11121,7 +11121,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 154,
+   "count": 156,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11163,7 +11163,7 @@
     "2026-12-16": 3,
     "2026-12-18": 5,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 3
    }
   },
   {
@@ -11171,7 +11171,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 107,
+   "count": 108,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11224,7 +11224,7 @@
     "2026-12-16": 2,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 2
+    "2026-12-20": 3
    }
   },
   {
@@ -11927,6 +11927,21 @@
    }
   },
   {
+   "path": "place/p_burj_khalifa/to",
+   "path_id": 110476414,
+   "title": "en|name",
+   "event": true,
+   "count": 6,
+   "daily": {
+    "2026-10-08": 1,
+    "2026-10-14": 1,
+    "2026-10-20": 1,
+    "2026-11-13": 1,
+    "2026-11-29": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/stations/sharaf-dg",
    "path_id": 127805294,
    "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
@@ -12030,20 +12045,6 @@
     "2026-11-24": 1,
     "2026-11-27": 1,
     "2026-12-10": 1
-   }
-  },
-  {
-   "path": "place/p_burj_khalifa/to",
-   "path_id": 110476414,
-   "title": "en|name",
-   "event": true,
-   "count": 5,
-   "daily": {
-    "2026-10-08": 1,
-    "2026-10-14": 1,
-    "2026-10-20": 1,
-    "2026-11-13": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -12457,6 +12458,18 @@
    }
   },
   {
+   "path": "geo/ok/jbr1",
+   "path_id": 119958574,
+   "title": "en",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-11-07": 1,
+    "2026-12-06": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/saudi-german-hospital-dubai",
    "path_id": 119409679,
    "title": "Saudi German Hospital Dubai Metro Station: Dubai Internet City, 14 min walk",
@@ -12850,6 +12863,17 @@
    }
   },
   {
+   "path": "geo/ok/ghubaiba",
+   "path_id": 120830658,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-10": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "geo/ok/stadium",
    "path_id": 120745204,
    "title": "en",
@@ -12869,17 +12893,6 @@
    "daily": {
     "2026-11-08": 1,
     "2026-11-09": 1
-   }
-  },
-  {
-   "path": "geo/ok/jbr1",
-   "path_id": 119958574,
-   "title": "en",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-11-07": 1,
-    "2026-12-06": 1
    }
   },
   {
@@ -13285,6 +13298,36 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "view/jbr1/p_burj_khalifa",
+   "path_id": 137950580,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
+   "path": "route/jbr1/p_burj_khalifa",
+   "path_id": 137950490,
+   "title": "en|search|ok|first_geo",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
+   "path": "geo/ok/ccd",
+   "path_id": 137944461,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
    }
   },
   {
@@ -14515,16 +14558,6 @@
    "count": 1,
    "daily": {
     "2026-11-11": 1
-   }
-  },
-  {
-   "path": "geo/ok/ghubaiba",
-   "path_id": 120830658,
-   "title": "en",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-10": 1
    }
   },
   {
@@ -15960,9 +15993,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1002,
-  "events_total": 584,
-  "goatcounter_total_with_events": 1586,
+  "visits": 1007,
+  "events_total": 591,
+  "goatcounter_total_with_events": 1598,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16043,7 +16076,7 @@
    "2026-12-17": 20,
    "2026-12-18": 22,
    "2026-12-19": 21,
-   "2026-12-20": 13
+   "2026-12-20": 18
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16102,21 +16135,21 @@
    "2026-12-16": 4,
    "2026-12-18": 2,
    "2026-12-19": 1,
-   "2026-12-20": 3
+   "2026-12-20": 4
   },
-  "visitor_days": 128,
-  "return_rate": 0.164,
-  "routes": 77,
+  "visitor_days": 129,
+  "return_rate": 0.163,
+  "routes": 78,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
   "routes_per_visitor_day": 0.45,
-  "share_rate": 0.039,
+  "share_rate": 0.038,
   "shares": {
    "qr": 1,
    "copy": 1,
    "whatsapp": 1
   },
-  "failed_search_rate": 0.061,
+  "failed_search_rate": 0.06,
   "failed_searches": [
    {
     "name": "сиси",
@@ -16137,13 +16170,13 @@
   ],
   "nearest_station": {
    "denied": 26,
-   "ok": 59,
+   "ok": 62,
    "fail": 7,
    "far": 22,
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 107,
+   "new": 108,
    "return": 21
   },
   "top_routes": [
@@ -16158,6 +16191,10 @@
    {
     "name": "p_dubai_mall > p_dxb_airport_terminal_3",
     "count": 2
+   },
+   {
+    "name": "jbr1 > p_burj_khalifa",
+    "count": 1
    },
    {
     "name": "expo > lp",
@@ -16201,10 +16238,6 @@
    },
    {
     "name": "moe > p_dxb_airport_terminal_3",
-    "count": 1
-   },
-   {
-    "name": "qiyadah > et",
     "count": 1
    }
   ],
@@ -16257,7 +16290,7 @@
    },
    {
     "name": "p_burj_khalifa",
-    "count": 5
+    "count": 6
    },
    {
     "name": "et",
@@ -16301,7 +16334,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 74
+    "count": 76
    },
    {
     "name": "dubaimetro.fyi",
@@ -16317,7 +16350,7 @@
    },
    {
     "name": "Google",
-    "count": 5
+    "count": 6
    },
    {
     "name": "www.bing.com",
@@ -16379,7 +16412,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 140
+    "count": 142
    },
    {
     "name": "(direct or unknown)",
@@ -17209,7 +17242,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 74
+    "count": 76
    },
    {
     "path": "/map",
@@ -17305,7 +17338,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 140
+    "count": 142
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17368,6 +17401,10 @@
     "count": 7
    },
    {
+    "path": "/",
+    "count": 6
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 6
    },
@@ -17386,10 +17423,6 @@
    {
     "path": "/destinations/canadian-specialist-hospital",
     "count": 6
-   },
-   {
-    "path": "/",
-    "count": 5
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
@@ -17729,7 +17762,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 543,
+   "count": 551,
    "ref_scheme": "g"
   },
   {
@@ -17814,7 +17847,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1436
+   "count": 1448
   },
   {
    "id": "rus",
@@ -17901,7 +17934,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1193
+   "count": 1205
   },
   {
    "id": "US",
@@ -18143,7 +18176,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1155
+   "count": 1167
   },
   {
    "id": "tablet",
@@ -18175,7 +18208,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 647
+   "count": 659
   },
   {
    "id": "Firefox",
@@ -18191,7 +18224,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 633
+   "count": 645
   },
   {
    "id": "Android",
