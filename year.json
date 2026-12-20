@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T01:28:17Z",
+ "generated": "2026-12-20T06:33:33Z",
  "start": "2025-12-20",
  "end": "2026-12-21",
  "total": {
-  "total": 1568,
-  "total_events": 579,
-  "total_utc": 1568,
+  "total": 1572,
+  "total_events": 580,
+  "total_utc": 1572,
   "stats": [
    {
     "day": "2025-12-20",
@@ -10429,7 +10429,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 468
+    "monthly": 472
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 53,
-    "weekly": 53
+    "weekly": 57
    },
    {
     "day": "2026-12-20",
@@ -10982,9 +10982,9 @@
      0,
      0,
      0,
+     3,
      0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 4
    },
    {
     "day": "2026-12-21",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 277,
+   "count": 278,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11112,7 +11112,8 @@
     "2026-12-15": 2,
     "2026-12-16": 3,
     "2026-12-18": 4,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
    }
   },
   {
@@ -11120,7 +11121,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 153,
+   "count": 154,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11161,7 +11162,8 @@
     "2026-12-15": 4,
     "2026-12-16": 3,
     "2026-12-18": 5,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
    }
   },
   {
@@ -12048,6 +12050,20 @@
    }
   },
   {
+   "path": "/tram",
+   "path_id": 109752598,
+   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-05": 1,
+    "2026-11-09": 1,
+    "2026-11-18": 1,
+    "2026-11-26": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "map_station_click/bk/-",
    "path_id": 109553304,
    "title": "en|home|phone",
@@ -12178,6 +12194,19 @@
    }
   },
   {
+   "path": "geo/ok/fc",
+   "path_id": 119255504,
+   "title": "en",
+   "event": true,
+   "count": 4,
+   "daily": {
+    "2026-11-05": 1,
+    "2026-11-14": 1,
+    "2026-11-15": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/stations",
    "path_id": 115021481,
    "title": "Dubai Metro Stations: Full List with Old and New Names",
@@ -12239,19 +12268,6 @@
     "2026-11-04": 1,
     "2026-11-10": 1,
     "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/tram",
-   "path_id": 109752598,
-   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-05": 1,
-    "2026-11-09": 1,
-    "2026-11-18": 1,
-    "2026-11-26": 1
    }
   },
   {
@@ -12443,18 +12459,6 @@
     "2026-11-06": 1,
     "2026-12-14": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "geo/ok/fc",
-   "path_id": 119255504,
-   "title": "en",
-   "event": true,
-   "count": 3,
-   "daily": {
-    "2026-11-05": 1,
-    "2026-11-14": 1,
-    "2026-11-15": 1
    }
   },
   {
@@ -15938,9 +15942,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 989,
-  "events_total": 579,
-  "goatcounter_total_with_events": 1568,
+  "visits": 992,
+  "events_total": 580,
+  "goatcounter_total_with_events": 1572,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16020,7 +16024,8 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 21
+   "2026-12-19": 21,
+   "2026-12-20": 3
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16113,7 +16118,7 @@
   ],
   "nearest_station": {
    "denied": 26,
-   "ok": 58,
+   "ok": 59,
    "fail": 7,
    "far": 22,
    "outside": 2
@@ -16277,7 +16282,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 73
+    "count": 74
    },
    {
     "name": "dubaimetro.fyi",
@@ -16355,7 +16360,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 139
+    "count": 140
    },
    {
     "name": "(direct or unknown)",
@@ -16820,6 +16825,20 @@
     "count": 2
    }
   ],
+  "/tram": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
   "/stations/max": [
    {
     "name": "(direct or unknown)",
@@ -16917,20 +16936,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/tram": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi",
     "count": 1
    }
   ],
@@ -17086,6 +17091,10 @@
     "count": 2
    },
    {
+    "path": "/tram",
+    "count": 2
+   },
+   {
     "path": "/stations/max",
     "count": 2
    },
@@ -17154,10 +17163,6 @@
     "count": 1
    },
    {
-    "path": "/tram",
-    "count": 1
-   },
-   {
     "path": "/destinations/dubai-marina",
     "count": 1
    },
@@ -17173,7 +17178,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 73
+    "count": 74
    },
    {
     "path": "/map",
@@ -17269,7 +17274,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 139
+    "count": 140
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17432,15 +17437,15 @@
     "count": 2
    },
    {
+    "path": "/tram",
+    "count": 2
+   },
+   {
     "path": "/palm-monorail",
     "count": 2
    },
    {
     "path": "/destinations/ain-dubai",
-    "count": 2
-   },
-   {
-    "path": "/tram",
     "count": 2
    },
    {
@@ -17689,12 +17694,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 539,
+   "count": 540,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 498,
+   "count": 499,
    "ref_scheme": "o"
   },
   {
@@ -17774,7 +17779,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1425
+   "count": 1429
   },
   {
    "id": "rus",
@@ -17856,7 +17861,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1177
+   "count": 1181
   },
   {
    "id": "US",
@@ -18098,7 +18103,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1137
+   "count": 1141
   },
   {
    "id": "tablet",
@@ -18125,12 +18130,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 923
+   "count": 926
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 636
+   "count": 637
   },
   {
    "id": "Firefox",
@@ -18146,12 +18151,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 622
+   "count": 623
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 516
+   "count": 519
   },
   {
    "id": "Windows",

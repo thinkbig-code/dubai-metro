@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T01:27:04Z",
+ "generated": "2026-12-20T06:32:25Z",
  "start": "2026-11-20",
  "end": "2026-12-21",
  "total": {
-  "total": 658,
-  "total_events": 196,
-  "total_utc": 655,
+  "total": 662,
+  "total_events": 197,
+  "total_utc": 659,
   "stats": [
    {
     "day": "2026-11-20",
@@ -370,7 +370,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 468
+    "monthly": 472
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 82
+    "weekly": 86
    },
    {
     "day": "2026-12-19",
@@ -923,9 +923,9 @@
      0,
      0,
      0,
+     3,
      0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 4
    },
    {
     "day": "2026-12-21",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 75,
+   "count": 76,
    "daily": {
     "2026-11-20": 3,
     "2026-11-21": 2,
@@ -1010,7 +1010,8 @@
     "2026-12-15": 2,
     "2026-12-16": 3,
     "2026-12-18": 4,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
    }
   },
   {
@@ -1018,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 62,
+   "count": 63,
    "daily": {
     "2026-11-20": 3,
     "2026-11-21": 1,
@@ -1043,7 +1044,8 @@
     "2026-12-15": 4,
     "2026-12-16": 3,
     "2026-12-18": 5,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
    }
   },
   {
@@ -2042,6 +2044,17 @@
    "daily": {
     "2026-12-13": 1,
     "2026-12-15": 1
+   }
+  },
+  {
+   "path": "/tram",
+   "path_id": 109752598,
+   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -3167,6 +3180,16 @@
    }
   },
   {
+   "path": "geo/ok/fc",
+   "path_id": 119255504,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/egyptian-consulate-dubai",
    "path_id": 119206104,
    "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
@@ -3447,16 +3470,6 @@
    }
   },
   {
-   "path": "/tram",
-   "path_id": 109752598,
-   "title": "Dubai Tram: Stops, JBR Loop, Metro Links and Hours",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-26": 1
-   }
-  },
-  {
    "path": "route_to_station_click/bk/-",
    "path_id": 109553310,
    "title": "en",
@@ -3469,9 +3482,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 462,
-  "events_total": 196,
-  "goatcounter_total_with_events": 658,
+  "visits": 465,
+  "events_total": 197,
+  "goatcounter_total_with_events": 662,
   "page_loads_by_day": {
    "2026-11-20": 12,
    "2026-11-21": 6,
@@ -3502,7 +3515,8 @@
    "2026-12-16": 27,
    "2026-12-17": 20,
    "2026-12-18": 22,
-   "2026-12-19": 21
+   "2026-12-19": 21,
+   "2026-12-20": 3
   },
   "visitor_days_by_day": {
    "2026-11-20": 1,
@@ -3550,7 +3564,7 @@
   ],
   "nearest_station": {
    "denied": 11,
-   "ok": 17,
+   "ok": 18,
    "far": 8,
    "fail": 2,
    "outside": 1
@@ -3710,7 +3724,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 27
+    "count": 28
    },
    {
     "name": "dubaimetro.fyi",
@@ -3768,7 +3782,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 50
+    "count": 51
    },
    {
     "name": "(direct or unknown)",
@@ -4316,7 +4330,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 27
+    "count": 28
    }
   ],
   "dubaimetro.fyi": [
@@ -4492,7 +4506,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 50
+    "count": 51
    },
    {
     "path": "/destinations/times-square-center",
@@ -4852,12 +4866,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 281,
+   "count": 282,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 177,
+   "count": 178,
    "ref_scheme": "o"
   },
   {
@@ -4913,7 +4927,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 576
+   "count": 580
   },
   {
    "id": "rus",
@@ -4970,7 +4984,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 444
+   "count": 448
   },
   {
    "id": "US",
@@ -5122,7 +5136,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 476
+   "count": 480
   },
   {
    "id": "tablet",
@@ -5149,12 +5163,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 358
+   "count": 361
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 296
+   "count": 297
   },
   {
    "id": "Firefox",
@@ -5166,12 +5180,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 292
+   "count": 293
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 183
+   "count": 186
   },
   {
    "id": "Windows",
