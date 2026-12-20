@@ -1,45 +1,13 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-19T22:33:19Z",
- "start": "2026-11-19",
- "end": "2026-12-20",
+ "generated": "2026-12-20T01:27:04Z",
+ "start": "2026-11-20",
+ "end": "2026-12-21",
  "total": {
-  "total": 665,
+  "total": 658,
   "total_events": 196,
-  "total_utc": 665,
+  "total_utc": 655,
   "stats": [
-   {
-    "day": "2026-11-19",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     1,
-     2,
-     1,
-     1,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 7,
-    "weekly": 101,
-    "monthly": 197
-   },
    {
     "day": "2026-11-20",
     "hourly": [
@@ -68,7 +36,9 @@
      0,
      0
     ],
-    "daily": 19
+    "daily": 19,
+    "weekly": 107,
+    "monthly": 190
    },
    {
     "day": "2026-11-21",
@@ -248,8 +218,7 @@
      0,
      0
     ],
-    "daily": 13,
-    "weekly": 140
+    "daily": 13
    },
    {
     "day": "2026-11-27",
@@ -279,7 +248,8 @@
      1,
      0
     ],
-    "daily": 9
+    "daily": 9,
+    "weekly": 152
    },
    {
     "day": "2026-11-28",
@@ -460,8 +430,7 @@
      0,
      0
     ],
-    "daily": 25,
-    "weekly": 161
+    "daily": 25
    },
    {
     "day": "2026-12-04",
@@ -491,7 +460,8 @@
      0,
      0
     ],
-    "daily": 18
+    "daily": 18,
+    "weekly": 148
    },
    {
     "day": "2026-12-05",
@@ -671,8 +641,7 @@
      0,
      0
     ],
-    "daily": 12,
-    "weekly": 161
+    "daily": 12
    },
    {
     "day": "2026-12-11",
@@ -702,7 +671,8 @@
      0,
      1
     ],
-    "daily": 9
+    "daily": 9,
+    "weekly": 169
    },
    {
     "day": "2026-12-12",
@@ -882,8 +852,7 @@
      0,
      1
     ],
-    "daily": 20,
-    "weekly": 102
+    "daily": 20
    },
    {
     "day": "2026-12-18",
@@ -913,7 +882,8 @@
      0,
      2
     ],
-    "daily": 29
+    "daily": 29,
+    "weekly": 82
    },
    {
     "day": "2026-12-19",
@@ -947,6 +917,36 @@
    },
    {
     "day": "2026-12-20",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   },
+   {
+    "day": "2026-12-21",
     "hourly": [
      0,
      0,
@@ -1018,9 +1018,8 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 64,
+   "count": 62,
    "daily": {
-    "2026-11-19": 2,
     "2026-11-20": 3,
     "2026-11-21": 1,
     "2026-11-22": 1,
@@ -1101,26 +1100,6 @@
    }
   },
   {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-11-19": 2,
-    "2026-11-20": 1,
-    "2026-11-21": 1,
-    "2026-11-25": 2,
-    "2026-11-29": 1,
-    "2026-12-02": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1
-   }
-  },
-  {
    "path": "/destinations/st-mary-s-catholic-church",
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
@@ -1173,6 +1152,25 @@
     "2026-12-10": 1,
     "2026-12-14": 1,
     "2026-12-17": 1
+   }
+  },
+  {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-20": 1,
+    "2026-11-21": 1,
+    "2026-11-25": 2,
+    "2026-11-29": 1,
+    "2026-12-02": 1,
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -1336,35 +1334,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-hospital",
-   "path_id": 120769817,
-   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-19": 1,
-    "2026-12-01": 2,
-    "2026-12-08": 1,
-    "2026-12-17": 1,
-    "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/indian-consulate-dubai",
-   "path_id": 112289662,
-   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-19": 1,
-    "2026-11-21": 1,
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1
-   }
-  },
-  {
    "path": "/destinations/american-hospital-dubai",
    "path_id": 111868353,
    "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
@@ -1392,6 +1361,19 @@
    }
   },
   {
+   "path": "/destinations/dubai-hospital",
+   "path_id": 120769817,
+   "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-01": 2,
+    "2026-12-08": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -1402,6 +1384,20 @@
     "2026-11-30": 2,
     "2026-12-07": 1,
     "2026-12-12": 1
+   }
+  },
+  {
+   "path": "/destinations/indian-consulate-dubai",
+   "path_id": 112289662,
+   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-21": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1
    }
   },
   {
@@ -1573,18 +1569,6 @@
    }
   },
   {
-   "path": "/destinations/gdrfa-immigration-al-jafiliya",
-   "path_id": 113030966,
-   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-19": 1,
-    "2026-11-22": 1,
-    "2026-12-15": 2
-   }
-  },
-  {
    "path": "/lines/red-line",
    "path_id": 111681936,
    "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
@@ -1749,6 +1733,17 @@
     "2026-11-25": 1,
     "2026-12-04": 1,
     "2026-12-15": 1
+   }
+  },
+  {
+   "path": "/destinations/gdrfa-immigration-al-jafiliya",
+   "path_id": 113030966,
+   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-12-15": 2
    }
   },
   {
@@ -3474,11 +3469,10 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 469,
+  "visits": 462,
   "events_total": 196,
-  "goatcounter_total_with_events": 665,
+  "goatcounter_total_with_events": 658,
   "page_loads_by_day": {
-   "2026-11-19": 7,
    "2026-11-20": 12,
    "2026-11-21": 6,
    "2026-11-22": 12,
@@ -3774,7 +3768,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 51
+    "count": 50
    },
    {
     "name": "(direct or unknown)",
@@ -3793,10 +3787,6 @@
     "count": 1
    },
    {
-    "name": "dubaimetro.fyi/destinations/indian-consulate-dubai",
-    "count": 1
-   },
-   {
     "name": "dubaimetro.fyi/destinations/times-square-center",
     "count": 1
    }
@@ -3805,12 +3795,6 @@
    {
     "name": "Google",
     "count": 22
-   }
-  ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 13
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -3841,6 +3825,12 @@
    {
     "name": "Yahoo",
     "count": 2
+   }
+  ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 11
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -3915,26 +3905,6 @@
     "count": 6
    }
   ],
-  "/destinations/dubai-hospital": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/indian-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
   "/destinations/american-hospital-dubai": [
    {
     "name": "Google",
@@ -3959,10 +3929,30 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-hospital": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
     "count": 5
+   }
+  ],
+  "/destinations/indian-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -4077,12 +4067,6 @@
     "count": 4
    }
   ],
-  "/destinations/gdrfa-immigration-al-jafiliya": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
   "/lines/red-line": [
    {
     "name": "Google",
@@ -4189,6 +4173,12 @@
    {
     "name": "dubaimetro.fyi/stations/mina-seyahi",
     "count": 1
+   }
+  ],
+  "/destinations/gdrfa-immigration-al-jafiliya": [
+   {
+    "name": "Google",
+    "count": 3
    }
   ],
   "/destinations/museum-of-the-future": [
@@ -4502,18 +4492,18 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 51
+    "count": 50
    },
    {
     "path": "/destinations/times-square-center",
     "count": 22
    },
    {
-    "path": "/destinations/meena-bazaar",
-    "count": 13
+    "path": "/destinations/st-mary-s-catholic-church",
+    "count": 11
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
+    "path": "/destinations/meena-bazaar",
     "count": 11
    },
    {
@@ -4545,14 +4535,6 @@
     "count": 6
    },
    {
-    "path": "/destinations/dubai-hospital",
-    "count": 5
-   },
-   {
-    "path": "/destinations/indian-consulate-dubai",
-    "count": 5
-   },
-   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
    },
@@ -4562,6 +4544,14 @@
    },
    {
     "path": "/destinations/american-hospital-dubai",
+    "count": 4
+   },
+   {
+    "path": "/destinations/dubai-hospital",
+    "count": 4
+   },
+   {
+    "path": "/destinations/indian-consulate-dubai",
     "count": 4
    },
    {
@@ -4578,10 +4568,6 @@
    },
    {
     "path": "/destinations/canadian-specialist-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 4
    },
    {
@@ -4610,6 +4596,10 @@
    },
    {
     "path": "/destinations/al-khaleej-centre",
+    "count": 3
+   },
+   {
+    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 3
    },
    {
@@ -4795,12 +4785,6 @@
     "count": 1
    }
   ],
-  "dubaimetro.fyi/destinations/indian-consulate-dubai": [
-   {
-    "path": "/nearest-station",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/destinations/times-square-center": [
    {
     "path": "/nearest-station",
@@ -4868,7 +4852,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 287,
+   "count": 281,
    "ref_scheme": "g"
   },
   {
@@ -4929,7 +4913,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 583
+   "count": 576
   },
   {
    "id": "rus",
@@ -4986,7 +4970,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 450
+   "count": 444
   },
   {
    "id": "US",
@@ -5001,7 +4985,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 24
+   "count": 23
   },
   {
    "id": "CH",
@@ -5138,7 +5122,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 482
+   "count": 476
   },
   {
    "id": "tablet",
@@ -5148,7 +5132,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 151
+   "count": 150
   },
   {
    "id": "desktophd",
@@ -5165,12 +5149,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 360
+   "count": 358
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 301
+   "count": 296
   },
   {
    "id": "Firefox",
@@ -5182,17 +5166,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 297
+   "count": 292
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 184
+   "count": 183
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 90
+   "count": 89
   },
   {
    "id": "Linux",
