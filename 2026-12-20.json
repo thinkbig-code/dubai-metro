@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T18:51:39Z",
+ "generated": "2026-12-20T22:51:42Z",
  "start": "2026-11-20",
  "end": "2026-12-21",
  "total": {
-  "total": 688,
+  "total": 690,
   "total_events": 208,
-  "total_utc": 685,
+  "total_utc": 687,
   "stats": [
    {
     "day": "2026-11-20",
@@ -370,7 +370,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 498
+    "monthly": 500
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 112
+    "weekly": 114
    },
    {
     "day": "2026-12-19",
@@ -941,14 +941,14 @@
      0,
      0,
      0,
-     0
+     1
     ],
-    "daily": 30
+    "daily": 31
    },
    {
     "day": "2026-12-21",
     "hourly": [
-     0,
+     1,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 65,
+   "count": 66,
    "daily": {
     "2026-11-20": 3,
     "2026-11-21": 1,
@@ -1045,7 +1045,8 @@
     "2026-12-16": 3,
     "2026-12-18": 5,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 1
    }
   },
   {
@@ -1214,6 +1215,22 @@
    }
   },
   {
+   "path": "/destinations/al-ghurair-centre",
+   "path_id": 117012967,
+   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-11-23": 1,
+    "2026-11-24": 2,
+    "2026-11-25": 1,
+    "2026-12-05": 1,
+    "2026-12-11": 2,
+    "2026-12-19": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
@@ -1261,21 +1278,6 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/al-ghurair-centre",
-   "path_id": 117012967,
-   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-11-24": 2,
-    "2026-11-25": 1,
-    "2026-12-05": 1,
-    "2026-12-11": 2,
     "2026-12-19": 1
    }
   },
@@ -3551,9 +3553,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 480,
+  "visits": 482,
   "events_total": 208,
-  "goatcounter_total_with_events": 688,
+  "goatcounter_total_with_events": 690,
   "page_loads_by_day": {
    "2026-11-20": 12,
    "2026-11-21": 6,
@@ -3585,7 +3587,8 @@
    "2026-12-17": 20,
    "2026-12-18": 22,
    "2026-12-19": 21,
-   "2026-12-20": 18
+   "2026-12-20": 19,
+   "2026-12-21": 1
   },
   "visitor_days_by_day": {
    "2026-11-20": 1,
@@ -3852,7 +3855,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 53
+    "count": 54
    },
    {
     "name": "(direct or unknown)",
@@ -3931,6 +3934,16 @@
     "count": 1
    }
   ],
+  "/destinations/al-ghurair-centre": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 2
+   }
+  ],
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
@@ -3951,16 +3964,6 @@
    {
     "name": "Google",
     "count": 8
-   }
-  ],
-  "/destinations/al-ghurair-centre": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 2
    }
   ],
   "/destinations/aster-hospital-mankhool": [
@@ -4580,7 +4583,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 53
+    "count": 54
    },
    {
     "path": "/destinations/times-square-center",
@@ -4615,12 +4618,12 @@
     "count": 7
    },
    {
-    "path": "/destinations/aster-hospital-mankhool",
+    "path": "/destinations/al-ghurair-centre",
     "count": 7
    },
    {
-    "path": "/destinations/al-ghurair-centre",
-    "count": 6
+    "path": "/destinations/aster-hospital-mankhool",
+    "count": 7
    },
    {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
@@ -4934,7 +4937,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 293,
+   "count": 295,
    "ref_scheme": "g"
   },
   {
@@ -4995,7 +4998,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 599
+   "count": 601
   },
   {
    "id": "rus",
@@ -5057,7 +5060,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 472
+   "count": 474
   },
   {
    "id": "US",
@@ -5209,7 +5212,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 506
+   "count": 508
   },
   {
    "id": "tablet",
@@ -5236,7 +5239,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 365
+   "count": 367
   },
   {
    "id": "Safari",
@@ -5258,7 +5261,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 190
+   "count": 192
   },
   {
    "id": "Windows",

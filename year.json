@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-20T18:52:47Z",
+ "generated": "2026-12-20T22:52:45Z",
  "start": "2025-12-20",
  "end": "2026-12-21",
  "total": {
-  "total": 1598,
+  "total": 1600,
   "total_events": 591,
-  "total_utc": 1598,
+  "total_utc": 1600,
   "stats": [
    {
     "day": "2025-12-20",
@@ -10429,7 +10429,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 498
+    "monthly": 500
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 53,
-    "weekly": 83
+    "weekly": 85
    },
    {
     "day": "2026-12-20",
@@ -11000,14 +11000,14 @@
      0,
      0,
      0,
-     0
+     1
     ],
-    "daily": 30
+    "daily": 31
    },
    {
     "day": "2026-12-21",
     "hourly": [
-     0,
+     1,
      0,
      0,
      0,
@@ -11032,7 +11032,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -11121,7 +11121,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 156,
+   "count": 157,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11163,7 +11163,8 @@
     "2026-12-16": 3,
     "2026-12-18": 5,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 1
    }
   },
   {
@@ -11459,6 +11460,26 @@
    }
   },
   {
+   "path": "/destinations/al-ghurair-centre",
+   "path_id": 117012967,
+   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-10-31": 1,
+    "2026-11-08": 1,
+    "2026-11-14": 1,
+    "2026-11-16": 1,
+    "2026-11-23": 1,
+    "2026-11-24": 2,
+    "2026-11-25": 1,
+    "2026-12-05": 1,
+    "2026-12-11": 2,
+    "2026-12-19": 1,
+    "2026-12-20": 1
+   }
+  },
+  {
    "path": "/destinations/pakistan-consulate-dubai",
    "path_id": 112004545,
    "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
@@ -11494,25 +11515,6 @@
     "2026-12-03": 2,
     "2026-12-04": 1,
     "2026-12-17": 1,
-    "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/al-ghurair-centre",
-   "path_id": 117012967,
-   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-31": 1,
-    "2026-11-08": 1,
-    "2026-11-14": 1,
-    "2026-11-16": 1,
-    "2026-11-23": 1,
-    "2026-11-24": 2,
-    "2026-11-25": 1,
-    "2026-12-05": 1,
-    "2026-12-11": 2,
     "2026-12-19": 1
    }
   },
@@ -15993,9 +15995,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1007,
+  "visits": 1009,
   "events_total": 591,
-  "goatcounter_total_with_events": 1598,
+  "goatcounter_total_with_events": 1600,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16076,7 +16078,8 @@
    "2026-12-17": 20,
    "2026-12-18": 22,
    "2026-12-19": 21,
-   "2026-12-20": 18
+   "2026-12-20": 19,
+   "2026-12-21": 1
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16412,7 +16415,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 142
+    "count": 143
    },
    {
     "name": "(direct or unknown)",
@@ -16507,6 +16510,16 @@
     "count": 3
    }
   ],
+  "/destinations/al-ghurair-centre": [
+   {
+    "name": "Google",
+    "count": 11
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 2
+   }
+  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
@@ -16525,16 +16538,6 @@
    {
     "name": "Google",
     "count": 1
-   }
-  ],
-  "/destinations/al-ghurair-centre": [
-   {
-    "name": "Google",
-    "count": 10
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 2
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -17338,7 +17341,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 142
+    "count": 143
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17370,7 +17373,7 @@
    },
    {
     "path": "/destinations/al-ghurair-centre",
-    "count": 10
+    "count": 11
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
@@ -17762,7 +17765,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 551,
+   "count": 553,
    "ref_scheme": "g"
   },
   {
@@ -17847,7 +17850,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1448
+   "count": 1450
   },
   {
    "id": "rus",
@@ -17934,7 +17937,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1205
+   "count": 1207
   },
   {
    "id": "US",
@@ -18176,7 +18179,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1167
+   "count": 1169
   },
   {
    "id": "tablet",
@@ -18203,7 +18206,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 930
+   "count": 932
   },
   {
    "id": "Safari",
@@ -18229,7 +18232,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 523
+   "count": 525
   },
   {
    "id": "Windows",
