@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T07:36:57Z",
+ "generated": "2026-12-22T09:34:53Z",
  "start": "2026-11-22",
  "end": "2026-12-23",
  "total": {
-  "total": 700,
-  "total_events": 214,
-  "total_utc": 697,
+  "total": 705,
+  "total_events": 215,
+  "total_utc": 702,
   "stats": [
    {
     "day": "2026-11-22",
@@ -310,7 +310,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 536
+    "monthly": 541
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 31,
-    "weekly": 68
+    "weekly": 73
    },
    {
     "day": "2026-12-21",
@@ -930,7 +930,7 @@
      4,
      0,
      0,
-     0,
+     5,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 12
    },
    {
     "day": "2026-12-23",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 80,
+   "count": 81,
    "daily": {
     "2026-11-22": 4,
     "2026-11-24": 3,
@@ -1010,7 +1010,8 @@
     "2026-12-18": 4,
     "2026-12-19": 2,
     "2026-12-20": 6,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 1
    }
   },
   {
@@ -1018,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 66,
+   "count": 67,
    "daily": {
     "2026-11-22": 1,
     "2026-11-24": 3,
@@ -1044,7 +1045,7 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 2
+    "2026-12-22": 3
    }
   },
   {
@@ -1124,6 +1125,27 @@
    }
   },
   {
+   "path": "geo/denied/-",
+   "path_id": 110313382,
+   "title": "en",
+   "event": true,
+   "count": 13,
+   "daily": {
+    "2026-11-28": 2,
+    "2026-11-29": 1,
+    "2026-11-30": 1,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-12": 1,
+    "2026-12-15": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -1159,23 +1181,19 @@
    }
   },
   {
-   "path": "geo/denied/-",
-   "path_id": 110313382,
-   "title": "en",
-   "event": true,
-   "count": 12,
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 10,
    "daily": {
-    "2026-11-28": 2,
-    "2026-11-29": 1,
-    "2026-11-30": 1,
-    "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-06": 1,
+    "2026-11-28": 1,
+    "2026-11-30": 2,
     "2026-12-08": 1,
-    "2026-12-09": 1,
-    "2026-12-12": 1,
-    "2026-12-15": 1,
-    "2026-12-21": 1
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-21": 1,
+    "2026-12-22": 2
    }
   },
   {
@@ -1194,22 +1212,6 @@
     "2026-12-10": 1,
     "2026-12-13": 1,
     "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-21": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -2052,6 +2054,17 @@
    "daily": {
     "2026-11-25": 1,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/destinations/almas-tower",
+   "path_id": 116363768,
+   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-05": 1,
+    "2026-12-22": 1
    }
   },
   {
@@ -3361,16 +3374,6 @@
    }
   },
   {
-   "path": "/destinations/almas-tower",
-   "path_id": 116363768,
-   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-05": 1
-   }
-  },
-  {
    "path": "/destinations/al-fahidi",
    "path_id": 115333901,
    "title": "Al Fahidi Historical District (Al Bastakiya) Metro Station: Sharaf DG",
@@ -3593,9 +3596,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 486,
-  "events_total": 214,
-  "goatcounter_total_with_events": 700,
+  "visits": 490,
+  "events_total": 215,
+  "goatcounter_total_with_events": 705,
   "page_loads_by_day": {
    "2026-11-22": 12,
    "2026-11-23": 11,
@@ -3627,7 +3630,7 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 6
+   "2026-12-22": 10
   },
   "visitor_days_by_day": {
    "2026-11-22": 3,
@@ -3675,7 +3678,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 12,
+   "denied": 13,
    "ok": 20,
    "far": 10,
    "fail": 2,
@@ -3836,7 +3839,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 32
+    "count": 33
    },
    {
     "name": "(direct or unknown)",
@@ -3894,7 +3897,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 54
+    "count": 55
    },
    {
     "name": "(direct or unknown)",
@@ -3949,16 +3952,10 @@
     "count": 2
    }
   ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 10
-   }
-  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
-    "count": 5
+    "count": 6
    },
    {
     "name": "(direct or unknown)",
@@ -3967,6 +3964,12 @@
    {
     "name": "www.bing.com",
     "count": 1
+   }
+  ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 10
    }
   ],
   "/destinations/al-ghurair-centre": [
@@ -4450,7 +4453,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 32
+    "count": 33
    }
   ],
   "(direct or unknown)": [
@@ -4634,7 +4637,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 54
+    "count": 55
    },
    {
     "path": "/destinations/times-square-center",
@@ -4673,12 +4676,12 @@
     "count": 7
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
+    "path": "/destinations/jebel-ali-free-zone",
     "count": 6
    },
    {
-    "path": "/destinations/jebel-ali-free-zone",
-    "count": 5
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 6
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
@@ -4992,7 +4995,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 302,
+   "count": 305,
    "ref_scheme": "g"
   },
   {
@@ -5053,7 +5056,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 606
+   "count": 611
   },
   {
    "id": "rus",
@@ -5120,7 +5123,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 472
+   "count": 477
   },
   {
    "id": "US",
@@ -5282,7 +5285,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 514
+   "count": 519
   },
   {
    "id": "tablet",
@@ -5309,29 +5312,29 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 375
+   "count": 378
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 322
+   "count": 323
   },
   {
    "id": "Firefox",
    "name": "Firefox",
-   "count": 3
+   "count": 4
   }
  ],
  "systems": [
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 318
+   "count": 319
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 195
+   "count": 199
   },
   {
    "id": "Windows",

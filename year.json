@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T07:38:05Z",
+ "generated": "2026-12-22T09:36:05Z",
  "start": "2025-12-22",
  "end": "2026-12-23",
  "total": {
-  "total": 1636,
-  "total_events": 605,
-  "total_utc": 1636,
+  "total": 1641,
+  "total_events": 606,
+  "total_utc": 1641,
   "stats": [
    {
     "day": "2025-12-22",
@@ -10369,7 +10369,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 536
+    "monthly": 541
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 37
+    "weekly": 42
    },
    {
     "day": "2026-12-22",
@@ -10989,7 +10989,7 @@
      4,
      0,
      0,
-     0,
+     5,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 12
    },
    {
     "day": "2026-12-23",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 287,
+   "count": 288,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11114,7 +11114,8 @@
     "2026-12-18": 4,
     "2026-12-19": 2,
     "2026-12-20": 6,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 1
    }
   },
   {
@@ -11122,7 +11123,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 161,
+   "count": 162,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11166,7 +11167,7 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 2
+    "2026-12-22": 3
    }
   },
   {
@@ -11307,7 +11308,7 @@
    "path_id": 110313382,
    "title": "en",
    "event": true,
-   "count": 27,
+   "count": 28,
    "daily": {
     "2026-10-07": 1,
     "2026-10-08": 1,
@@ -11330,7 +11331,8 @@
     "2026-12-09": 1,
     "2026-12-12": 1,
     "2026-12-15": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
    }
   },
   {
@@ -11548,6 +11550,23 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-28": 1,
+    "2026-11-30": 2,
+    "2026-12-08": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-21": 1,
+    "2026-12-22": 2
+   }
+  },
+  {
    "path": "/ru.html",
    "path_id": 109203485,
    "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
@@ -11580,23 +11599,6 @@
     "2026-12-08": 1,
     "2026-12-13": 2,
     "2026-12-17": 2
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-21": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -12547,6 +12549,18 @@
    }
   },
   {
+   "path": "/destinations/almas-tower",
+   "path_id": 116363768,
+   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-29": 1,
+    "2026-12-05": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "station/union/to",
    "path_id": 115031332,
    "title": "ar|name",
@@ -12988,17 +13002,6 @@
    "daily": {
     "2026-11-01": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/almas-tower",
-   "path_id": 116363768,
-   "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-12-05": 1
    }
   },
   {
@@ -16092,9 +16095,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1031,
-  "events_total": 605,
-  "goatcounter_total_with_events": 1636,
+  "visits": 1035,
+  "events_total": 606,
+  "goatcounter_total_with_events": 1641,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16177,7 +16180,7 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 6
+   "2026-12-22": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16272,7 +16275,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 27,
+   "denied": 28,
    "ok": 63,
    "fail": 7,
    "far": 24,
@@ -16437,7 +16440,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 79
+    "count": 80
    },
    {
     "name": "dubaimetro.fyi",
@@ -16515,7 +16518,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 145
+    "count": 146
    },
    {
     "name": "(direct or unknown)",
@@ -16658,6 +16661,20 @@
     "count": 1
    }
   ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/ru.html": [
    {
     "name": "chatgpt.com",
@@ -16687,20 +16704,6 @@
    },
    {
     "name": "Yahoo",
-    "count": 1
-   }
-  ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -17365,7 +17368,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 79
+    "count": 80
    },
    {
     "path": "/map",
@@ -17465,7 +17468,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 145
+    "count": 146
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17516,6 +17519,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 7
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 7
    },
@@ -17530,10 +17537,6 @@
    {
     "path": "/destinations/aster-hospital-al-qusais",
     "count": 7
-   },
-   {
-    "path": "/destinations/jebel-ali-free-zone",
-    "count": 6
    },
    {
     "path": "/destinations/american-hospital-dubai",
@@ -17897,7 +17900,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 574,
+   "count": 577,
    "ref_scheme": "g"
   },
   {
@@ -17982,7 +17985,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1481
+   "count": 1486
   },
   {
    "id": "rus",
@@ -18069,7 +18072,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1227
+   "count": 1232
   },
   {
    "id": "US",
@@ -18316,7 +18319,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1197
+   "count": 1202
   },
   {
    "id": "tablet",
@@ -18343,17 +18346,17 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 954
+   "count": 957
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 673
+   "count": 674
   },
   {
    "id": "Firefox",
    "name": "Firefox",
-   "count": 8
+   "count": 9
   },
   {
    "name": "",
@@ -18364,12 +18367,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 659
+   "count": 660
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 539
+   "count": 543
   },
   {
    "id": "Windows",
