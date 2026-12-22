@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T01:52:52Z",
+ "generated": "2026-12-22T07:36:57Z",
  "start": "2026-11-22",
  "end": "2026-12-23",
  "total": {
-  "total": 695,
-  "total_events": 213,
-  "total_utc": 692,
+  "total": 700,
+  "total_events": 214,
+  "total_utc": 697,
   "stats": [
    {
     "day": "2026-11-22",
@@ -310,7 +310,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 531
+    "monthly": 536
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 31,
-    "weekly": 63
+    "weekly": 68
    },
    {
     "day": "2026-12-21",
@@ -926,8 +926,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     1,
+     4,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 7
    },
    {
     "day": "2026-12-23",
@@ -1052,7 +1052,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 45,
+   "count": 46,
    "daily": {
     "2026-11-22": 3,
     "2026-11-23": 2,
@@ -1075,7 +1075,8 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 3,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 1
    }
   },
   {
@@ -1083,7 +1084,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 22,
+   "count": 24,
    "daily": {
     "2026-11-22": 1,
     "2026-11-25": 5,
@@ -1097,7 +1098,8 @@
     "2026-12-17": 2,
     "2026-12-18": 1,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-22": 2
    }
   },
   {
@@ -1195,6 +1197,22 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-11-30": 2,
+    "2026-12-08": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-21": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/destinations/al-ghurair-centre",
    "path_id": 117012967,
    "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
@@ -1258,21 +1276,6 @@
     "2026-12-08": 1,
     "2026-12-13": 2,
     "2026-12-17": 2
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-21": 1
    }
   },
   {
@@ -2115,6 +2118,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/ur.html",
+   "path_id": 138335554,
+   "title": "دبئی میٹرو کا انٹرایکٹو نقشہ: میٹرو، ٹرام، پام مونو ریل",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
    }
   },
   {
@@ -3580,9 +3593,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 482,
-  "events_total": 213,
-  "goatcounter_total_with_events": 695,
+  "visits": 486,
+  "events_total": 214,
+  "goatcounter_total_with_events": 700,
   "page_loads_by_day": {
    "2026-11-22": 12,
    "2026-11-23": 11,
@@ -3614,7 +3627,7 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 2
+   "2026-12-22": 6
   },
   "visitor_days_by_day": {
    "2026-11-22": 3,
@@ -3639,14 +3652,15 @@
    "2026-12-18": 2,
    "2026-12-19": 1,
    "2026-12-20": 4,
-   "2026-12-21": 4
+   "2026-12-21": 4,
+   "2026-12-22": 1
   },
-  "visitor_days": 53,
-  "return_rate": 0.151,
+  "visitor_days": 54,
+  "return_rate": 0.148,
   "routes": 24,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.38,
+  "routes_per_visitor_day": 0.37,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.111,
@@ -3668,7 +3682,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 45,
+   "new": 46,
    "return": 8
   },
   "top_routes": [
@@ -3902,7 +3916,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 22
+    "count": 24
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -3939,6 +3953,20 @@
    {
     "name": "Google",
     "count": 10
+   }
+  ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
    }
   ],
   "/destinations/al-ghurair-centre": [
@@ -3978,20 +4006,6 @@
    },
    {
     "name": "Yahoo",
-    "count": 1
-   }
-  ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -4624,7 +4638,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 22
+    "count": 24
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
@@ -4663,16 +4677,16 @@
     "count": 6
    },
    {
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 5
+   },
+   {
     "path": "/destinations/al-zahra-hospital-dubai",
     "count": 5
    },
    {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
-   },
-   {
-    "path": "/destinations/jebel-ali-free-zone",
-    "count": 4
    },
    {
     "path": "/destinations/american-hospital-dubai",
@@ -4978,7 +4992,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 297,
+   "count": 302,
    "ref_scheme": "g"
   },
   {
@@ -5039,7 +5053,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 603
+   "count": 606
   },
   {
    "id": "rus",
@@ -5077,6 +5091,11 @@
    "count": 3
   },
   {
+   "id": "(unknown)",
+   "name": "(unknown)",
+   "count": 2
+  },
+  {
    "id": "tur",
    "name": "Turkish",
    "count": 2
@@ -5101,12 +5120,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 469
+   "count": 472
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 79
+   "count": 81
   },
   {
    "id": "DE",
@@ -5263,7 +5282,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 511
+   "count": 514
   },
   {
    "id": "tablet",
@@ -5273,7 +5292,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 151
+   "count": 153
   },
   {
    "id": "desktophd",
@@ -5290,12 +5309,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 372
+   "count": 375
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 320
+   "count": 322
   },
   {
    "id": "Firefox",
@@ -5307,17 +5326,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 316
+   "count": 318
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 194
+   "count": 195
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 93
+   "count": 95
   },
   {
    "id": "Linux",

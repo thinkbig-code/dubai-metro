@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T01:53:51Z",
+ "generated": "2026-12-22T07:38:05Z",
  "start": "2025-12-22",
  "end": "2026-12-23",
  "total": {
-  "total": 1631,
-  "total_events": 604,
-  "total_utc": 1631,
+  "total": 1636,
+  "total_events": 605,
+  "total_utc": 1636,
   "stats": [
    {
     "day": "2025-12-22",
@@ -10369,7 +10369,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 531
+    "monthly": 536
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 32
+    "weekly": 37
    },
    {
     "day": "2026-12-22",
@@ -10985,8 +10985,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     1,
+     4,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 7
    },
    {
     "day": "2026-12-23",
@@ -11174,7 +11174,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 112,
+   "count": 113,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11228,7 +11228,8 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 3,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 1
    }
   },
   {
@@ -11275,6 +11276,33 @@
    }
   },
   {
+   "path": "/destinations/times-square-center",
+   "path_id": 114208930,
+   "title": "Times Square Center Metro Station: Equiti (Red Line)",
+   "event": false,
+   "count": 28,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-11-06": 1,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-11-25": 5,
+    "2026-11-28": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-11": 2,
+    "2026-12-14": 2,
+    "2026-12-17": 2,
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-20": 1,
+    "2026-12-22": 2
+   }
+  },
+  {
    "path": "geo/denied/-",
    "path_id": 110313382,
    "title": "en",
@@ -11303,32 +11331,6 @@
     "2026-12-12": 1,
     "2026-12-15": 1,
     "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/destinations/times-square-center",
-   "path_id": 114208930,
-   "title": "Times Square Center Metro Station: Equiti (Red Line)",
-   "event": false,
-   "count": 26,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-11-06": 1,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-11-25": 5,
-    "2026-11-28": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-11": 2,
-    "2026-12-14": 2,
-    "2026-12-17": 2,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-20": 1
    }
   },
   {
@@ -11581,6 +11583,23 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 10,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-28": 1,
+    "2026-11-30": 2,
+    "2026-12-08": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-21": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/destinations/gdrfa-immigration-al-jafiliya",
    "path_id": 113030966,
    "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
@@ -11595,22 +11614,6 @@
     "2026-11-19": 1,
     "2026-11-22": 1,
     "2026-12-15": 2
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-21": 1
    }
   },
   {
@@ -13324,6 +13327,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/ur.html",
+   "path_id": 138335554,
+   "title": "دبئی میٹرو کا انٹرایکٹو نقشہ: میٹرو، ٹرام، پام مونو ریل",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
    }
   },
   {
@@ -16079,9 +16092,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1027,
-  "events_total": 604,
-  "goatcounter_total_with_events": 1631,
+  "visits": 1031,
+  "events_total": 605,
+  "goatcounter_total_with_events": 1636,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16164,7 +16177,7 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 2
+   "2026-12-22": 6
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16224,10 +16237,11 @@
    "2026-12-18": 2,
    "2026-12-19": 1,
    "2026-12-20": 4,
-   "2026-12-21": 4
+   "2026-12-21": 4,
+   "2026-12-22": 1
   },
-  "visitor_days": 133,
-  "return_rate": 0.158,
+  "visitor_days": 134,
+  "return_rate": 0.157,
   "routes": 79,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
@@ -16265,7 +16279,7 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 112,
+   "new": 113,
    "return": 21
   },
   "top_routes": [
@@ -16549,7 +16563,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 25
+    "count": 27
    },
    {
     "name": "chatgpt.com",
@@ -16676,6 +16690,20 @@
     "count": 1
    }
   ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/destinations/gdrfa-immigration-al-jafiliya": [
    {
     "name": "Google",
@@ -16687,20 +16715,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -17459,7 +17473,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 25
+    "count": 27
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -17518,6 +17532,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 6
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 6
    },
@@ -17543,10 +17561,6 @@
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
-    "count": 5
-   },
-   {
-    "path": "/destinations/jebel-ali-free-zone",
     "count": 5
    },
    {
@@ -17883,7 +17897,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 569,
+   "count": 574,
    "ref_scheme": "g"
   },
   {
@@ -17968,7 +17982,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1478
+   "count": 1481
   },
   {
    "id": "rus",
@@ -17983,7 +17997,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 17
+   "count": 19
   },
   {
    "id": "ara",
@@ -18055,12 +18069,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1224
+   "count": 1227
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 144
+   "count": 146
   },
   {
    "id": "DE",
@@ -18302,7 +18316,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1194
+   "count": 1197
   },
   {
    "id": "tablet",
@@ -18312,7 +18326,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 339
+   "count": 341
   },
   {
    "id": "desktophd",
@@ -18329,12 +18343,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 951
+   "count": 954
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 671
+   "count": 673
   },
   {
    "id": "Firefox",
@@ -18350,17 +18364,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 657
+   "count": 659
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 538
+   "count": 539
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 231
+   "count": 233
   },
   {
    "id": "Linux",
