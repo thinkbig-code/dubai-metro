@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T17:15:20Z",
+ "generated": "2026-12-22T22:28:11Z",
  "start": "2026-11-22",
  "end": "2026-12-23",
  "total": {
-  "total": 719,
+  "total": 722,
   "total_events": 215,
-  "total_utc": 716,
+  "total_utc": 719,
   "stats": [
    {
     "day": "2026-11-22",
@@ -310,7 +310,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 555
+    "monthly": 558
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 31,
-    "weekly": 87
+    "weekly": 90
    },
    {
     "day": "2026-12-21",
@@ -939,17 +939,17 @@
      3,
      2,
      0,
-     0,
+     1,
      0,
      0
     ],
-    "daily": 26
+    "daily": 27
    },
    {
     "day": "2026-12-23",
     "hourly": [
-     0,
-     0,
+     1,
+     1,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 2
    }
   ]
  },
@@ -1104,6 +1104,28 @@
    }
   },
   {
+   "path": "/destinations/st-mary-s-catholic-church",
+   "path_id": 111037420,
+   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
+   "event": false,
+   "count": 15,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-11-23": 2,
+    "2026-11-24": 1,
+    "2026-12-01": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-17": 1,
+    "2026-12-20": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -1119,27 +1141,6 @@
     "2026-12-17": 1,
     "2026-12-19": 1,
     "2026-12-22": 2
-   }
-  },
-  {
-   "path": "/destinations/st-mary-s-catholic-church",
-   "path_id": 111037420,
-   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
-   "event": false,
-   "count": 14,
-   "daily": {
-    "2026-11-22": 1,
-    "2026-11-23": 2,
-    "2026-11-24": 1,
-    "2026-12-01": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1,
-    "2026-12-17": 1,
-    "2026-12-20": 1
    }
   },
   {
@@ -1468,6 +1469,19 @@
    }
   },
   {
+   "path": "/lines/red-line",
+   "path_id": 111681936,
+   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-25": 1,
+    "2026-12-02": 1,
+    "2026-12-07": 2,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/atlantis-the-palm",
    "path_id": 110602470,
    "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
@@ -1607,18 +1621,6 @@
     "2026-12-01": 1,
     "2026-12-07": 1,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/lines/red-line",
-   "path_id": 111681936,
-   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-25": 1,
-    "2026-12-02": 1,
-    "2026-12-07": 2
    }
   },
   {
@@ -1841,6 +1843,17 @@
    "daily": {
     "2026-12-17": 1,
     "2026-12-21": 1
+   }
+  },
+  {
+   "path": "/stations/financial-centre",
+   "path_id": 136985095,
+   "title": "Financial Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-17": 1,
+    "2026-12-22": 1
    }
   },
   {
@@ -2538,16 +2551,6 @@
    "count": 1,
    "daily": {
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/stations/financial-centre",
-   "path_id": 136985095,
-   "title": "Financial Centre Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-17": 1
    }
   },
   {
@@ -3613,9 +3616,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 504,
+  "visits": 507,
   "events_total": 215,
-  "goatcounter_total_with_events": 719,
+  "goatcounter_total_with_events": 722,
   "page_loads_by_day": {
    "2026-11-22": 12,
    "2026-11-23": 11,
@@ -3647,7 +3650,8 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 24
+   "2026-12-22": 25,
+   "2026-12-23": 2
   },
   "visitor_days_by_day": {
    "2026-11-22": 3,
@@ -3939,6 +3943,16 @@
     "count": 26
    }
   ],
+  "/destinations/st-mary-s-catholic-church": [
+   {
+    "name": "Google",
+    "count": 13
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   }
+  ],
   "/stations/equiti": [
    {
     "name": "(direct or unknown)",
@@ -3946,16 +3960,6 @@
    },
    {
     "name": "Google",
-    "count": 2
-   }
-  ],
-  "/destinations/st-mary-s-catholic-church": [
-   {
-    "name": "Google",
-    "count": 12
-   },
-   {
-    "name": "(direct or unknown)",
     "count": 2
    }
   ],
@@ -4153,6 +4157,20 @@
     "count": 1
    }
   ],
+  "/lines/red-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/destinations/atlantis-the-palm": [
    {
     "name": "(direct or unknown)",
@@ -4231,20 +4249,6 @@
    {
     "name": "Google",
     "count": 4
-   }
-  ],
-  "/lines/red-line": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
-    "count": 1
    }
   ],
   "/ar.html": [
@@ -4401,6 +4405,12 @@
     "count": 2
    }
   ],
+  "/stations/financial-centre": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/destinations/dubai-world-trade-centre": [
    {
     "name": "Google",
@@ -4453,16 +4463,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/stations/danube": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
    }
   ]
  },
@@ -4543,6 +4543,10 @@
     "count": 2
    },
    {
+    "path": "/lines/red-line",
+    "count": 2
+   },
+   {
     "path": "/palm-monorail",
     "count": 2
    },
@@ -4568,10 +4572,6 @@
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 1
-   },
-   {
-    "path": "/lines/red-line",
     "count": 1
    },
    {
@@ -4609,10 +4609,6 @@
    {
     "path": "/stations/al-fardan-exchange",
     "count": 1
-   },
-   {
-    "path": "/stations/danube",
-    "count": 1
    }
   ],
   "dubaimetro.fyi": [
@@ -4649,10 +4645,6 @@
    {
     "path": "/stations/al-fardan-exchange",
     "count": 1
-   },
-   {
-    "path": "/stations/danube",
-    "count": 1
    }
   ],
   "Google": [
@@ -4666,7 +4658,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 12
+    "count": 13
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -4781,11 +4773,11 @@
     "count": 2
    },
    {
-    "path": "/palm-monorail",
+    "path": "/lines/red-line",
     "count": 2
    },
    {
-    "path": "/lines/red-line",
+    "path": "/palm-monorail",
     "count": 2
    },
    {
@@ -4806,6 +4798,10 @@
    },
    {
     "path": "/stations/e-and",
+    "count": 2
+   },
+   {
+    "path": "/stations/financial-centre",
     "count": 2
    },
    {
@@ -5012,12 +5008,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 317,
+   "count": 319,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 189,
+   "count": 190,
    "ref_scheme": "o"
   },
   {
@@ -5073,7 +5069,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 625
+   "count": 628
   },
   {
    "id": "rus",
@@ -5140,12 +5136,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 489
+   "count": 491
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 82
+   "count": 83
   },
   {
    "id": "DE",
@@ -5302,7 +5298,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 531
+   "count": 533
   },
   {
    "id": "tablet",
@@ -5312,7 +5308,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 154
+   "count": 155
   },
   {
    "id": "desktophd",
@@ -5329,7 +5325,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 386
+   "count": 389
   },
   {
    "id": "Safari",
@@ -5351,7 +5347,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 205
+   "count": 207
   },
   {
    "id": "Windows",
@@ -5361,7 +5357,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 77
+   "count": 78
   },
   {
    "id": "macOS",

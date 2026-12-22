@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-22T17:16:26Z",
+ "generated": "2026-12-22T22:29:27Z",
  "start": "2025-12-22",
  "end": "2026-12-23",
  "total": {
-  "total": 1655,
+  "total": 1658,
   "total_events": 606,
-  "total_utc": 1655,
+  "total_utc": 1658,
   "stats": [
    {
     "day": "2025-12-22",
@@ -10369,7 +10369,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 555
+    "monthly": 558
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 56
+    "weekly": 59
    },
    {
     "day": "2026-12-22",
@@ -10998,17 +10998,17 @@
      3,
      2,
      0,
-     0,
+     1,
      0,
      0
     ],
-    "daily": 26
+    "daily": 27
    },
    {
     "day": "2026-12-23",
     "hourly": [
-     0,
-     0,
+     1,
+     1,
      0,
      0,
      0,
@@ -11032,7 +11032,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 2
    }
   ]
  },
@@ -11453,7 +11453,7 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 16,
+   "count": 17,
    "daily": {
     "2026-10-11": 1,
     "2026-10-25": 1,
@@ -11468,7 +11468,8 @@
     "2026-12-09": 1,
     "2026-12-13": 1,
     "2026-12-17": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -11787,6 +11788,22 @@
    }
   },
   {
+   "path": "/lines/red-line",
+   "path_id": 111681936,
+   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-10-12": 1,
+    "2026-10-16": 1,
+    "2026-10-22": 1,
+    "2026-11-25": 1,
+    "2026-12-02": 1,
+    "2026-12-07": 2,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/atlantis-the-palm",
    "path_id": 110602470,
    "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
@@ -11829,21 +11846,6 @@
     "2026-11-22": 1,
     "2026-12-19": 1,
     "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/lines/red-line",
-   "path_id": 111681936,
-   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-10-12": 1,
-    "2026-10-16": 1,
-    "2026-10-22": 1,
-    "2026-11-25": 1,
-    "2026-12-02": 1,
-    "2026-12-07": 2
    }
   },
   {
@@ -12715,6 +12717,17 @@
    "daily": {
     "2026-12-17": 1,
     "2026-12-21": 1
+   }
+  },
+  {
+   "path": "/stations/financial-centre",
+   "path_id": 136985095,
+   "title": "Financial Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-17": 1,
+    "2026-12-22": 1
    }
   },
   {
@@ -13738,16 +13751,6 @@
    "count": 1,
    "daily": {
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/stations/financial-centre",
-   "path_id": 136985095,
-   "title": "Financial Centre Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-17": 1
    }
   },
   {
@@ -16103,9 +16106,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1049,
+  "visits": 1052,
   "events_total": 606,
-  "goatcounter_total_with_events": 1655,
+  "goatcounter_total_with_events": 1658,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16188,7 +16191,8 @@
    "2026-12-19": 21,
    "2026-12-20": 19,
    "2026-12-21": 17,
-   "2026-12-22": 24
+   "2026-12-22": 25,
+   "2026-12-23": 2
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16618,7 +16622,7 @@
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 13
+    "count": 14
    },
    {
     "name": "(direct or unknown)",
@@ -16839,6 +16843,24 @@
     "count": 1
    }
   ],
+  "/lines/red-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi/lines/green-line",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/destinations/atlantis-the-palm": [
    {
     "name": "(direct or unknown)",
@@ -16866,24 +16888,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/lines/red-line": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
     "count": 1
    }
   ],
@@ -17233,6 +17237,10 @@
     "count": 4
    },
    {
+    "path": "/lines/red-line",
+    "count": 4
+   },
+   {
     "path": "/tram",
     "count": 4
    },
@@ -17250,10 +17258,6 @@
    },
    {
     "path": "/destinations/jebel-ali-free-zone",
-    "count": 3
-   },
-   {
-    "path": "/lines/red-line",
     "count": 3
    },
    {
@@ -17492,7 +17496,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 13
+    "count": 14
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
@@ -17898,12 +17902,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 589,
+   "count": 591,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 513,
+   "count": 514,
    "ref_scheme": "o"
   },
   {
@@ -17983,7 +17987,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1500
+   "count": 1503
   },
   {
    "id": "rus",
@@ -18070,12 +18074,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1244
+   "count": 1246
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 147
+   "count": 148
   },
   {
    "id": "DE",
@@ -18317,7 +18321,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1214
+   "count": 1216
   },
   {
    "id": "tablet",
@@ -18327,7 +18331,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 342
+   "count": 343
   },
   {
    "id": "desktophd",
@@ -18344,7 +18348,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 965
+   "count": 968
   },
   {
    "id": "Safari",
@@ -18370,7 +18374,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 549
+   "count": 551
   },
   {
    "id": "Windows",
@@ -18380,7 +18384,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 111
+   "count": 112
   },
   {
    "id": "macOS",
