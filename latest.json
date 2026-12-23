@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T10:56:35Z",
+ "generated": "2026-12-23T18:14:11Z",
  "start": "2026-11-23",
  "end": "2026-12-24",
  "total": {
-  "total": 720,
-  "total_events": 215,
-  "total_utc": 719,
+  "total": 730,
+  "total_events": 217,
+  "total_utc": 729,
   "stats": [
    {
     "day": "2026-11-23",
@@ -280,7 +280,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 571
+    "monthly": 581
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 72
+    "weekly": 82
    },
    {
     "day": "2026-12-22",
@@ -933,17 +933,17 @@
      1,
      0,
      5,
+     1,
      0,
+     6,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
      0,
      0,
      0
     ],
-    "daily": 15
+    "daily": 25
    },
    {
     "day": "2026-12-24",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 79,
+   "count": 81,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 2,
@@ -1011,7 +1011,7 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 2
+    "2026-12-23": 4
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 71,
+   "count": 72,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1045,7 +1045,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 3
+    "2026-12-23": 4
    }
   },
   {
@@ -1053,7 +1053,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 44,
+   "count": 45,
    "daily": {
     "2026-11-23": 2,
     "2026-11-24": 1,
@@ -1077,7 +1077,7 @@
     "2026-12-20": 3,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 2
    }
   },
   {
@@ -1101,6 +1101,28 @@
     "2026-12-20": 1,
     "2026-12-22": 4,
     "2026-12-23": 1
+   }
+  },
+  {
+   "path": "geo/denied/-",
+   "path_id": 110313382,
+   "title": "en",
+   "event": true,
+   "count": 15,
+   "daily": {
+    "2026-11-28": 2,
+    "2026-11-29": 1,
+    "2026-11-30": 1,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-12": 1,
+    "2026-12-15": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 2
    }
   },
   {
@@ -1143,28 +1165,6 @@
    }
   },
   {
-   "path": "geo/denied/-",
-   "path_id": 110313382,
-   "title": "en",
-   "event": true,
-   "count": 14,
-   "daily": {
-    "2026-11-28": 2,
-    "2026-11-29": 1,
-    "2026-11-30": 1,
-    "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-06": 1,
-    "2026-12-08": 1,
-    "2026-12-09": 1,
-    "2026-12-12": 1,
-    "2026-12-15": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 1
-   }
-  },
-  {
    "path": "/destinations/etihad-rail-dubai",
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
@@ -1184,6 +1184,23 @@
    }
   },
   {
+   "path": "/destinations/jebel-ali-free-zone",
+   "path_id": 118293825,
+   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-11-30": 2,
+    "2026-12-08": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 2,
+    "2026-12-21": 1,
+    "2026-12-22": 2,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/meena-bazaar",
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
@@ -1200,22 +1217,6 @@
     "2026-12-13": 1,
     "2026-12-21": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/destinations/jebel-ali-free-zone",
-   "path_id": 118293825,
-   "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-11-30": 2,
-    "2026-12-08": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 2,
-    "2026-12-21": 1,
-    "2026-12-22": 2
    }
   },
   {
@@ -1648,6 +1649,18 @@
    }
   },
   {
+   "path": "/stations/emirates-towers",
+   "path_id": 136707579,
+   "title": "Emirates Towers Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-18": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/stations/al-ittihad-park",
    "path_id": 136456581,
    "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
@@ -1789,6 +1802,18 @@
    }
   },
   {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -1831,17 +1856,6 @@
    "daily": {
     "2026-12-17": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/stations/emirates-towers",
-   "path_id": 136707579,
-   "title": "Emirates Towers Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-16": 1,
-    "2026-12-18": 1
    }
   },
   {
@@ -2042,6 +2056,17 @@
    }
   },
   {
+   "path": "/destinations/gold-souk",
+   "path_id": 119878633,
+   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/saudi-german-hospital-dubai",
    "path_id": 119409679,
    "title": "Saudi German Hospital Dubai Metro Station: Dubai Internet City, 14 min walk",
@@ -2050,6 +2075,17 @@
    "daily": {
     "2026-12-14": 1,
     "2026-12-16": 1
+   }
+  },
+  {
+   "path": "/destinations/al-barsha-pond-park",
+   "path_id": 118207314,
+   "title": "Al Barsha Pond Park Metro Station: InsuranceMarket (Red Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-03": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -2104,17 +2140,6 @@
    "count": 2,
    "daily": {
     "2026-12-15": 2
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -3303,16 +3328,6 @@
    }
   },
   {
-   "path": "/destinations/gold-souk",
-   "path_id": 119878633,
-   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-19": 1
-   }
-  },
-  {
    "path": "geo/ok/garmin",
    "path_id": 119596593,
    "title": "en",
@@ -3350,16 +3365,6 @@
    "count": 1,
    "daily": {
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/al-barsha-pond-park",
-   "path_id": 118207314,
-   "title": "Al Barsha Pond Park Metro Station: InsuranceMarket (Red Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-03": 1
    }
   },
   {
@@ -3625,9 +3630,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 505,
-  "events_total": 215,
-  "goatcounter_total_with_events": 720,
+  "visits": 513,
+  "events_total": 217,
+  "goatcounter_total_with_events": 730,
   "page_loads_by_day": {
    "2026-11-23": 11,
    "2026-11-24": 12,
@@ -3659,7 +3664,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 12
+   "2026-12-23": 20
   },
   "visitor_days_by_day": {
    "2026-11-23": 2,
@@ -3685,10 +3690,10 @@
    "2026-12-20": 4,
    "2026-12-21": 4,
    "2026-12-22": 1,
-   "2026-12-23": 1
+   "2026-12-23": 2
   },
-  "visitor_days": 52,
-  "return_rate": 0.154,
+  "visitor_days": 53,
+  "return_rate": 0.151,
   "routes": 24,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
@@ -3711,14 +3716,14 @@
    }
   ],
   "nearest_station": {
-   "denied": 14,
+   "denied": 15,
    "ok": 20,
    "far": 10,
    "fail": 2,
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 44,
+   "new": 45,
    "return": 8
   },
   "top_routes": [
@@ -3876,11 +3881,11 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 15
+    "count": 16
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 14
+    "count": 15
    },
    {
     "name": "Google",
@@ -3930,7 +3935,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 58
+    "count": 59
    },
    {
     "name": "(direct or unknown)",
@@ -3985,16 +3990,10 @@
     "count": 2
    }
   ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 11
-   }
-  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
-    "count": 6
+    "count": 7
    },
    {
     "name": "(direct or unknown)",
@@ -4003,6 +4002,12 @@
    {
     "name": "www.bing.com",
     "count": 1
+   }
+  ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 11
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -4283,6 +4288,16 @@
     "count": 3
    }
   ],
+  "/stations/emirates-towers": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/stations/al-ittihad-park": [
    {
     "name": "(direct or unknown)",
@@ -4371,6 +4386,16 @@
     "count": 3
    }
   ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/lines/green-line": [
    {
     "name": "(direct or unknown)",
@@ -4398,12 +4423,6 @@
    }
   ],
   "/stations/financial-centre": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
-  "/stations/emirates-towers": [
    {
     "name": "Google",
     "count": 2
@@ -4470,16 +4489,6 @@
     "name": "Yahoo",
     "count": 1
    }
-  ],
-  "/destinations/dubai-ferry-al-ghubaiba-marine-station": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -4492,7 +4501,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 15
+    "count": 16
    },
    {
     "path": "/stations/equiti",
@@ -4591,6 +4600,10 @@
     "count": 1
    },
    {
+    "path": "/stations/emirates-towers",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-marina",
     "count": 1
    },
@@ -4600,6 +4613,10 @@
    },
    {
     "path": "/stations",
+    "count": 1
+   },
+   {
+    "path": "/destinations/museum-of-the-future",
     "count": 1
    },
    {
@@ -4621,16 +4638,12 @@
    {
     "path": "/stations/danube",
     "count": 1
-   },
-   {
-    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
-    "count": 1
    }
   ],
   "dubaimetro.fyi": [
    {
     "path": "/",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/destinations/atlantis-the-palm",
@@ -4644,7 +4657,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 58
+    "count": 59
    },
    {
     "path": "/destinations/times-square-center",
@@ -4675,16 +4688,16 @@
     "count": 8
    },
    {
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 7
+   },
+   {
     "path": "/destinations/al-ghurair-centre",
     "count": 7
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
     "count": 7
-   },
-   {
-    "path": "/destinations/jebel-ali-free-zone",
-    "count": 6
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
@@ -4775,11 +4788,19 @@
     "count": 2
    },
    {
+    "path": "/stations/emirates-towers",
+    "count": 2
+   },
+   {
     "path": "/destinations/dubai-marina",
     "count": 2
    },
    {
     "path": "/stations/mina-seyahi",
+    "count": 2
+   },
+   {
+    "path": "/destinations/museum-of-the-future",
     "count": 2
    },
    {
@@ -4792,10 +4813,6 @@
    },
    {
     "path": "/stations/financial-centre",
-    "count": 2
-   },
-   {
-    "path": "/stations/emirates-towers",
     "count": 2
    },
    {
@@ -4832,10 +4849,6 @@
    },
    {
     "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
     "count": 1
    }
   ],
@@ -5028,12 +5041,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 320,
+   "count": 324,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 188,
+   "count": 192,
    "ref_scheme": "o"
   },
   {
@@ -5089,7 +5102,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 626
+   "count": 636
   },
   {
    "id": "rus",
@@ -5156,17 +5169,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 480
+   "count": 486
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 85
+   "count": 87
   },
   {
    "id": "DE",
    "name": "Germany",
-   "count": 45
+   "count": 47
   },
   {
    "id": "IN",
@@ -5318,17 +5331,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 528
+   "count": 534
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 19
+   "count": 21
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 157
+   "count": 159
   },
   {
    "id": "desktophd",
@@ -5345,12 +5358,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 392
+   "count": 397
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 324
+   "count": 329
   },
   {
    "id": "Firefox",
@@ -5362,12 +5375,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 320
+   "count": 325
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 208
+   "count": 211
   },
   {
    "id": "Windows",
@@ -5377,7 +5390,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 78
+   "count": 80
   },
   {
    "id": "macOS",
