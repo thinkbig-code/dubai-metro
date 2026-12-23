@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T07:21:12Z",
+ "generated": "2026-12-23T10:57:38Z",
  "start": "2025-12-23",
  "end": "2026-12-24",
  "total": {
-  "total": 1665,
-  "total_events": 608,
-  "total_utc": 1665,
+  "total": 1671,
+  "total_events": 609,
+  "total_utc": 1671,
   "stats": [
    {
     "day": "2025-12-23",
@@ -10339,7 +10339,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 565
+    "monthly": 571
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 27,
-    "weekly": 36
+    "weekly": 42
    },
    {
     "day": "2026-12-23",
@@ -10989,9 +10989,9 @@
      0,
      2,
      4,
+     1,
      0,
-     0,
-     0,
+     5,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 15
    },
    {
     "day": "2026-12-24",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 289,
+   "count": 290,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11116,7 +11116,7 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 2
    }
   },
   {
@@ -11124,7 +11124,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 165,
+   "count": 167,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11169,7 +11169,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 1
+    "2026-12-23": 3
    }
   },
   {
@@ -11177,7 +11177,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 113,
+   "count": 114,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11232,7 +11232,8 @@
     "2026-12-19": 1,
     "2026-12-20": 3,
     "2026-12-21": 4,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -11663,6 +11664,24 @@
    }
   },
   {
+   "path": "/destinations/dubai-police-general-headquarters",
+   "path_id": 111896140,
+   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-10-20": 1,
+    "2026-11-05": 1,
+    "2026-11-09": 1,
+    "2026-11-20": 1,
+    "2026-11-30": 1,
+    "2026-12-02": 1,
+    "2026-12-20": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/american-hospital-dubai",
    "path_id": 111868353,
    "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
@@ -11773,23 +11792,6 @@
     "2026-11-22": 1,
     "2026-12-02": 1,
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/destinations/dubai-police-general-headquarters",
-   "path_id": 111896140,
-   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-10-20": 1,
-    "2026-11-05": 1,
-    "2026-11-09": 1,
-    "2026-11-20": 1,
-    "2026-11-30": 1,
-    "2026-12-02": 1,
-    "2026-12-20": 1
    }
   },
   {
@@ -12336,6 +12338,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-world-trade-centre",
+   "path_id": 136921503,
+   "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-17": 2,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/stations/al-ittihad-park",
    "path_id": 136456581,
    "title": "Al Ittihad Park Monorail Station, Dubai: Palm Monorail",
@@ -12734,16 +12747,6 @@
    "daily": {
     "2026-12-17": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-world-trade-centre",
-   "path_id": 136921503,
-   "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-17": 2
    }
   },
   {
@@ -16122,9 +16125,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1057,
-  "events_total": 608,
-  "goatcounter_total_with_events": 1665,
+  "visits": 1062,
+  "events_total": 609,
+  "goatcounter_total_with_events": 1671,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16208,7 +16211,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 7
+   "2026-12-23": 12
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16269,10 +16272,11 @@
    "2026-12-19": 1,
    "2026-12-20": 4,
    "2026-12-21": 4,
-   "2026-12-22": 1
+   "2026-12-22": 1,
+   "2026-12-23": 1
   },
-  "visitor_days": 134,
-  "return_rate": 0.157,
+  "visitor_days": 135,
+  "return_rate": 0.156,
   "routes": 79,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -16314,7 +16318,7 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 113,
+   "new": 114,
    "return": 21
   },
   "top_routes": [
@@ -16468,7 +16472,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 115
+    "count": 116
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
@@ -16550,7 +16554,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 148
+    "count": 150
    },
    {
     "name": "(direct or unknown)",
@@ -16785,6 +16789,20 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-police-general-headquarters": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/american-hospital-dubai": [
    {
     "name": "Google",
@@ -16840,20 +16858,6 @@
    }
   ],
   "/destinations/jw-marriott-marquis-dubai": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/dubai-police-general-headquarters": [
    {
     "name": "Google",
     "count": 6
@@ -17149,6 +17153,12 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-world-trade-centre": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/stations/al-ittihad-park": [
    {
     "name": "(direct or unknown)",
@@ -17214,23 +17224,13 @@
     "name": "Google",
     "count": 3
    }
-  ],
-  "/de.html": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 115
+    "count": 116
    },
    {
     "path": "/stations/equiti",
@@ -17345,15 +17345,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 1
+   },
+   {
     "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-police-general-headquarters",
     "count": 1
    },
    {
@@ -17473,15 +17473,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 1
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 1
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-police-general-headquarters",
     "count": 1
    },
    {
@@ -17496,7 +17496,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 148
+    "count": 150
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17563,6 +17563,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 7
+   },
+   {
     "path": "/destinations/international-modern-hospital",
     "count": 7
    },
@@ -17576,10 +17580,6 @@
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 6
-   },
-   {
-    "path": "/destinations/dubai-police-general-headquarters",
     "count": 6
    },
    {
@@ -17639,6 +17639,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/dubai-world-trade-centre",
+    "count": 3
+   },
+   {
     "path": "/destinations/jbr",
     "count": 3
    },
@@ -17680,10 +17684,6 @@
    },
    {
     "path": "/stations/mina-seyahi",
-    "count": 2
-   },
-   {
-    "path": "/de.html",
     "count": 2
    },
    {
@@ -17782,10 +17782,6 @@
    },
    {
     "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
-    "count": 1
-   },
-   {
-    "path": "/de.html",
     "count": 1
    }
   ],
@@ -17930,12 +17926,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 594,
+   "count": 598,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 514,
+   "count": 516,
    "ref_scheme": "o"
   },
   {
@@ -18015,7 +18011,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1509
+   "count": 1515
   },
   {
    "id": "rus",
@@ -18102,17 +18098,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1248
+   "count": 1250
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 148
+   "count": 150
   },
   {
    "id": "DE",
    "name": "Germany",
-   "count": 53
+   "count": 54
   },
   {
    "id": "IN",
@@ -18120,13 +18116,13 @@
    "count": 48
   },
   {
-   "id": "CH",
-   "name": "Switzerland",
-   "count": 15
-  },
-  {
    "id": "GB",
    "name": "United Kingdom",
+   "count": 16
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
    "count": 15
   },
   {
@@ -18349,17 +18345,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1223
+   "count": 1226
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 66
+   "count": 67
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 343
+   "count": 345
   },
   {
    "id": "desktophd",
@@ -18376,12 +18372,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 971
+   "count": 974
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 684
+   "count": 687
   },
   {
    "id": "Firefox",
@@ -18397,17 +18393,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 670
+   "count": 673
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 554
+   "count": 555
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 234
+   "count": 236
   },
   {
    "id": "Linux",

@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T07:20:01Z",
+ "generated": "2026-12-23T10:56:35Z",
  "start": "2026-11-23",
  "end": "2026-12-24",
  "total": {
-  "total": 714,
-  "total_events": 214,
-  "total_utc": 713,
+  "total": 720,
+  "total_events": 215,
+  "total_utc": 719,
   "stats": [
    {
     "day": "2026-11-23",
@@ -280,7 +280,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 565
+    "monthly": 571
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 66
+    "weekly": 72
    },
    {
     "day": "2026-12-22",
@@ -930,9 +930,9 @@
      0,
      2,
      4,
+     1,
      0,
-     0,
-     0,
+     5,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 15
    },
    {
     "day": "2026-12-24",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 78,
+   "count": 79,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 2,
@@ -1011,7 +1011,7 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 2
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 69,
+   "count": 71,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1045,7 +1045,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 1
+    "2026-12-23": 3
    }
   },
   {
@@ -1053,7 +1053,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 43,
+   "count": 44,
    "daily": {
     "2026-11-23": 2,
     "2026-11-24": 1,
@@ -1076,7 +1076,8 @@
     "2026-12-19": 1,
     "2026-12-20": 3,
     "2026-12-21": 4,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -1600,6 +1601,19 @@
    }
   },
   {
+   "path": "/destinations/dubai-police-general-headquarters",
+   "path_id": 111896140,
+   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-30": 1,
+    "2026-12-02": 1,
+    "2026-12-20": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/ar.html",
    "path_id": 110830469,
    "title": "خريطة مترو دبي التفاعلية: المترو والترام ومونوريل النخلة",
@@ -1620,6 +1634,17 @@
    "daily": {
     "2026-11-26": 1,
     "2026-12-20": 3
+   }
+  },
+  {
+   "path": "/destinations/dubai-world-trade-centre",
+   "path_id": 136921503,
+   "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-17": 2,
+    "2026-12-23": 1
    }
   },
   {
@@ -1764,18 +1789,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-police-general-headquarters",
-   "path_id": 111896140,
-   "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-30": 1,
-    "2026-12-02": 1,
-    "2026-12-20": 1
-   }
-  },
-  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -1818,16 +1831,6 @@
    "daily": {
     "2026-12-17": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-world-trade-centre",
-   "path_id": 136921503,
-   "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-17": 2
    }
   },
   {
@@ -3622,9 +3625,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 500,
-  "events_total": 214,
-  "goatcounter_total_with_events": 714,
+  "visits": 505,
+  "events_total": 215,
+  "goatcounter_total_with_events": 720,
   "page_loads_by_day": {
    "2026-11-23": 11,
    "2026-11-24": 12,
@@ -3656,7 +3659,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 7
+   "2026-12-23": 12
   },
   "visitor_days_by_day": {
    "2026-11-23": 2,
@@ -3681,14 +3684,15 @@
    "2026-12-19": 1,
    "2026-12-20": 4,
    "2026-12-21": 4,
-   "2026-12-22": 1
+   "2026-12-22": 1,
+   "2026-12-23": 1
   },
-  "visitor_days": 51,
-  "return_rate": 0.157,
+  "visitor_days": 52,
+  "return_rate": 0.154,
   "routes": 24,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.39,
+  "routes_per_visitor_day": 0.38,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.158,
@@ -3714,7 +3718,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 43,
+   "new": 44,
    "return": 8
   },
   "top_routes": [
@@ -3872,7 +3876,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 14
+    "count": 15
    },
    {
     "name": "dubaimetro.fyi",
@@ -3926,7 +3930,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 56
+    "count": 58
    },
    {
     "name": "(direct or unknown)",
@@ -4247,6 +4251,16 @@
     "count": 4
    }
   ],
+  "/destinations/dubai-police-general-headquarters": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/ar.html": [
    {
     "name": "(direct or unknown)",
@@ -4261,6 +4275,12 @@
    {
     "name": "Google",
     "count": 1
+   }
+  ],
+  "/destinations/dubai-world-trade-centre": [
+   {
+    "name": "Google",
+    "count": 3
    }
   ],
   "/stations/al-ittihad-park": [
@@ -4351,16 +4371,6 @@
     "count": 3
    }
   ],
-  "/destinations/dubai-police-general-headquarters": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
   "/lines/green-line": [
    {
     "name": "(direct or unknown)",
@@ -4388,12 +4398,6 @@
    }
   ],
   "/stations/financial-centre": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
-  "/destinations/dubai-world-trade-centre": [
    {
     "name": "Google",
     "count": 2
@@ -4488,7 +4492,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/stations/equiti",
@@ -4583,6 +4587,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-marina",
     "count": 1
    },
@@ -4592,10 +4600,6 @@
    },
    {
     "path": "/stations",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-police-general-headquarters",
     "count": 1
    },
    {
@@ -4640,7 +4644,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 56
+    "count": 58
    },
    {
     "path": "/destinations/times-square-center",
@@ -4731,6 +4735,14 @@
     "count": 3
    },
    {
+    "path": "/destinations/dubai-police-general-headquarters",
+    "count": 3
+   },
+   {
+    "path": "/destinations/dubai-world-trade-centre",
+    "count": 3
+   },
+   {
     "path": "/destinations/jbr",
     "count": 3
    },
@@ -4771,10 +4783,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/dubai-police-general-headquarters",
-    "count": 2
-   },
-   {
     "path": "/stations/atlantis-aquaventure",
     "count": 2
    },
@@ -4784,10 +4792,6 @@
    },
    {
     "path": "/stations/financial-centre",
-    "count": 2
-   },
-   {
-    "path": "/destinations/dubai-world-trade-centre",
     "count": 2
    },
    {
@@ -5024,12 +5028,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 316,
+   "count": 320,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 186,
+   "count": 188,
    "ref_scheme": "o"
   },
   {
@@ -5085,7 +5089,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 620
+   "count": 626
   },
   {
    "id": "rus",
@@ -5152,17 +5156,17 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 478
+   "count": 480
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 83
+   "count": 85
   },
   {
    "id": "DE",
    "name": "Germany",
-   "count": 44
+   "count": 45
   },
   {
    "id": "IN",
@@ -5185,13 +5189,13 @@
    "count": 10
   },
   {
-   "id": "CN",
-   "name": "China",
-   "count": 6
-  },
-  {
    "id": "GB",
    "name": "United Kingdom",
+   "count": 7
+  },
+  {
+   "id": "CN",
+   "name": "China",
    "count": 6
   },
   {
@@ -5314,17 +5318,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 525
+   "count": 528
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 18
+   "count": 19
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 155
+   "count": 157
   },
   {
    "id": "desktophd",
@@ -5341,12 +5345,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 389
+   "count": 392
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 321
+   "count": 324
   },
   {
    "id": "Firefox",
@@ -5358,17 +5362,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 317
+   "count": 320
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 207
+   "count": 208
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 96
+   "count": 98
   },
   {
    "id": "Linux",
