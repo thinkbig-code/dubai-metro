@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T18:14:11Z",
+ "generated": "2026-12-23T23:31:58Z",
  "start": "2026-11-23",
  "end": "2026-12-24",
  "total": {
-  "total": 730,
-  "total_events": 217,
-  "total_utc": 729,
+  "total": 734,
+  "total_events": 218,
+  "total_utc": 733,
   "stats": [
    {
     "day": "2026-11-23",
@@ -280,7 +280,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 581
+    "monthly": 585
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 30,
-    "weekly": 82
+    "weekly": 86
    },
    {
     "day": "2026-12-22",
@@ -940,10 +940,10 @@
      0,
      2,
      0,
-     0,
-     0
+     2,
+     2
     ],
-    "daily": 25
+    "daily": 29
    },
    {
     "day": "2026-12-24",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 81,
+   "count": 82,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 2,
@@ -1011,7 +1011,7 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 4
+    "2026-12-23": 5
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 72,
+   "count": 73,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1045,7 +1045,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 4
+    "2026-12-23": 5
    }
   },
   {
@@ -1184,6 +1184,26 @@
    }
   },
   {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-25": 2,
+    "2026-11-29": 1,
+    "2026-12-02": 1,
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -1198,25 +1218,6 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-11-25": 2,
-    "2026-11-29": 1,
-    "2026-12-02": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -2195,6 +2196,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "station_link/to/p_meena_bazaar",
+   "path_id": 138812946,
+   "title": "en|landing:destinations-meena-bazaar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-23": 1
    }
   },
   {
@@ -3630,9 +3641,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 513,
-  "events_total": 217,
-  "goatcounter_total_with_events": 730,
+  "visits": 516,
+  "events_total": 218,
+  "goatcounter_total_with_events": 734,
   "page_loads_by_day": {
    "2026-11-23": 11,
    "2026-11-24": 12,
@@ -3664,7 +3675,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 20
+   "2026-12-23": 23
   },
   "visitor_days_by_day": {
    "2026-11-23": 2,
@@ -3930,12 +3941,16 @@
    {
     "name": "dubaimetro.fyi/stations/mall-of-the-emirates",
     "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/meena-bazaar",
+    "count": 1
    }
   ],
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 59
+    "count": 60
    },
    {
     "name": "(direct or unknown)",
@@ -3990,6 +4005,12 @@
     "count": 2
    }
   ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 12
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
@@ -4002,12 +4023,6 @@
    {
     "name": "www.bing.com",
     "count": 1
-   }
-  ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 11
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -4657,7 +4672,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 59
+    "count": 60
    },
    {
     "path": "/destinations/times-square-center",
@@ -4668,11 +4683,11 @@
     "count": 12
    },
    {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 11
+    "path": "/destinations/meena-bazaar",
+    "count": 12
    },
    {
-    "path": "/destinations/meena-bazaar",
+    "path": "/destinations/etihad-rail-dubai",
     "count": 11
    },
    {
@@ -4952,6 +4967,12 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi/destinations/meena-bazaar": [
+   {
+    "path": "/",
+    "count": 1
+   }
+  ],
   "duckduckgo.com": [
    {
     "path": "/destinations/al-ghurair-centre",
@@ -5041,7 +5062,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 324,
+   "count": 326,
    "ref_scheme": "g"
   },
   {
@@ -5102,7 +5123,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 636
+   "count": 640
   },
   {
    "id": "rus",
@@ -5169,7 +5190,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 486
+   "count": 490
   },
   {
    "id": "US",
@@ -5331,7 +5352,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 534
+   "count": 538
   },
   {
    "id": "tablet",
@@ -5358,12 +5379,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 397
+   "count": 400
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 329
+   "count": 330
   },
   {
    "id": "Firefox",
@@ -5375,12 +5396,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 325
+   "count": 326
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 211
+   "count": 214
   },
   {
    "id": "Windows",

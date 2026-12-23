@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T18:15:27Z",
+ "generated": "2026-12-23T23:33:13Z",
  "start": "2025-12-23",
  "end": "2026-12-24",
  "total": {
-  "total": 1681,
-  "total_events": 611,
-  "total_utc": 1681,
+  "total": 1685,
+  "total_events": 612,
+  "total_utc": 1685,
   "stats": [
    {
     "day": "2025-12-23",
@@ -10339,7 +10339,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 581
+    "monthly": 585
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 27,
-    "weekly": 52
+    "weekly": 56
    },
    {
     "day": "2026-12-23",
@@ -10999,10 +10999,10 @@
      0,
      2,
      0,
-     0,
-     0
+     2,
+     2
     ],
-    "daily": 25
+    "daily": 29
    },
    {
     "day": "2026-12-24",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 292,
+   "count": 293,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11116,7 +11116,7 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 4
+    "2026-12-23": 5
    }
   },
   {
@@ -11124,7 +11124,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 168,
+   "count": 169,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11169,7 +11169,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 4
+    "2026-12-23": 5
    }
   },
   {
@@ -11346,7 +11346,7 @@
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
    "event": false,
-   "count": 24,
+   "count": 25,
    "daily": {
     "2026-10-26": 1,
     "2026-10-27": 1,
@@ -11368,7 +11368,8 @@
     "2026-12-10": 1,
     "2026-12-13": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -13385,6 +13386,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "station_link/to/p_meena_bazaar",
+   "path_id": 138812946,
+   "title": "en|landing:destinations-meena-bazaar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-23": 1
    }
   },
   {
@@ -16130,9 +16141,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1070,
-  "events_total": 611,
-  "goatcounter_total_with_events": 1681,
+  "visits": 1073,
+  "events_total": 612,
+  "goatcounter_total_with_events": 1685,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16216,7 +16227,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 20
+   "2026-12-23": 23
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16559,7 +16570,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 151
+    "count": 152
    },
    {
     "name": "(direct or unknown)",
@@ -16617,7 +16628,7 @@
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
-    "count": 23
+    "count": 24
    },
    {
     "name": "chatgpt.com",
@@ -17497,7 +17508,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 151
+    "count": 152
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17509,7 +17520,7 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 23
+    "count": 24
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -17923,7 +17934,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 602,
+   "count": 604,
    "ref_scheme": "g"
   },
   {
@@ -18008,7 +18019,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1525
+   "count": 1529
   },
   {
    "id": "rus",
@@ -18095,7 +18106,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1256
+   "count": 1260
   },
   {
    "id": "US",
@@ -18342,7 +18353,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1232
+   "count": 1236
   },
   {
    "id": "tablet",
@@ -18369,12 +18380,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 979
+   "count": 982
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 692
+   "count": 693
   },
   {
    "id": "Firefox",
@@ -18390,12 +18401,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 678
+   "count": 679
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 558
+   "count": 561
   },
   {
    "id": "Windows",
