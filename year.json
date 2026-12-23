@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T02:57:27Z",
+ "generated": "2026-12-23T07:21:12Z",
  "start": "2025-12-23",
  "end": "2026-12-24",
  "total": {
-  "total": 1658,
-  "total_events": 606,
-  "total_utc": 1658,
+  "total": 1665,
+  "total_events": 608,
+  "total_utc": 1665,
   "stats": [
    {
     "day": "2025-12-23",
@@ -10339,7 +10339,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 558
+    "monthly": 565
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 27,
-    "weekly": 29
+    "weekly": 36
    },
    {
     "day": "2026-12-23",
@@ -10984,11 +10984,11 @@
      0,
      0,
      0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
+     2,
+     4,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 9
    },
    {
     "day": "2026-12-24",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 288,
+   "count": 289,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11115,7 +11115,8 @@
     "2026-12-19": 2,
     "2026-12-20": 6,
     "2026-12-21": 4,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -11123,7 +11124,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 164,
+   "count": 165,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11167,7 +11168,8 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 5
+    "2026-12-22": 5,
+    "2026-12-23": 1
    }
   },
   {
@@ -11282,7 +11284,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 30,
+   "count": 31,
    "daily": {
     "2026-10-23": 1,
     "2026-10-25": 1,
@@ -11301,7 +11303,8 @@
     "2026-12-18": 1,
     "2026-12-19": 2,
     "2026-12-20": 1,
-    "2026-12-22": 4
+    "2026-12-22": 4,
+    "2026-12-23": 1
    }
   },
   {
@@ -11309,7 +11312,7 @@
    "path_id": 110313382,
    "title": "en",
    "event": true,
-   "count": 28,
+   "count": 29,
    "daily": {
     "2026-10-07": 1,
     "2026-10-08": 1,
@@ -11333,7 +11336,8 @@
     "2026-12-12": 1,
     "2026-12-15": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -11554,6 +11558,24 @@
    }
   },
   {
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-11-20": 1,
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 2,
+    "2026-12-17": 2,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -11586,23 +11608,6 @@
     "2026-12-13": 1,
     "2026-12-19": 1,
     "2026-12-20": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-11-13": 1,
-    "2026-11-20": 1,
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1,
-    "2026-12-13": 2,
-    "2026-12-17": 2
    }
   },
   {
@@ -11834,6 +11839,22 @@
    }
   },
   {
+   "path": "/destinations/canadian-specialist-hospital",
+   "path_id": 113313760,
+   "title": "Canadian Specialist Hospital Metro Station: Abu Hail, 6 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-31": 1,
+    "2026-11-25": 1,
+    "2026-12-01": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/destinations/museum-of-the-future",
    "path_id": 111942261,
    "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
@@ -11930,21 +11951,6 @@
     "2026-11-10": 2,
     "2026-11-11": 2,
     "2026-12-20": 1
-   }
-  },
-  {
-   "path": "/destinations/canadian-specialist-hospital",
-   "path_id": 113313760,
-   "title": "Canadian Specialist Hospital Metro Station: Abu Hail, 6 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-31": 1,
-    "2026-11-25": 1,
-    "2026-12-01": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1
    }
   },
   {
@@ -13371,6 +13377,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "noresult/meritime",
+   "path_id": 138674606,
+   "title": "en|meritime",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-23": 1
    }
   },
   {
@@ -16106,9 +16122,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1052,
-  "events_total": 606,
-  "goatcounter_total_with_events": 1658,
+  "visits": 1057,
+  "events_total": 608,
+  "goatcounter_total_with_events": 1665,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16192,7 +16208,7 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 2
+   "2026-12-23": 7
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16259,7 +16275,7 @@
   "return_rate": 0.157,
   "routes": 79,
   "routes_not_found": 0,
-  "routes_per_visit": 0.08,
+  "routes_per_visit": 0.07,
   "routes_per_visitor_day": 0.44,
   "share_rate": 0.038,
   "shares": {
@@ -16267,8 +16283,12 @@
    "copy": 1,
    "whatsapp": 1
   },
-  "failed_search_rate": 0.058,
+  "failed_search_rate": 0.071,
   "failed_searches": [
+   {
+    "name": "meritime",
+    "count": 1
+   },
    {
     "name": "сиси",
     "count": 1
@@ -16287,7 +16307,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 28,
+   "denied": 29,
    "ok": 63,
    "fail": 7,
    "far": 24,
@@ -16452,7 +16472,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 80
+    "count": 81
    },
    {
     "name": "dubaimetro.fyi",
@@ -16530,7 +16550,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 147
+    "count": 148
    },
    {
     "name": "(direct or unknown)",
@@ -16578,7 +16598,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 29
+    "count": 30
    },
    {
     "name": "chatgpt.com",
@@ -16673,6 +16693,24 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-festival-city-mall": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 1
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
@@ -16702,20 +16740,6 @@
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 1
-   }
-  ],
-  "/destinations/dubai-festival-city-mall": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
     "count": 1
    }
   ],
@@ -16881,6 +16905,12 @@
     "count": 1
    }
   ],
+  "/destinations/canadian-specialist-hospital": [
+   {
+    "name": "Google",
+    "count": 7
+   }
+  ],
   "/destinations/museum-of-the-future": [
    {
     "name": "Google",
@@ -16947,12 +16977,6 @@
    {
     "name": "duckduckgo.com",
     "count": 1
-   }
-  ],
-  "/destinations/canadian-specialist-hospital": [
-   {
-    "name": "Google",
-    "count": 6
    }
   ],
   "/destinations/dubai-mall": [
@@ -17372,7 +17396,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 80
+    "count": 81
    },
    {
     "path": "/map",
@@ -17472,7 +17496,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 147
+    "count": 148
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17480,7 +17504,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 29
+    "count": 30
    },
    {
     "path": "/destinations/meena-bazaar",
@@ -17543,6 +17567,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/canadian-specialist-hospital",
+    "count": 7
+   },
+   {
     "path": "/destinations/american-hospital-dubai",
     "count": 6
    },
@@ -17560,10 +17588,6 @@
    },
    {
     "path": "/destinations/museum-of-the-future",
-    "count": 6
-   },
-   {
-    "path": "/destinations/canadian-specialist-hospital",
     "count": 6
    },
    {
@@ -17779,6 +17803,10 @@
     "count": 1
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 1
+   },
+   {
     "path": "/destinations/wafi-city",
     "count": 1
    }
@@ -17902,7 +17930,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 591,
+   "count": 594,
    "ref_scheme": "g"
   },
   {
@@ -17937,7 +17965,7 @@
   {
    "id": "duckduckgo.com",
    "name": "duckduckgo.com",
-   "count": 8,
+   "count": 9,
    "ref_scheme": "h"
   },
   {
@@ -17987,7 +18015,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1503
+   "count": 1509
   },
   {
    "id": "rus",
@@ -18007,7 +18035,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 7
+   "count": 8
   },
   {
    "id": "zho",
@@ -18074,7 +18102,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1246
+   "count": 1248
   },
   {
    "id": "US",
@@ -18084,12 +18112,12 @@
   {
    "id": "DE",
    "name": "Germany",
-   "count": 49
+   "count": 53
   },
   {
    "id": "IN",
    "name": "India",
-   "count": 47
+   "count": 48
   },
   {
    "id": "CH",
@@ -18321,7 +18349,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1216
+   "count": 1223
   },
   {
    "id": "tablet",
@@ -18348,12 +18376,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 968
+   "count": 971
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 680
+   "count": 684
   },
   {
    "id": "Firefox",
@@ -18369,12 +18397,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 666
+   "count": 670
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 551
+   "count": 554
   },
   {
    "id": "Windows",
