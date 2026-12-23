@@ -505,7 +505,7 @@ def destination(d):
     kinds = sorted({LINE_KIND[l] for l in lines}, key=['metro', 'tram', 'mono'].index)
     body.append(hours_html(kinds))
     body.append('<h2>Nearby on this map</h2>' + related_dest(d['slug']))
-    title = answer_title(d['title'], kind_word, main, sid)
+    title = d.get('seo_title') or answer_title(d['title'], kind_word, main, sid)   # seo_title: hand-written title from seo_config.json, when the generated one gets few clicks
     # the title already answers 'which station'; the description says what only the page gives (the live map, set up for this trip)
     desc = 'Live map with %s as your destination: tap the station you start from to see the route, changes, travel time and Nol fare. Nearest %s: %s%s.' % (
         d['title'], kind_word, s['n'], ', then bus or taxi' if main.get('note') else '')
@@ -806,7 +806,7 @@ def nearest_page():
             '<p>Browse <a href="{ROOT}stations/">all stations</a> or the <a href="{ROOT}map/">metro map</a>.</p>',
             hours_html(['metro', 'tram'])]
     desc = 'Find the Dubai Metro or Tram station closest to you with one tap from your phone\'s location, then the route, travel time and Nol fare on a live map.'
-    write(path, frame(path, 'Nearest Metro Station to Me in Dubai: Find It by Location', desc, '\n'.join(body), [(path, 'Nearest station')]))
+    write(path, frame(path, 'Nearest Metro Station to Me: Find It on the Dubai Metro Map', desc, '\n'.join(body), [(path, 'Nearest station')]))
 
 
 def rules_page():
