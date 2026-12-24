@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-24T07:30:30Z",
+ "generated": "2026-12-24T10:57:59Z",
  "start": "2025-12-24",
  "end": "2026-12-25",
  "total": {
-  "total": 1694,
+  "total": 1696,
   "total_events": 613,
-  "total_utc": 1694,
+  "total_utc": 1696,
   "stats": [
    {
     "day": "2025-12-24",
@@ -10308,7 +10308,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 594
+    "monthly": 596
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 38
+    "weekly": 40
    },
    {
     "day": "2026-12-24",
@@ -10989,7 +10989,7 @@
      5,
      1,
      1,
-     0,
+     2,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 11
    },
    {
     "day": "2026-12-25",
@@ -11379,7 +11379,7 @@
    "path_id": 112289662,
    "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
    "event": false,
-   "count": 22,
+   "count": 23,
    "daily": {
     "2026-10-16": 1,
     "2026-10-18": 1,
@@ -11400,7 +11400,8 @@
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-24": 1
    }
   },
   {
@@ -11686,6 +11687,23 @@
    }
   },
   {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-11-15": 2,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-police-general-headquarters",
    "path_id": 111896140,
    "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
@@ -11797,22 +11815,6 @@
     "2026-11-22": 1,
     "2026-12-02": 1,
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-11-15": 2,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 1,
-    "2026-12-23": 1
    }
   },
   {
@@ -16166,9 +16168,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1081,
+  "visits": 1083,
   "events_total": 613,
-  "goatcounter_total_with_events": 1694,
+  "goatcounter_total_with_events": 1696,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16253,7 +16255,7 @@
    "2026-12-21": 17,
    "2026-12-22": 25,
    "2026-12-23": 23,
-   "2026-12-24": 8
+   "2026-12-24": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16664,7 +16666,7 @@
   "/destinations/indian-consulate-dubai": [
    {
     "name": "Google",
-    "count": 20
+    "count": 21
    },
    {
     "name": "(direct or unknown)",
@@ -16845,6 +16847,16 @@
     "count": 1
    }
   ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   }
+  ],
   "/destinations/dubai-police-general-headquarters": [
    {
     "name": "Google",
@@ -16911,16 +16923,6 @@
    {
     "name": "chatgpt.com",
     "count": 1
-   }
-  ],
-  "/destinations/museum-of-the-future": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
    }
   ],
   "/lines/red-line": [
@@ -17347,11 +17349,11 @@
     "count": 2
    },
    {
-    "path": "/map",
+    "path": "/destinations/museum-of-the-future",
     "count": 2
    },
    {
-    "path": "/destinations/museum-of-the-future",
+    "path": "/map",
     "count": 2
    },
    {
@@ -17550,7 +17552,7 @@
    },
    {
     "path": "/destinations/indian-consulate-dubai",
-    "count": 20
+    "count": 21
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -17605,6 +17607,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/museum-of-the-future",
+    "count": 7
+   },
+   {
     "path": "/destinations/dubai-police-general-headquarters",
     "count": 7
    },
@@ -17618,10 +17624,6 @@
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
-    "count": 6
-   },
-   {
-    "path": "/destinations/museum-of-the-future",
     "count": 6
    },
    {
@@ -17960,7 +17962,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 611,
+   "count": 613,
    "ref_scheme": "g"
   },
   {
@@ -18045,7 +18047,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1538
+   "count": 1540
   },
   {
    "id": "rus",
@@ -18132,7 +18134,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1269
+   "count": 1271
   },
   {
    "id": "US",
@@ -18379,7 +18381,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1242
+   "count": 1244
   },
   {
    "id": "tablet",
@@ -18406,7 +18408,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 989
+   "count": 991
   },
   {
    "id": "Safari",
@@ -18432,7 +18434,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 565
+   "count": 567
   },
   {
    "id": "Windows",

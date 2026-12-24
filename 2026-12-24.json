@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-24T07:29:22Z",
+ "generated": "2026-12-24T10:56:43Z",
  "start": "2026-11-24",
  "end": "2026-12-25",
  "total": {
-  "total": 729,
+  "total": 731,
   "total_events": 216,
-  "total_utc": 728,
+  "total_utc": 730,
   "stats": [
    {
     "day": "2026-11-24",
@@ -250,7 +250,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 594
+    "monthly": 596
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 27,
-    "weekly": 65
+    "weekly": 67
    },
    {
     "day": "2026-12-23",
@@ -930,7 +930,7 @@
      5,
      1,
      1,
-     0,
+     2,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 11
    },
    {
     "day": "2026-12-25",
@@ -1373,6 +1373,21 @@
    }
   },
   {
+   "path": "/destinations/indian-consulate-dubai",
+   "path_id": 112289662,
+   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1,
+    "2026-12-21": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/stations/sharaf-dg",
    "path_id": 127805294,
    "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
@@ -1436,20 +1451,6 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/destinations/indian-consulate-dubai",
-   "path_id": 112289662,
-   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -1582,6 +1583,19 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-13": 1
+   }
+  },
+  {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1
    }
   },
   {
@@ -1806,18 +1820,6 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-21": 1,
-    "2026-12-23": 1
    }
   },
   {
@@ -3655,9 +3657,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 513,
+  "visits": 515,
   "events_total": 216,
-  "goatcounter_total_with_events": 729,
+  "goatcounter_total_with_events": 731,
   "page_loads_by_day": {
    "2026-11-24": 12,
    "2026-11-25": 22,
@@ -3689,7 +3691,7 @@
    "2026-12-21": 17,
    "2026-12-22": 25,
    "2026-12-23": 23,
-   "2026-12-24": 8
+   "2026-12-24": 10
   },
   "visitor_days_by_day": {
    "2026-11-24": 2,
@@ -4124,6 +4126,20 @@
     "count": 1
    }
   ],
+  "/destinations/indian-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/stations/sharaf-dg": [
    {
     "name": "(direct or unknown)",
@@ -4172,20 +4188,6 @@
    {
     "name": "Google",
     "count": 5
-   }
-  ],
-  "/destinations/indian-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -4268,6 +4270,16 @@
    {
     "name": "Google",
     "count": 4
+   }
+  ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/destinations/dubai-police-general-headquarters": [
@@ -4410,16 +4422,6 @@
    {
     "name": "Google",
     "count": 3
-   }
-  ],
-  "/destinations/museum-of-the-future": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/lines/green-line": [
@@ -4604,11 +4606,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-hospital",
     "count": 1
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/museum-of-the-future",
     "count": 1
    },
    {
@@ -4629,10 +4635,6 @@
    },
    {
     "path": "/stations",
-    "count": 1
-   },
-   {
-    "path": "/destinations/museum-of-the-future",
     "count": 1
    },
    {
@@ -4732,6 +4734,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 4
+   },
+   {
     "path": "/destinations/dubai-hospital",
     "count": 4
    },
@@ -4756,7 +4762,7 @@
     "count": 3
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/destinations/museum-of-the-future",
     "count": 3
    },
    {
@@ -4817,10 +4823,6 @@
    },
    {
     "path": "/stations/mina-seyahi",
-    "count": 2
-   },
-   {
-    "path": "/destinations/museum-of-the-future",
     "count": 2
    },
    {
@@ -5059,7 +5061,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 326,
+   "count": 328,
    "ref_scheme": "g"
   },
   {
@@ -5120,7 +5122,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 640
+   "count": 642
   },
   {
    "id": "rus",
@@ -5182,7 +5184,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 492
+   "count": 494
   },
   {
    "id": "US",
@@ -5324,7 +5326,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 537
+   "count": 539
   },
   {
    "id": "tablet",
@@ -5351,7 +5353,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 397
+   "count": 399
   },
   {
    "id": "Safari",
@@ -5373,7 +5375,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 215
+   "count": 217
   },
   {
    "id": "Windows",
