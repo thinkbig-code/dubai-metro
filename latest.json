@@ -1,45 +1,13 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-23T23:31:58Z",
- "start": "2026-11-23",
- "end": "2026-12-24",
+ "generated": "2026-12-24T03:42:49Z",
+ "start": "2026-11-24",
+ "end": "2026-12-25",
  "total": {
-  "total": 734,
-  "total_events": 218,
-  "total_utc": 733,
+  "total": 720,
+  "total_events": 215,
+  "total_utc": 719,
   "stats": [
-   {
-    "day": "2026-11-23",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     3,
-     2,
-     1,
-     2,
-     4,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 14,
-    "weekly": 130,
-    "monthly": 149
-   },
    {
     "day": "2026-11-24",
     "hourly": [
@@ -68,7 +36,9 @@
      0,
      0
     ],
-    "daily": 15
+    "daily": 15,
+    "weekly": 135,
+    "monthly": 135
    },
    {
     "day": "2026-11-25",
@@ -248,8 +218,7 @@
      4,
      0
     ],
-    "daily": 19,
-    "weekly": 141
+    "daily": 19
    },
    {
     "day": "2026-12-01",
@@ -280,6 +249,7 @@
      0
     ],
     "daily": 16,
+    "weekly": 154,
     "monthly": 585
    },
    {
@@ -460,8 +430,7 @@
      1,
      2
     ],
-    "daily": 32,
-    "weekly": 150
+    "daily": 32
    },
    {
     "day": "2026-12-08",
@@ -491,7 +460,8 @@
      1,
      0
     ],
-    "daily": 40
+    "daily": 40,
+    "weekly": 144
    },
    {
     "day": "2026-12-09",
@@ -671,8 +641,7 @@
      1,
      0
     ],
-    "daily": 26,
-    "weekly": 227
+    "daily": 26
    },
    {
     "day": "2026-12-15",
@@ -702,7 +671,8 @@
      0,
      5
     ],
-    "daily": 36
+    "daily": 36,
+    "weekly": 231
    },
    {
     "day": "2026-12-16",
@@ -882,8 +852,7 @@
      0,
      2
     ],
-    "daily": 30,
-    "weekly": 86
+    "daily": 30
    },
    {
     "day": "2026-12-22",
@@ -913,7 +882,8 @@
      0,
      0
     ],
-    "daily": 27
+    "daily": 27,
+    "weekly": 56
    },
    {
     "day": "2026-12-23",
@@ -947,6 +917,36 @@
    },
    {
     "day": "2026-12-24",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   },
+   {
+    "day": "2026-12-25",
     "hourly": [
      0,
      0,
@@ -1053,9 +1053,8 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 45,
+   "count": 43,
    "daily": {
-    "2026-11-23": 2,
     "2026-11-24": 1,
     "2026-11-26": 1,
     "2026-11-28": 2,
@@ -1126,45 +1125,6 @@
    }
   },
   {
-   "path": "/stations/equiti",
-   "path_id": 125292306,
-   "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
-   "event": false,
-   "count": 14,
-   "daily": {
-    "2026-11-23": 2,
-    "2026-11-24": 2,
-    "2026-11-26": 2,
-    "2026-11-27": 1,
-    "2026-12-03": 2,
-    "2026-12-04": 1,
-    "2026-12-17": 1,
-    "2026-12-19": 1,
-    "2026-12-22": 2
-   }
-  },
-  {
-   "path": "/destinations/st-mary-s-catholic-church",
-   "path_id": 111037420,
-   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
-   "event": false,
-   "count": 14,
-   "daily": {
-    "2026-11-23": 2,
-    "2026-11-24": 1,
-    "2026-12-01": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1,
-    "2026-12-17": 1,
-    "2026-12-20": 1,
-    "2026-12-23": 1
-   }
-  },
-  {
    "path": "/destinations/etihad-rail-dubai",
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
@@ -1184,6 +1144,23 @@
    }
   },
   {
+   "path": "/stations/equiti",
+   "path_id": 125292306,
+   "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-24": 2,
+    "2026-11-26": 2,
+    "2026-11-27": 1,
+    "2026-12-03": 2,
+    "2026-12-04": 1,
+    "2026-12-17": 1,
+    "2026-12-19": 1,
+    "2026-12-22": 2
+   }
+  },
+  {
    "path": "/destinations/meena-bazaar",
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
@@ -1200,6 +1177,26 @@
     "2026-12-13": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
+   "path": "/destinations/st-mary-s-catholic-church",
+   "path_id": 111037420,
+   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-24": 1,
+    "2026-12-01": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-17": 1,
+    "2026-12-20": 1,
     "2026-12-23": 1
    }
   },
@@ -1234,22 +1231,6 @@
     "2026-12-13": 2,
     "2026-12-17": 2,
     "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/destinations/al-ghurair-centre",
-   "path_id": 117012967,
-   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-11-24": 2,
-    "2026-11-25": 1,
-    "2026-12-05": 1,
-    "2026-12-11": 2,
-    "2026-12-19": 1,
-    "2026-12-20": 1
    }
   },
   {
@@ -1288,35 +1269,18 @@
    }
   },
   {
-   "path": "/destinations/aster-hospital-mankhool",
-   "path_id": 115758732,
-   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "path": "/destinations/al-ghurair-centre",
+   "path_id": 117012967,
+   "title": "Al Ghurair Centre Metro Station: Union (Red/Green lines), 6 min walk",
    "event": false,
    "count": 8,
    "daily": {
-    "2026-11-23": 1,
+    "2026-11-24": 2,
     "2026-11-25": 1,
-    "2026-11-26": 1,
-    "2026-12-04": 1,
-    "2026-12-13": 1,
-    "2026-12-16": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/rashid-hospital",
-   "path_id": 112804201,
-   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-11-26": 1,
-    "2026-12-01": 1,
-    "2026-12-07": 3,
-    "2026-12-09": 1,
-    "2026-12-13": 1
+    "2026-12-05": 1,
+    "2026-12-11": 2,
+    "2026-12-19": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -1333,6 +1297,36 @@
     "2026-12-16": 2,
     "2026-12-18": 1,
     "2026-12-20": 1
+   }
+  },
+  {
+   "path": "/destinations/aster-hospital-mankhool",
+   "path_id": 115758732,
+   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-12-04": 1,
+    "2026-12-13": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
+   "path": "/destinations/rashid-hospital",
+   "path_id": 112804201,
+   "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-01": 1,
+    "2026-12-07": 3,
+    "2026-12-09": 1,
+    "2026-12-13": 1
    }
   },
   {
@@ -1373,36 +1367,6 @@
     "2026-12-08": 1,
     "2026-12-10": 1,
     "2026-12-12": 1
-   }
-  },
-  {
-   "path": "/destinations/al-zahra-hospital-dubai",
-   "path_id": 111715857,
-   "title": "Al Zahra Hospital Dubai Metro Station: Dubai Internet City, 10 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-11-30": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-10": 1,
-    "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/ru.html",
-   "path_id": 109203485,
-   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1,
-    "2026-12-19": 1,
-    "2026-12-20": 1
    }
   },
   {
@@ -1486,6 +1450,20 @@
    }
   },
   {
+   "path": "/destinations/al-zahra-hospital-dubai",
+   "path_id": 111715857,
+   "title": "Al Zahra Hospital Dubai Metro Station: Dubai Internet City, 10 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-30": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-10": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/lines/red-line",
    "path_id": 111681936,
    "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
@@ -1510,6 +1488,20 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
+   }
+  },
+  {
+   "path": "/ru.html",
+   "path_id": 109203485,
+   "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-19": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -1574,19 +1566,6 @@
     "2026-12-14": 2,
     "2026-12-15": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/zh.html",
-   "path_id": 119628872,
-   "title": "迪拜地铁互动线路图：地铁、有轨电车、棕榈岛单轨",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-04": 1,
-    "2026-12-12": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -1753,6 +1732,18 @@
    "daily": {
     "2026-12-16": 1,
     "2026-12-18": 2
+   }
+  },
+  {
+   "path": "/zh.html",
+   "path_id": 119628872,
+   "title": "迪拜地铁互动线路图：地铁、有轨电车、棕榈岛单轨",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-04": 1,
+    "2026-12-12": 1,
+    "2026-12-21": 1
    }
   },
   {
@@ -2021,17 +2012,6 @@
    "daily": {
     "2026-12-18": 1,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/knowledge-park",
-   "path_id": 120289423,
-   "title": "Knowledge Park Tram Stop: Knowledge Village (Dubai Tram)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-23": 1,
-    "2026-12-03": 1
    }
   },
   {
@@ -3339,6 +3319,16 @@
    }
   },
   {
+   "path": "/destinations/knowledge-park",
+   "path_id": 120289423,
+   "title": "Knowledge Park Tram Stop: Knowledge Village (Dubai Tram)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-03": 1
+   }
+  },
+  {
    "path": "geo/ok/garmin",
    "path_id": 119596593,
    "title": "en",
@@ -3529,16 +3519,6 @@
    }
   },
   {
-   "path": "map_station_click/palmgw/-",
-   "path_id": 110484363,
-   "title": "en|home|desktop",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-23": 1
-   }
-  },
-  {
    "path": "route_to_station_click/dmcc/-",
    "path_id": 110484221,
    "title": "en",
@@ -3641,11 +3621,10 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 516,
-  "events_total": 218,
-  "goatcounter_total_with_events": 734,
+  "visits": 505,
+  "events_total": 215,
+  "goatcounter_total_with_events": 720,
   "page_loads_by_day": {
-   "2026-11-23": 11,
    "2026-11-24": 12,
    "2026-11-25": 22,
    "2026-11-26": 11,
@@ -3678,7 +3657,6 @@
    "2026-12-23": 23
   },
   "visitor_days_by_day": {
-   "2026-11-23": 2,
    "2026-11-24": 2,
    "2026-11-26": 2,
    "2026-11-28": 2,
@@ -3703,12 +3681,12 @@
    "2026-12-22": 1,
    "2026-12-23": 2
   },
-  "visitor_days": 53,
-  "return_rate": 0.151,
+  "visitor_days": 51,
+  "return_rate": 0.157,
   "routes": 24,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.38,
+  "routes_per_visitor_day": 0.39,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.158,
@@ -3734,7 +3712,7 @@
    "outside": 1
   },
   "visitors_new_return": {
-   "new": 45,
+   "new": 43,
    "return": 8
   },
   "top_routes": [
@@ -3975,26 +3953,6 @@
     "count": 26
    }
   ],
-  "/stations/equiti": [
-   {
-    "name": "(direct or unknown)",
-    "count": 12
-   },
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
-  "/destinations/st-mary-s-catholic-church": [
-   {
-    "name": "Google",
-    "count": 12
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   }
-  ],
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
@@ -4005,7 +3963,23 @@
     "count": 2
    }
   ],
+  "/stations/equiti": [
+   {
+    "name": "(direct or unknown)",
+    "count": 10
+   },
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 12
+   }
+  ],
+  "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
     "count": 12
@@ -4043,16 +4017,6 @@
     "count": 1
    }
   ],
-  "/destinations/al-ghurair-centre": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 2
-   }
-  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
@@ -4069,10 +4033,20 @@
     "count": 8
    }
   ],
+  "/destinations/al-ghurair-centre": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 2
+   }
+  ],
   "/destinations/aster-hospital-mankhool": [
    {
     "name": "Google",
-    "count": 7
+    "count": 6
    },
    {
     "name": "www.bing.com",
@@ -4082,7 +4056,7 @@
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
-    "count": 8
+    "count": 7
    }
   ],
   "/stations/union": [
@@ -4113,26 +4087,6 @@
    {
     "name": "(direct or unknown)",
     "count": 2
-   }
-  ],
-  "/destinations/al-zahra-hospital-dubai": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "dubaimetro.fyi",
-    "count": 1
-   }
-  ],
-  "/ru.html": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 3
    }
   ],
   "/stations/sharaf-dg": [
@@ -4199,6 +4153,16 @@
     "count": 1
    }
   ],
+  "/destinations/al-zahra-hospital-dubai": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
   "/lines/red-line": [
    {
     "name": "(direct or unknown)",
@@ -4220,6 +4184,16 @@
    },
    {
     "name": "dubaimetro.fyi",
+    "count": 2
+   }
+  ],
+  "/ru.html": [
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   },
+   {
+    "name": "Google",
     "count": 2
    }
   ],
@@ -4252,16 +4226,6 @@
    },
    {
     "name": "Google",
-    "count": 1
-   }
-  ],
-  "/zh.html": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -4367,6 +4331,12 @@
    {
     "name": "Google",
     "count": 1
+   }
+  ],
+  "/zh.html": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
    }
   ],
   "/destinations/aster-hospital-al-qusais": [
@@ -4520,7 +4490,7 @@
    },
    {
     "path": "/stations/equiti",
-    "count": 12
+    "count": 10
    },
    {
     "path": "/nearest-station",
@@ -4555,10 +4525,6 @@
     "count": 3
    },
    {
-    "path": "/zh.html",
-    "count": 3
-   },
-   {
     "path": "/tram",
     "count": 3
    },
@@ -4567,8 +4533,8 @@
     "count": 3
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
-    "count": 2
+    "path": "/zh.html",
+    "count": 3
    },
    {
     "path": "/stations/max",
@@ -4679,11 +4645,11 @@
     "count": 26
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
+    "path": "/destinations/meena-bazaar",
     "count": 12
    },
    {
-    "path": "/destinations/meena-bazaar",
+    "path": "/destinations/st-mary-s-catholic-church",
     "count": 12
    },
    {
@@ -4699,19 +4665,11 @@
     "count": 8
    },
    {
-    "path": "/destinations/rashid-hospital",
-    "count": 8
-   },
-   {
     "path": "/destinations/jebel-ali-free-zone",
     "count": 7
    },
    {
-    "path": "/destinations/al-ghurair-centre",
-    "count": 7
-   },
-   {
-    "path": "/destinations/aster-hospital-mankhool",
+    "path": "/destinations/rashid-hospital",
     "count": 7
    },
    {
@@ -4719,8 +4677,12 @@
     "count": 6
    },
    {
-    "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 5
+    "path": "/destinations/al-ghurair-centre",
+    "count": 6
+   },
+   {
+    "path": "/destinations/aster-hospital-mankhool",
+    "count": 6
    },
    {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
@@ -4739,6 +4701,10 @@
     "count": 4
    },
    {
+    "path": "/destinations/al-zahra-hospital-dubai",
+    "count": 4
+   },
+   {
     "path": "/destinations/zabeel-park",
     "count": 4
    },
@@ -4752,10 +4718,6 @@
    },
    {
     "path": "/stations/max",
-    "count": 3
-   },
-   {
-    "path": "/ru.html",
     "count": 3
    },
    {
@@ -4796,6 +4758,10 @@
    },
    {
     "path": "/lines/red-line",
+    "count": 2
+   },
+   {
+    "path": "/ru.html",
     "count": 2
    },
    {
@@ -4914,10 +4880,6 @@
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
-    "count": 1
-   },
-   {
-    "path": "/zh.html",
     "count": 1
    },
    {
@@ -5062,18 +5024,18 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 326,
+   "count": 319,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 192,
+   "count": 188,
    "ref_scheme": "o"
   },
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 16,
+   "count": 13,
    "ref_scheme": "h"
   },
   {
@@ -5123,12 +5085,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 640
+   "count": 631
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 51
+   "count": 49
   },
   {
    "id": "deu",
@@ -5153,11 +5115,6 @@
   {
    "id": "swe",
    "name": "Swedish",
-   "count": 3
-  },
-  {
-   "id": "zho",
-   "name": "Chinese",
    "count": 3
   },
   {
@@ -5190,7 +5147,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 490
+   "count": 483
   },
   {
    "id": "US",
@@ -5215,7 +5172,7 @@
   {
    "id": "BR",
    "name": "Brazil",
-   "count": 11
+   "count": 10
   },
   {
    "id": "HK",
@@ -5243,11 +5200,6 @@
    "count": 4
   },
   {
-   "id": "GH",
-   "name": "Ghana",
-   "count": 3
-  },
-  {
    "id": "FI",
    "name": "Finland",
    "count": 2
@@ -5271,11 +5223,6 @@
    "id": "UA",
    "name": "Ukraine",
    "count": 2
-  },
-  {
-   "id": "AM",
-   "name": "Armenia",
-   "count": 1
   },
   {
    "id": "AT",
@@ -5308,11 +5255,6 @@
    "count": 1
   },
   {
-   "id": "HU",
-   "name": "Hungary",
-   "count": 1
-  },
-  {
    "id": "IE",
    "name": "Ireland",
    "count": 1
@@ -5320,11 +5262,6 @@
   {
    "id": "LK",
    "name": "Sri Lanka",
-   "count": 1
-  },
-  {
-   "id": "LT",
-   "name": "Republic of Lithuania",
    "count": 1
   },
   {
@@ -5352,22 +5289,22 @@
   {
    "id": "phone",
    "name": "",
-   "count": 538
+   "count": 531
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 21
+   "count": 19
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 159
+   "count": 156
   },
   {
    "id": "desktophd",
    "name": "",
-   "count": 16
+   "count": 14
   },
   {
    "id": "unknown",
@@ -5379,12 +5316,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 400
+   "count": 390
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 330
+   "count": 326
   },
   {
    "id": "Firefox",
@@ -5396,22 +5333,22 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 326
+   "count": 322
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 214
+   "count": 211
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 98
+   "count": 93
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 80
+   "count": 78
   },
   {
    "id": "macOS",
