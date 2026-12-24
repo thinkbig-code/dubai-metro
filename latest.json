@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-24T03:42:49Z",
+ "generated": "2026-12-24T07:29:22Z",
  "start": "2026-11-24",
  "end": "2026-12-25",
  "total": {
-  "total": 720,
-  "total_events": 215,
-  "total_utc": 719,
+  "total": 729,
+  "total_events": 216,
+  "total_utc": 728,
   "stats": [
    {
     "day": "2026-11-24",
@@ -250,7 +250,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 585
+    "monthly": 594
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 27,
-    "weekly": 56
+    "weekly": 65
    },
    {
     "day": "2026-12-23",
@@ -925,11 +925,11 @@
      0,
      0,
      0,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
+     5,
+     1,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 9
    },
    {
     "day": "2026-12-25",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 82,
+   "count": 83,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 2,
@@ -1011,7 +1011,8 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 1
    }
   },
   {
@@ -1019,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 73,
+   "count": 76,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1045,7 +1046,8 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 3
    }
   },
   {
@@ -1330,6 +1332,21 @@
    }
   },
   {
+   "path": "/destinations/american-hospital-dubai",
+   "path_id": 111868353,
+   "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-12-02": 2,
+    "2026-12-04": 1,
+    "2026-12-08": 1,
+    "2026-12-10": 1,
+    "2026-12-12": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/stations/union",
    "path_id": 136229961,
    "title": "Union Metro Station, Dubai: Red/Green lines",
@@ -1353,20 +1370,6 @@
     "2026-12-17": 1,
     "2026-12-19": 1,
     "2026-12-21": 2
-   }
-  },
-  {
-   "path": "/destinations/american-hospital-dubai",
-   "path_id": 111868353,
-   "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-12-02": 2,
-    "2026-12-04": 1,
-    "2026-12-08": 1,
-    "2026-12-10": 1,
-    "2026-12-12": 1
    }
   },
   {
@@ -1618,6 +1621,18 @@
    }
   },
   {
+   "path": "/stations/atlantis-aquaventure",
+   "path_id": 137738923,
+   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-20": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-world-trade-centre",
    "path_id": 136921503,
    "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
@@ -1815,17 +1830,6 @@
     "2026-11-24": 1,
     "2026-11-27": 1,
     "2026-12-10": 1
-   }
-  },
-  {
-   "path": "/stations/atlantis-aquaventure",
-   "path_id": 137738923,
-   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-20": 1
    }
   },
   {
@@ -2176,6 +2180,26 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/stadium",
+   "path_id": 138929111,
+   "title": "Stadium Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
+   }
+  },
+  {
+   "path": "geo/outside/eand",
+   "path_id": 138917832,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
    }
   },
   {
@@ -3439,6 +3463,16 @@
    }
   },
   {
+   "path": "/destinations/dubai-creek-harbour",
+   "path_id": 113271576,
+   "title": "Dubai Creek Harbour Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-land-department",
    "path_id": 112493634,
    "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
@@ -3621,9 +3655,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 505,
-  "events_total": 215,
-  "goatcounter_total_with_events": 720,
+  "visits": 513,
+  "events_total": 216,
+  "goatcounter_total_with_events": 729,
   "page_loads_by_day": {
    "2026-11-24": 12,
    "2026-11-25": 22,
@@ -3654,7 +3688,8 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 23
+   "2026-12-23": 23,
+   "2026-12-24": 8
   },
   "visitor_days_by_day": {
    "2026-11-24": 2,
@@ -3709,7 +3744,7 @@
    "ok": 20,
    "far": 10,
    "fail": 2,
-   "outside": 1
+   "outside": 2
   },
   "visitors_new_return": {
    "new": 43,
@@ -3866,7 +3901,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 34
+    "count": 35
    },
    {
     "name": "(direct or unknown)",
@@ -3928,7 +3963,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 60
+    "count": 63
    },
    {
     "name": "(direct or unknown)",
@@ -4059,6 +4094,16 @@
     "count": 7
    }
   ],
+  "/destinations/american-hospital-dubai": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   }
+  ],
   "/stations/union": [
    {
     "name": "(direct or unknown)",
@@ -4077,16 +4122,6 @@
    {
     "name": "openai",
     "count": 1
-   }
-  ],
-  "/destinations/american-hospital-dubai": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
    }
   ],
   "/stations/sharaf-dg": [
@@ -4261,6 +4296,12 @@
     "count": 1
    }
   ],
+  "/stations/atlantis-aquaventure": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/dubai-world-trade-centre": [
    {
     "name": "Google",
@@ -4395,12 +4436,6 @@
     "count": 1
    }
   ],
-  "/stations/atlantis-aquaventure": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
   "/stations/e-and": [
    {
     "name": "Google",
@@ -4480,7 +4515,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 34
+    "count": 35
    }
   ],
   "(direct or unknown)": [
@@ -4537,11 +4572,11 @@
     "count": 3
    },
    {
-    "path": "/stations/max",
+    "path": "/destinations/american-hospital-dubai",
     "count": 2
    },
    {
-    "path": "/destinations/american-hospital-dubai",
+    "path": "/stations/max",
     "count": 2
    },
    {
@@ -4638,7 +4673,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 60
+    "count": 63
    },
    {
     "path": "/destinations/times-square-center",
@@ -4685,16 +4720,16 @@
     "count": 6
    },
    {
+    "path": "/destinations/american-hospital-dubai",
+    "count": 5
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
    },
    {
     "path": "/destinations/canadian-specialist-hospital",
     "count": 5
-   },
-   {
-    "path": "/destinations/american-hospital-dubai",
-    "count": 4
    },
    {
     "path": "/destinations/dubai-hospital",
@@ -4726,6 +4761,10 @@
    },
    {
     "path": "/destinations/dubai-police-general-headquarters",
+    "count": 3
+   },
+   {
+    "path": "/stations/atlantis-aquaventure",
     "count": 3
    },
    {
@@ -4782,10 +4821,6 @@
    },
    {
     "path": "/destinations/museum-of-the-future",
-    "count": 2
-   },
-   {
-    "path": "/stations/atlantis-aquaventure",
     "count": 2
    },
    {
@@ -5024,7 +5059,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 319,
+   "count": 326,
    "ref_scheme": "g"
   },
   {
@@ -5085,7 +5120,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 631
+   "count": 640
   },
   {
    "id": "rus",
@@ -5147,7 +5182,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 483
+   "count": 492
   },
   {
    "id": "US",
@@ -5289,7 +5324,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 531
+   "count": 537
   },
   {
    "id": "tablet",
@@ -5299,7 +5334,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 156
+   "count": 159
   },
   {
    "id": "desktophd",
@@ -5316,12 +5351,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 390
+   "count": 397
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 326
+   "count": 328
   },
   {
    "id": "Firefox",
@@ -5333,22 +5368,22 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 322
+   "count": 324
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 211
+   "count": 215
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 93
+   "count": 94
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 78
+   "count": 80
   },
   {
    "id": "macOS",

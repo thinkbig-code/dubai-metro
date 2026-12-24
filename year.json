@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-24T03:43:58Z",
+ "generated": "2026-12-24T07:30:30Z",
  "start": "2025-12-24",
  "end": "2026-12-25",
  "total": {
-  "total": 1685,
-  "total_events": 612,
-  "total_utc": 1685,
+  "total": 1694,
+  "total_events": 613,
+  "total_utc": 1694,
   "stats": [
    {
     "day": "2025-12-24",
@@ -10308,7 +10308,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 585
+    "monthly": 594
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 29
+    "weekly": 38
    },
    {
     "day": "2026-12-24",
@@ -10984,11 +10984,11 @@
      0,
      0,
      0,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
+     5,
+     1,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 9
    },
    {
     "day": "2026-12-25",
@@ -11042,7 +11042,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 293,
+   "count": 294,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11116,7 +11116,8 @@
     "2026-12-20": 6,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 1
    }
   },
   {
@@ -11124,7 +11125,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 169,
+   "count": 172,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11169,7 +11170,8 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 3
    }
   },
   {
@@ -11631,6 +11633,24 @@
    }
   },
   {
+   "path": "/destinations/american-hospital-dubai",
+   "path_id": 111868353,
+   "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
+   "event": false,
+   "count": 10,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-10-24": 1,
+    "2026-11-04": 1,
+    "2026-12-02": 2,
+    "2026-12-04": 1,
+    "2026-12-08": 1,
+    "2026-12-10": 1,
+    "2026-12-12": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -11681,23 +11701,6 @@
     "2026-12-02": 1,
     "2026-12-20": 1,
     "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/destinations/american-hospital-dubai",
-   "path_id": 111868353,
-   "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-10-24": 1,
-    "2026-11-04": 1,
-    "2026-12-02": 2,
-    "2026-12-04": 1,
-    "2026-12-08": 1,
-    "2026-12-10": 1,
-    "2026-12-12": 1
    }
   },
   {
@@ -12354,6 +12357,18 @@
    }
   },
   {
+   "path": "/stations/atlantis-aquaventure",
+   "path_id": 137738923,
+   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-20": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-world-trade-centre",
    "path_id": 136921503,
    "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
@@ -12745,17 +12760,6 @@
    }
   },
   {
-   "path": "/stations/atlantis-aquaventure",
-   "path_id": 137738923,
-   "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-20": 1
-   }
-  },
-  {
    "path": "/stations/e-and",
    "path_id": 137168285,
    "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
@@ -13094,6 +13098,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-creek-harbour",
+   "path_id": 113271576,
+   "title": "Dubai Creek Harbour Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "map_station_click/adcb/-",
    "path_id": 111993562,
    "title": "en|home|phone",
@@ -13386,6 +13401,26 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/stadium",
+   "path_id": 138929111,
+   "title": "Stadium Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
+   }
+  },
+  {
+   "path": "geo/outside/eand",
+   "path_id": 138917832,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
    }
   },
   {
@@ -15109,16 +15144,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-creek-harbour",
-   "path_id": 113271576,
-   "title": "Dubai Creek Harbour Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-20": 1
-   }
-  },
-  {
    "path": "route_from_station_click/atlantis/-",
    "path_id": 112806271,
    "title": "en",
@@ -16141,9 +16166,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1073,
-  "events_total": 612,
-  "goatcounter_total_with_events": 1685,
+  "visits": 1081,
+  "events_total": 613,
+  "goatcounter_total_with_events": 1694,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16227,7 +16252,8 @@
    "2026-12-20": 19,
    "2026-12-21": 17,
    "2026-12-22": 25,
-   "2026-12-23": 23
+   "2026-12-23": 23,
+   "2026-12-24": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16331,7 +16357,7 @@
    "ok": 63,
    "fail": 7,
    "far": 24,
-   "outside": 2
+   "outside": 3
   },
   "visitors_new_return": {
    "new": 115,
@@ -16492,7 +16518,7 @@
    },
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 81
+    "count": 82
    },
    {
     "name": "dubaimetro.fyi",
@@ -16570,7 +16596,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 152
+    "count": 155
    },
    {
     "name": "(direct or unknown)",
@@ -16777,6 +16803,20 @@
     "count": 1
    }
   ],
+  "/destinations/american-hospital-dubai": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -16813,20 +16853,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/american-hospital-dubai": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
    },
    {
     "name": "chatgpt.com",
@@ -17175,6 +17201,12 @@
     "count": 1
    }
   ],
+  "/stations/atlantis-aquaventure": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/dubai-world-trade-centre": [
    {
     "name": "Google",
@@ -17229,12 +17261,6 @@
    {
     "name": "chatgpt.com",
     "count": 1
-   }
-  ],
-  "/destinations/jbr": [
-   {
-    "name": "Google",
-    "count": 3
    }
   ]
  },
@@ -17408,7 +17434,7 @@
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 81
+    "count": 82
    },
    {
     "path": "/map",
@@ -17481,15 +17507,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/american-hospital-dubai",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 1
    },
    {
     "path": "/destinations/dubai-police-general-headquarters",
-    "count": 1
-   },
-   {
-    "path": "/destinations/american-hospital-dubai",
     "count": 1
    },
    {
@@ -17508,7 +17534,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 152
+    "count": 155
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17567,6 +17593,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/american-hospital-dubai",
+    "count": 7
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 7
    },
@@ -17585,10 +17615,6 @@
    {
     "path": "/destinations/canadian-specialist-hospital",
     "count": 7
-   },
-   {
-    "path": "/destinations/american-hospital-dubai",
-    "count": 6
    },
    {
     "path": "/destinations/jw-marriott-marquis-dubai",
@@ -17655,11 +17681,11 @@
     "count": 3
    },
    {
-    "path": "/destinations/dubai-world-trade-centre",
+    "path": "/stations/atlantis-aquaventure",
     "count": 3
    },
    {
-    "path": "/destinations/jbr",
+    "path": "/destinations/dubai-world-trade-centre",
     "count": 3
    },
    {
@@ -17934,7 +17960,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 604,
+   "count": 611,
    "ref_scheme": "g"
   },
   {
@@ -18019,7 +18045,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1529
+   "count": 1538
   },
   {
    "id": "rus",
@@ -18106,7 +18132,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1260
+   "count": 1269
   },
   {
    "id": "US",
@@ -18353,7 +18379,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1236
+   "count": 1242
   },
   {
    "id": "tablet",
@@ -18363,7 +18389,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 347
+   "count": 350
   },
   {
    "id": "desktophd",
@@ -18380,12 +18406,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 982
+   "count": 989
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 693
+   "count": 695
   },
   {
    "id": "Firefox",
@@ -18401,22 +18427,22 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 679
+   "count": 681
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 561
+   "count": 565
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 236
+   "count": 237
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 114
+   "count": 116
   },
   {
    "id": "macOS",
