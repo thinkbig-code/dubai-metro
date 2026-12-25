@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T11:07:16Z",
+ "generated": "2026-12-25T17:56:39Z",
  "start": "2026-11-25",
  "end": "2026-12-26",
  "total": {
-  "total": 747,
-  "total_events": 217,
-  "total_utc": 747,
+  "total": 753,
+  "total_events": 218,
+  "total_utc": 753,
   "stats": [
    {
     "day": "2026-11-25",
@@ -219,7 +219,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 628
+    "monthly": 634
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 72
+    "weekly": 78
    },
    {
     "day": "2026-12-24",
@@ -934,16 +934,16 @@
      2,
      0,
      0,
+     3,
      0,
      0,
-     0,
-     0,
-     0,
+     2,
+     1,
      0,
      0,
      0
     ],
-    "daily": 12
+    "daily": 18
    },
    {
     "day": "2026-12-26",
@@ -1020,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 78,
+   "count": 79,
    "daily": {
     "2026-11-25": 3,
     "2026-11-26": 1,
@@ -1047,7 +1047,7 @@
     "2026-12-22": 5,
     "2026-12-23": 5,
     "2026-12-24": 6,
-    "2026-12-25": 2
+    "2026-12-25": 3
    }
   },
   {
@@ -1225,7 +1225,7 @@
    "path_id": 121584169,
    "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
    "event": false,
-   "count": 9,
+   "count": 10,
    "daily": {
     "2026-12-02": 1,
     "2026-12-03": 1,
@@ -1233,7 +1233,8 @@
     "2026-12-08": 1,
     "2026-12-13": 2,
     "2026-12-17": 2,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -1270,6 +1271,23 @@
    }
   },
   {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 9,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-06": 1,
+    "2026-12-09": 1,
+    "2026-12-16": 2,
+    "2026-12-18": 1,
+    "2026-12-20": 1,
+    "2026-12-24": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/stations/max",
    "path_id": 136148310,
    "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
@@ -1298,22 +1316,6 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 8,
-   "daily": {
-    "2026-11-26": 1,
-    "2026-12-06": 1,
-    "2026-12-09": 1,
-    "2026-12-16": 2,
-    "2026-12-18": 1,
-    "2026-12-20": 1,
-    "2026-12-24": 1
    }
   },
   {
@@ -1770,6 +1772,18 @@
    }
   },
   {
+   "path": "/stations/al-fardan-exchange",
+   "path_id": 130711837,
+   "title": "Al Fardan Exchange Metro Station, Dubai: Red Line (formerly Al Khail)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-15": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/al-sabkha-abra-station",
    "path_id": 128027206,
    "title": "Al Sabkha Abra Station Metro Station: Baniyas Square, 7 min walk",
@@ -1864,6 +1878,17 @@
    }
   },
   {
+   "path": "/stations/dubai-airport-free-zone",
+   "path_id": 139018612,
+   "title": "Dubai Airport Free Zone Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-24": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/stations/e-and",
    "path_id": 137168285,
    "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
@@ -1947,17 +1972,6 @@
    "count": 2,
    "daily": {
     "2026-12-04": 1,
-    "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/stations/al-fardan-exchange",
-   "path_id": 130711837,
-   "title": "Al Fardan Exchange Metro Station, Dubai: Red Line (formerly Al Khail)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-02": 1,
     "2026-12-15": 1
    }
   },
@@ -2203,6 +2217,16 @@
    }
   },
   {
+   "path": "/stations/jumeirah-beach-residence-1",
+   "path_id": 139251511,
+   "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/al-seef",
    "path_id": 139171316,
    "title": "Al Seef, Textile Souk and Bur Dubai abra Metro Station: BurJuman",
@@ -2220,16 +2244,6 @@
    "count": 1,
    "daily": {
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/stations/dubai-airport-free-zone",
-   "path_id": 139018612,
-   "title": "Dubai Airport Free Zone Metro Station, Dubai: Green Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-24": 1
    }
   },
   {
@@ -3695,9 +3709,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 530,
-  "events_total": 217,
-  "goatcounter_total_with_events": 747,
+  "visits": 535,
+  "events_total": 218,
+  "goatcounter_total_with_events": 753,
   "page_loads_by_day": {
    "2026-11-25": 21,
    "2026-11-26": 11,
@@ -3729,7 +3743,7 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 11
+   "2026-12-25": 16
   },
   "visitor_days_by_day": {
    "2026-11-26": 2,
@@ -3754,14 +3768,15 @@
    "2026-12-21": 4,
    "2026-12-22": 1,
    "2026-12-23": 2,
-   "2026-12-24": 1
+   "2026-12-24": 1,
+   "2026-12-25": 1
   },
-  "visitor_days": 50,
-  "return_rate": 0.16,
+  "visitor_days": 51,
+  "return_rate": 0.176,
   "routes": 25,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.4,
+  "routes_per_visitor_day": 0.41,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.158,
@@ -3788,7 +3803,7 @@
   },
   "visitors_new_return": {
    "new": 42,
-   "return": 8
+   "return": 9
   },
   "top_routes": [
    {
@@ -4007,7 +4022,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 64
+    "count": 65
    },
    {
     "name": "(direct or unknown)",
@@ -4085,7 +4100,7 @@
   "/destinations/dubai-festival-city-mall": [
    {
     "name": "Google",
-    "count": 6
+    "count": 7
    },
    {
     "name": "(direct or unknown)",
@@ -4446,6 +4461,20 @@
     "count": 1
    }
   ],
+  "/stations/al-fardan-exchange": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/al-sabkha-abra-station": [
    {
     "name": "(direct or unknown)",
@@ -4500,6 +4529,12 @@
     "count": 3
    }
   ],
+  "/stations/dubai-airport-free-zone": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/stations/e-and": [
    {
     "name": "Google",
@@ -4536,22 +4571,6 @@
    {
     "name": "Google",
     "count": 1
-   }
-  ],
-  "/stations/al-fardan-exchange": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/destinations/safa-park": [
-   {
-    "name": "Google",
-    "count": 2
    }
   ]
  },
@@ -4684,6 +4703,10 @@
     "count": 1
    },
    {
+    "path": "/stations/al-fardan-exchange",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-sabkha-abra-station",
     "count": 1
    },
@@ -4693,10 +4716,6 @@
    },
    {
     "path": "/destinations/karama-market",
-    "count": 1
-   },
-   {
-    "path": "/stations/al-fardan-exchange",
     "count": 1
    }
   ],
@@ -4717,7 +4736,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 64
+    "count": 65
    },
    {
     "path": "/destinations/times-square-center",
@@ -4753,7 +4772,7 @@
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
-    "count": 6
+    "count": 7
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
@@ -4876,6 +4895,10 @@
     "count": 2
    },
    {
+    "path": "/stations/dubai-airport-free-zone",
+    "count": 2
+   },
+   {
     "path": "/stations/e-and",
     "count": 2
    },
@@ -4888,10 +4911,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/safa-park",
-    "count": 2
-   },
-   {
     "path": "/destinations/city-centre-deira",
     "count": 1
    },
@@ -4901,6 +4920,10 @@
    },
    {
     "path": "/destinations/dewa-head-office",
+    "count": 1
+   },
+   {
+    "path": "/stations/al-fardan-exchange",
     "count": 1
    },
    {
@@ -5109,7 +5132,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 339,
+   "count": 344,
    "ref_scheme": "g"
   },
   {
@@ -5170,7 +5193,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 657
+   "count": 663
   },
   {
    "id": "rus",
@@ -5237,7 +5260,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 507
+   "count": 512
   },
   {
    "id": "US",
@@ -5252,7 +5275,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 24
+   "count": 25
   },
   {
    "id": "CH",
@@ -5384,7 +5407,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 555
+   "count": 561
   },
   {
    "id": "tablet",
@@ -5411,12 +5434,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 407
+   "count": 412
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 336
+   "count": 337
   },
   {
    "id": "Firefox",
@@ -5428,12 +5451,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 332
+   "count": 333
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 225
+   "count": 230
   },
   {
    "id": "Windows",

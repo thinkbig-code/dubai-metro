@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T11:08:32Z",
+ "generated": "2026-12-25T17:57:51Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 1728,
-  "total_events": 617,
-  "total_utc": 1728,
+  "total": 1734,
+  "total_events": 618,
+  "total_utc": 1734,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 628
+    "monthly": 634
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 43
+    "weekly": 49
    },
    {
     "day": "2026-12-25",
@@ -10993,16 +10993,16 @@
      2,
      0,
      0,
+     3,
      0,
      0,
-     0,
-     0,
-     0,
+     2,
+     1,
      0,
      0,
      0
     ],
-    "daily": 12
+    "daily": 18
    },
    {
     "day": "2026-12-26",
@@ -11126,7 +11126,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 177,
+   "count": 178,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11173,7 +11173,7 @@
     "2026-12-22": 5,
     "2026-12-23": 5,
     "2026-12-24": 6,
-    "2026-12-25": 2
+    "2026-12-25": 3
    }
   },
   {
@@ -11413,7 +11413,7 @@
    "path_id": 110878762,
    "title": "en",
    "event": true,
-   "count": 22,
+   "count": 23,
    "daily": {
     "2026-10-10": 1,
     "2026-11-01": 1,
@@ -11434,7 +11434,8 @@
     "2026-12-16": 2,
     "2026-12-18": 1,
     "2026-12-20": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -11571,6 +11572,25 @@
    }
   },
   {
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-11-20": 1,
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 2,
+    "2026-12-17": 2,
+    "2026-12-23": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -11585,24 +11605,6 @@
     "2026-12-19": 2,
     "2026-12-21": 1,
     "2026-12-22": 2,
-    "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-11-13": 1,
-    "2026-11-20": 1,
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1,
-    "2026-12-13": 2,
-    "2026-12-17": 2,
     "2026-12-23": 1
    }
   },
@@ -12491,6 +12493,18 @@
    }
   },
   {
+   "path": "/stations/al-fardan-exchange",
+   "path_id": 130711837,
+   "title": "Al Fardan Exchange Metro Station, Dubai: Red Line (formerly Al Khail)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-15": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/al-sabkha-abra-station",
    "path_id": 128027206,
    "title": "Al Sabkha Abra Station Metro Station: Baniyas Square, 7 min walk",
@@ -12788,6 +12802,17 @@
    }
   },
   {
+   "path": "/stations/dubai-airport-free-zone",
+   "path_id": 139018612,
+   "title": "Dubai Airport Free Zone Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-24": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/stations/e-and",
    "path_id": 137168285,
    "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
@@ -12871,17 +12896,6 @@
    "count": 2,
    "daily": {
     "2026-12-04": 1,
-    "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/stations/al-fardan-exchange",
-   "path_id": 130711837,
-   "title": "Al Fardan Exchange Metro Station, Dubai: Red Line (formerly Al Khail)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-02": 1,
     "2026-12-15": 1
    }
   },
@@ -13443,6 +13457,16 @@
    }
   },
   {
+   "path": "/stations/jumeirah-beach-residence-1",
+   "path_id": 139251511,
+   "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/al-seef",
    "path_id": 139171316,
    "title": "Al Seef, Textile Souk and Bur Dubai abra Metro Station: BurJuman",
@@ -13460,16 +13484,6 @@
    "count": 1,
    "daily": {
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/stations/dubai-airport-free-zone",
-   "path_id": 139018612,
-   "title": "Dubai Airport Free Zone Metro Station, Dubai: Green Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-24": 1
    }
   },
   {
@@ -16215,9 +16229,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1111,
-  "events_total": 617,
-  "goatcounter_total_with_events": 1728,
+  "visits": 1116,
+  "events_total": 618,
+  "goatcounter_total_with_events": 1734,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16303,7 +16317,7 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 11
+   "2026-12-25": 16
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16366,10 +16380,11 @@
    "2026-12-21": 4,
    "2026-12-22": 1,
    "2026-12-23": 2,
-   "2026-12-24": 1
+   "2026-12-24": 1,
+   "2026-12-25": 1
   },
-  "visitor_days": 137,
-  "return_rate": 0.161,
+  "visitor_days": 138,
+  "return_rate": 0.167,
   "routes": 80,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -16412,7 +16427,7 @@
   },
   "visitors_new_return": {
    "new": 115,
-   "return": 22
+   "return": 23
   },
   "top_routes": [
    {
@@ -16647,7 +16662,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 158
+    "count": 159
    },
    {
     "name": "(direct or unknown)",
@@ -16794,24 +16809,10 @@
     "count": 1
    }
   ],
-  "/destinations/jebel-ali-free-zone": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   }
-  ],
   "/destinations/dubai-festival-city-mall": [
    {
     "name": "Google",
-    "count": 8
+    "count": 9
    },
    {
     "name": "(direct or unknown)",
@@ -16823,6 +16824,20 @@
    },
    {
     "name": "duckduckgo.com",
+    "count": 1
+   }
+  ],
+  "/destinations/jebel-ali-free-zone": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -17581,7 +17596,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 158
+    "count": 159
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17620,15 +17635,15 @@
     "count": 11
    },
    {
+    "path": "/destinations/dubai-festival-city-mall",
+    "count": 9
+   },
+   {
     "path": "/destinations/aster-hospital-al-qusais",
     "count": 9
    },
    {
     "path": "/destinations/jebel-ali-free-zone",
-    "count": 8
-   },
-   {
-    "path": "/destinations/dubai-festival-city-mall",
     "count": 8
    },
    {
@@ -18003,7 +18018,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 631,
+   "count": 636,
    "ref_scheme": "g"
   },
   {
@@ -18088,7 +18103,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1571
+   "count": 1577
   },
   {
    "id": "rus",
@@ -18180,7 +18195,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1295
+   "count": 1300
   },
   {
    "id": "US",
@@ -18195,7 +18210,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 48
+   "count": 49
   },
   {
    "id": "GB",
@@ -18432,7 +18447,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1272
+   "count": 1278
   },
   {
    "id": "tablet",
@@ -18459,12 +18474,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1009
+   "count": 1014
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 709
+   "count": 710
   },
   {
    "id": "Firefox",
@@ -18480,12 +18495,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 695
+   "count": 696
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 581
+   "count": 586
   },
   {
    "id": "Windows",
