@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T03:23:21Z",
+ "generated": "2026-12-25T07:43:43Z",
  "start": "2026-11-25",
  "end": "2026-12-26",
  "total": {
-  "total": 740,
+  "total": 744,
   "total_events": 217,
-  "total_utc": 740,
+  "total_utc": 744,
   "stats": [
    {
     "day": "2026-11-25",
@@ -219,7 +219,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 621
+    "monthly": 625
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 65
+    "weekly": 69
    },
    {
     "day": "2026-12-24",
@@ -928,7 +928,7 @@
      0,
      0,
      0,
-     0,
+     4,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 5
+    "daily": 9
    },
    {
     "day": "2026-12-26",
@@ -1020,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 76,
+   "count": 77,
    "daily": {
     "2026-11-25": 3,
     "2026-11-26": 1,
@@ -1046,7 +1046,8 @@
     "2026-12-21": 3,
     "2026-12-22": 5,
     "2026-12-23": 5,
-    "2026-12-24": 6
+    "2026-12-24": 6,
+    "2026-12-25": 1
    }
   },
   {
@@ -1126,6 +1127,27 @@
    }
   },
   {
+   "path": "/destinations/st-mary-s-catholic-church",
+   "path_id": 111037420,
+   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-12-01": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 2,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-13": 1,
+    "2026-12-17": 1,
+    "2026-12-20": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-25": 2
+   }
+  },
+  {
    "path": "/destinations/etihad-rail-dubai",
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
@@ -1143,26 +1165,6 @@
     "2026-12-17": 1,
     "2026-12-22": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/destinations/st-mary-s-catholic-church",
-   "path_id": 111037420,
-   "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-12-01": 1,
-    "2026-12-04": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 2,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-13": 1,
-    "2026-12-17": 1,
-    "2026-12-20": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1
    }
   },
   {
@@ -1599,6 +1601,19 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-al-qusais",
+   "path_id": 116157918,
+   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-07": 1,
+    "2026-12-22": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/stations",
    "path_id": 115021481,
    "title": "Dubai Metro Stations: Full List with Old and New Names",
@@ -1823,18 +1838,6 @@
     "2026-12-03": 1,
     "2026-12-23": 1,
     "2026-12-24": 1
-   }
-  },
-  {
-   "path": "/destinations/aster-hospital-al-qusais",
-   "path_id": 116157918,
-   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-07": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -3682,9 +3685,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 523,
+  "visits": 527,
   "events_total": 217,
-  "goatcounter_total_with_events": 740,
+  "goatcounter_total_with_events": 744,
   "page_loads_by_day": {
    "2026-11-25": 21,
    "2026-11-26": 11,
@@ -3716,7 +3719,7 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 4
+   "2026-12-25": 8
   },
   "visitor_days_by_day": {
    "2026-11-26": 2,
@@ -4009,6 +4012,10 @@
     "count": 1
    },
    {
+    "name": "chatgpt.com",
+    "count": 1
+   },
+   {
     "name": "dubaimetro.fyi/destinations/times-square-center",
     "count": 1
    }
@@ -4019,6 +4026,12 @@
     "count": 26
    }
   ],
+  "/destinations/st-mary-s-catholic-church": [
+   {
+    "name": "Google",
+    "count": 14
+   }
+  ],
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
@@ -4027,12 +4040,6 @@
    {
     "name": "Yahoo",
     "count": 2
-   }
-  ],
-  "/destinations/st-mary-s-catholic-church": [
-   {
-    "name": "Google",
-    "count": 12
    }
   ],
   "/destinations/jebel-ali-free-zone": [
@@ -4307,6 +4314,12 @@
     "count": 4
    }
   ],
+  "/destinations/aster-hospital-al-qusais": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
   "/stations": [
    {
     "name": "(direct or unknown)",
@@ -4456,12 +4469,6 @@
    }
   ],
   "/destinations/al-barsha-pond-park": [
-   {
-    "name": "Google",
-    "count": 3
-   }
-  ],
-  "/destinations/aster-hospital-al-qusais": [
    {
     "name": "Google",
     "count": 3
@@ -4699,11 +4706,11 @@
     "count": 26
    },
    {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 12
+    "path": "/destinations/st-mary-s-catholic-church",
+    "count": 14
    },
    {
-    "path": "/destinations/st-mary-s-catholic-church",
+    "path": "/destinations/etihad-rail-dubai",
     "count": 12
    },
    {
@@ -4779,6 +4786,10 @@
     "count": 4
    },
    {
+    "path": "/destinations/aster-hospital-al-qusais",
+    "count": 4
+   },
+   {
     "path": "/",
     "count": 3
    },
@@ -4804,10 +4815,6 @@
    },
    {
     "path": "/destinations/al-barsha-pond-park",
-    "count": 3
-   },
-   {
-    "path": "/destinations/aster-hospital-al-qusais",
     "count": 3
    },
    {
@@ -4899,6 +4906,10 @@
    {
     "path": "/ru.html",
     "count": 3
+   },
+   {
+    "path": "/nearest-station",
+    "count": 1
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -5080,7 +5091,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 335,
+   "count": 338,
    "ref_scheme": "g"
   },
   {
@@ -5089,16 +5100,16 @@
    "ref_scheme": "o"
   },
   {
+   "id": "chatgpt.com",
+   "name": "chatgpt.com",
+   "count": 14,
+   "ref_scheme": "c"
+  },
+  {
    "id": "www.bing.com",
    "name": "www.bing.com",
    "count": 13,
    "ref_scheme": "h"
-  },
-  {
-   "id": "chatgpt.com",
-   "name": "chatgpt.com",
-   "count": 13,
-   "ref_scheme": "c"
   },
   {
    "id": "Yahoo",
@@ -5141,7 +5152,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 650
+   "count": 654
   },
   {
    "id": "rus",
@@ -5208,7 +5219,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 500
+   "count": 504
   },
   {
    "id": "US",
@@ -5355,7 +5366,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 550
+   "count": 554
   },
   {
    "id": "tablet",
@@ -5382,12 +5393,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 403
+   "count": 404
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 333
+   "count": 336
   },
   {
    "id": "Firefox",
@@ -5399,12 +5410,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 329
+   "count": 332
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 223
+   "count": 224
   },
   {
    "id": "Windows",

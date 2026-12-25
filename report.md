@@ -1,99 +1,99 @@
 # Search opportunities: dubaimetro.fyi
 
-Updated 2026-12-24. Search data 2026-11-26 to 2026-12-24 (about 2 days behind). Index statuses checked up to 2026-12-24.
+Updated 2026-12-25. Search data 2026-11-27 to 2026-12-25 (about 2 days behind). Index statuses checked up to 2026-12-25.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
-| nearest metro station | 13496 | 4 | 6.1 | /nearest-station/ |
-| nearest metro station to me | 3205 | 1 | 4.8 | /nearest-station/ |
-| near metro station to me | 2527 | 9 | 4.9 | /nearest-station/ |
-| metro station near me | 3876 | 3 | 7.9 | /nearest-station/ |
-| metro near me | 2466 | 3 | 8.1 | /nearest-station/ |
-| near me metro station | 1658 | 1 | 7.7 | /nearest-station/ |
-| al ghubaiba bus station | 1073 | 0 | 8.7 | /destinations/al-ghubaiba-bus-station/ |
-| nearest metro | 728 | 4 | 7.4 | /nearest-station/ |
-| dubai metro station near me | 579 | 0 | 6.4 | / |
-| near metro station | 509 | 1 | 7.0 | /nearest-station/ |
-| nearest metro station near me | 480 | 2 | 6.3 | /nearest-station/ |
-| gold souk metro station | 421 | 1 | 8.3 | /destinations/gold-souk/ |
-| closest metro station to me | 239 | 1 | 5.2 | /nearest-station/ |
-| al ghurair metro station | 118 | 1 | 4.3 | /destinations/al-ghurair-centre/ |
-| closest metro station near me | 219 | 0 | 7.4 | /nearest-station/ |
+| nearest metro station | 13561 | 4 | 6.1 | /nearest-station/ |
+| nearest metro station to me | 3251 | 1 | 4.7 | /nearest-station/ |
+| near metro station to me | 2542 | 9 | 4.9 | /nearest-station/ |
+| metro station near me | 4047 | 4 | 7.9 | /nearest-station/ |
+| metro near me | 2555 | 2 | 8.2 | /nearest-station/ |
+| near me metro station | 1651 | 1 | 7.6 | /nearest-station/ |
+| al ghubaiba bus station | 1069 | 0 | 8.7 | /destinations/al-ghubaiba-bus-station/ |
+| dubai metro station near me | 612 | 0 | 6.5 | / |
+| nearest metro | 722 | 4 | 7.3 | /nearest-station/ |
+| near metro station | 522 | 1 | 6.9 | /nearest-station/ |
+| gold souk metro station | 489 | 1 | 8.0 | /destinations/gold-souk/ |
+| nearest metro station near me | 494 | 2 | 6.2 | /nearest-station/ |
+| closest metro station to me | 240 | 1 | 5.2 | /nearest-station/ |
+| al ghurair metro station | 115 | 1 | 4.3 | /destinations/al-ghurair-centre/ |
+| closest metro station near me | 221 | 0 | 7.3 | /nearest-station/ |
 | dubai festival city metro station | 150 | 0 | 10.0 | /destinations/dubai-festival-city-mall/ |
-| closest metro station | 143 | 0 | 7.9 | /nearest-station/ |
-| dubai festival city mall nearest metro | 138 | 0 | 8.3 | /destinations/dubai-festival-city-mall/ |
-| near metro | 197 | 2 | 6.8 | /nearest-station/ |
-| deira metro station | 127 | 0 | 10.3 | /stations/city-centre-deira/ |
+| closest metro station | 145 | 0 | 7.9 | /nearest-station/ |
+| dubai festival city mall nearest metro | 144 | 0 | 8.2 | /destinations/dubai-festival-city-mall/ |
+| deira metro station | 133 | 0 | 10.3 | /stations/city-centre-deira/ |
+| near metro | 198 | 2 | 6.7 | /nearest-station/ |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| al qiyadah metro station | 241 | 12.1 | /stations/al-qiyadah/ |
-| creek metro station | 152 | 14.8 | /destinations/creek-park/ |
-| deira city center metro | 107 | 10.8 | /destinations/city-centre-deira/ |
-| al jafiliya metro station | 106 | 12.1 | /destinations/gdrfa-immigration-al-jafiliya/ |
-| al barsha metro station | 77 | 11.8 | /destinations/al-barsha-pond-park/ |
-| city centre deira metro station | 63 | 11.1 | /stations/city-centre-deira/ |
-| dewa head office | 56 | 12.2 | /destinations/dewa-head-office/ |
-| deira city centre metro station | 53 | 12.2 | /stations/city-centre-deira/ |
-| al qiyadah police station | 52 | 12.5 | /destinations/dubai-police-general-headquarters/ |
-| city center deira metro | 47 | 11.4 | /destinations/city-centre-deira/ |
-| deira city center metro station | 47 | 11.1 | /stations/city-centre-deira/ |
-| dubai festival city nearest metro station | 43 | 14.1 | /destinations/dubai-festival-city-mall/ |
-| palm gateway monorail station | 39 | 17.0 | /stations/palm-gateway/ |
-| barsha metro station | 36 | 11.6 | /destinations/al-barsha-pond-park/ |
-| al ghubaiba | 34 | 15.1 | /destinations/al-ghubaiba-bus-station/ |
+| al qiyadah metro station | 277 | 11.7 | /stations/al-qiyadah/ |
+| creek metro station | 152 | 14.3 | /destinations/creek-park/ |
+| deira city center metro | 111 | 10.7 | /destinations/city-centre-deira/ |
+| al jafiliya metro station | 104 | 12.2 | /destinations/gdrfa-immigration-al-jafiliya/ |
+| al barsha metro station | 76 | 10.9 | /destinations/al-barsha-pond-park/ |
+| city centre deira metro station | 67 | 11.0 | /stations/city-centre-deira/ |
+| deira city centre metro station | 62 | 11.8 | /stations/city-centre-deira/ |
+| al qiyadah police station | 53 | 12.5 | /destinations/dubai-police-general-headquarters/ |
+| deira city center metro station | 52 | 10.9 | /stations/city-centre-deira/ |
+| city center deira metro | 50 | 11.3 | /destinations/city-centre-deira/ |
+| dewa head office | 44 | 12.2 | /destinations/dewa-head-office/ |
+| dubai festival city nearest metro station | 44 | 14.0 | /destinations/dubai-festival-city-mall/ |
+| palm gateway monorail station | 40 | 16.8 | /stations/palm-gateway/ |
+| barsha metro station | 37 | 11.5 | /destinations/al-barsha-pond-park/ |
+| dubai creek harbour metro station | 37 | 12.7 | /destinations/dubai-creek-harbour/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| /destinations/naif-souk/ | 1031 | 8.3 |
-| /stations/city-centre-deira/ | 1000 | 13.9 |
-| /destinations/al-seef/ | 919 | 9.5 |
-| /destinations/reef-mall/ | 821 | 6.7 |
-| /stations/al-qiyadah/ | 752 | 11.8 |
-| /destinations/dubai-creek-harbour/ | 655 | 14.1 |
-| /destinations/ibn-battuta-mall/ | 418 | 13.8 |
-| /lines/green-line/ | 390 | 31.6 |
-| /destinations/wafi-city/ | 359 | 9.8 |
-| /destinations/dubai-ferry-al-ghubaiba-marine-station/ | 341 | 12.1 |
-| /routes/dubai-airport-to-dubai-mall/ | 331 | 7.7 |
-| /destinations/palm-jumeirah-mall/ | 311 | 14.1 |
-| /stations/stadium/ | 283 | 11.4 |
-| /destinations/burjuman-mall/ | 263 | 22.2 |
-| /destinations/atlantis-the-palm/ | 261 | 7.8 |
+| /destinations/naif-souk/ | 1039 | 8.3 |
+| /stations/city-centre-deira/ | 1038 | 13.7 |
+| /destinations/al-seef/ | 917 | 9.5 |
+| /destinations/reef-mall/ | 819 | 6.8 |
+| /stations/al-qiyadah/ | 804 | 11.6 |
+| /destinations/dubai-creek-harbour/ | 672 | 13.4 |
+| /destinations/ibn-battuta-mall/ | 420 | 13.8 |
+| /lines/green-line/ | 378 | 30.0 |
+| /destinations/wafi-city/ | 375 | 9.9 |
+| /routes/dubai-airport-to-dubai-mall/ | 357 | 7.8 |
+| /destinations/dubai-ferry-al-ghubaiba-marine-station/ | 356 | 12.0 |
+| /destinations/palm-jumeirah-mall/ | 324 | 13.0 |
+| /stations/baniyas-square/ | 273 | 9.5 |
+| /destinations/atlantis-the-palm/ | 268 | 7.9 |
+| /destinations/burjuman-mall/ | 266 | 21.2 |
 
 ## 4. Index
 
 | Page type | Indexed | Not indexed | Not checked yet |
 |---|---|---|---|
 | ar home | 1 | 0 | 0 |
-| en destinations | 80 | 3 | 0 |
+| en destinations | 83 | 0 | 0 |
 | en home | 1 | 0 | 0 |
-| en home-other-language | 6 | 2 | 0 |
+| en home-other-language | 8 | 0 | 0 |
 | en lines | 2 | 0 | 0 |
 | en map | 1 | 0 | 0 |
 | en nearest-station | 1 | 0 | 0 |
 | en palm-monorail | 1 | 0 | 0 |
 | en routes | 1 | 2 | 0 |
 | en rules | 1 | 0 | 0 |
-| en stations | 41 | 28 | 0 |
+| en stations | 57 | 12 | 0 |
 | en tram | 1 | 0 | 0 |
 
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://dubaimetro.fyi/stations/al-qusais/
+https://dubaimetro.fyi/stations/national-paints/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 39332 | 81 |
+| English (top queries) | 40232 | 92 |
 | Arabic (top queries) | 0 | 0 |

@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T03:24:34Z",
+ "generated": "2026-12-25T07:44:51Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 1721,
+  "total": 1725,
   "total_events": 617,
-  "total_utc": 1721,
+  "total_utc": 1725,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 621
+    "monthly": 625
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 36
+    "weekly": 40
    },
    {
     "day": "2026-12-25",
@@ -10987,7 +10987,7 @@
      0,
      0,
      0,
-     0,
+     4,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 5
+    "daily": 9
    },
    {
     "day": "2026-12-26",
@@ -11126,7 +11126,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 175,
+   "count": 176,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11172,7 +11172,8 @@
     "2026-12-21": 3,
     "2026-12-22": 5,
     "2026-12-23": 5,
-    "2026-12-24": 6
+    "2026-12-24": 6,
+    "2026-12-25": 1
    }
   },
   {
@@ -11467,7 +11468,7 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 18,
+   "count": 20,
    "daily": {
     "2026-10-11": 1,
     "2026-10-25": 1,
@@ -11484,7 +11485,8 @@
     "2026-12-17": 1,
     "2026-12-20": 1,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 2
    }
   },
   {
@@ -11675,6 +11677,24 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-al-qusais",
+   "path_id": 116157918,
+   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-28": 1,
+    "2026-10-29": 1,
+    "2026-11-05": 1,
+    "2026-11-16": 1,
+    "2026-11-22": 1,
+    "2026-12-02": 1,
+    "2026-12-07": 1,
+    "2026-12-22": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/aster-hospital-mankhool",
    "path_id": 115758732,
    "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
@@ -11787,23 +11807,6 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/aster-hospital-al-qusais",
-   "path_id": 116157918,
-   "title": "Aster Hospital Al Qusais Metro Station: Dubai Airport Free Zone",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-28": 1,
-    "2026-10-29": 1,
-    "2026-11-05": 1,
-    "2026-11-16": 1,
-    "2026-11-22": 1,
-    "2026-12-02": 1,
-    "2026-12-07": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -16202,9 +16205,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1104,
+  "visits": 1108,
   "events_total": 617,
-  "goatcounter_total_with_events": 1721,
+  "goatcounter_total_with_events": 1725,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16290,7 +16293,7 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 4
+   "2026-12-25": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16653,6 +16656,10 @@
     "count": 1
    },
    {
+    "name": "chatgpt.com",
+    "count": 1
+   },
+   {
     "name": "dubaimetro.fyi/destinations/indian-consulate-dubai",
     "count": 1
    },
@@ -16726,7 +16733,7 @@
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 15
+    "count": 17
    },
    {
     "name": "(direct or unknown)",
@@ -16869,6 +16876,12 @@
     "count": 1
    }
   ],
+  "/destinations/aster-hospital-al-qusais": [
+   {
+    "name": "Google",
+    "count": 9
+   }
+  ],
   "/destinations/aster-hospital-mankhool": [
    {
     "name": "Google",
@@ -16935,12 +16948,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/destinations/aster-hospital-al-qusais": [
-   {
-    "name": "Google",
-    "count": 8
    }
   ],
   "/map": [
@@ -17505,6 +17512,10 @@
     "count": 2
    },
    {
+    "path": "/nearest-station",
+    "count": 1
+   },
+   {
     "path": "/destinations/times-square-center",
     "count": 1
    },
@@ -17576,7 +17587,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 15
+    "count": 17
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
@@ -17591,6 +17602,10 @@
     "count": 11
    },
    {
+    "path": "/destinations/aster-hospital-al-qusais",
+    "count": 9
+   },
+   {
     "path": "/destinations/jebel-ali-free-zone",
     "count": 8
    },
@@ -17600,10 +17615,6 @@
    },
    {
     "path": "/destinations/creek-park",
-    "count": 8
-   },
-   {
-    "path": "/destinations/aster-hospital-al-qusais",
     "count": 8
    },
    {
@@ -17974,7 +17985,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 627,
+   "count": 630,
    "ref_scheme": "g"
   },
   {
@@ -17991,7 +18002,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 41,
+   "count": 42,
    "ref_scheme": "c"
   },
   {
@@ -18059,7 +18070,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1564
+   "count": 1568
   },
   {
    "id": "rus",
@@ -18151,7 +18162,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1288
+   "count": 1292
   },
   {
    "id": "US",
@@ -18403,7 +18414,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1267
+   "count": 1271
   },
   {
    "id": "tablet",
@@ -18430,12 +18441,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1005
+   "count": 1006
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 706
+   "count": 709
   },
   {
    "id": "Firefox",
@@ -18451,12 +18462,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 692
+   "count": 695
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 579
+   "count": 580
   },
   {
    "id": "Windows",
