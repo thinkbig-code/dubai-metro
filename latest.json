@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T17:56:39Z",
+ "generated": "2026-12-25T23:12:32Z",
  "start": "2026-11-25",
  "end": "2026-12-26",
  "total": {
-  "total": 753,
+  "total": 756,
   "total_events": 218,
-  "total_utc": 753,
+  "total_utc": 756,
   "stats": [
    {
     "day": "2026-11-25",
@@ -219,7 +219,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 634
+    "monthly": 637
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 78
+    "weekly": 81
    },
    {
     "day": "2026-12-24",
@@ -941,15 +941,15 @@
      1,
      0,
      0,
-     0
+     2
     ],
-    "daily": 18
+    "daily": 20
    },
    {
     "day": "2026-12-26",
     "hourly": [
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -1131,7 +1131,7 @@
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
    "event": false,
-   "count": 14,
+   "count": 15,
    "daily": {
     "2026-12-01": 1,
     "2026-12-04": 1,
@@ -1144,7 +1144,8 @@
     "2026-12-20": 1,
     "2026-12-23": 1,
     "2026-12-24": 1,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
    }
   },
   {
@@ -1392,6 +1393,19 @@
    }
   },
   {
+   "path": "/destinations/jbr",
+   "path_id": 130931362,
+   "title": "JBR (Jumeirah Beach Residence) Tram Stop: Jumeirah Beach Residence 2",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-10": 1,
+    "2026-12-15": 1,
+    "2026-12-25": 2
+   }
+  },
+  {
    "path": "/stations/sharaf-dg",
    "path_id": 127805294,
    "title": "Sharaf DG Metro Station, Dubai: Green Line (formerly Al Fahidi)",
@@ -1523,19 +1537,6 @@
     "2026-12-13": 1,
     "2026-12-19": 1,
     "2026-12-20": 1
-   }
-  },
-  {
-   "path": "/destinations/jbr",
-   "path_id": 130931362,
-   "title": "JBR (Jumeirah Beach Residence) Tram Stop: Jumeirah Beach Residence 2",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-10": 1,
-    "2026-12-15": 1,
-    "2026-12-25": 1
    }
   },
   {
@@ -1962,6 +1963,17 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-19": 1
+   }
+  },
+  {
+   "path": "/stations/dubai-investment-park",
+   "path_id": 132525242,
+   "title": "Dubai Investment Park Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -3087,16 +3099,6 @@
    }
   },
   {
-   "path": "/stations/dubai-investment-park",
-   "path_id": 132525242,
-   "title": "Dubai Investment Park Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-06": 1
-   }
-  },
-  {
    "path": "route/burjuman/p_dubai_frame",
    "path_id": 131135059,
    "title": "en|landing:destinations-dubai-frame|ok|first_landing",
@@ -3709,9 +3711,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 535,
+  "visits": 538,
   "events_total": 218,
-  "goatcounter_total_with_events": 753,
+  "goatcounter_total_with_events": 756,
   "page_loads_by_day": {
    "2026-11-25": 21,
    "2026-11-26": 11,
@@ -3743,7 +3745,8 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 16
+   "2026-12-25": 18,
+   "2026-12-26": 1
   },
   "visitor_days_by_day": {
    "2026-11-26": 2,
@@ -4054,7 +4057,7 @@
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
-    "count": 14
+    "count": 15
    }
   ],
   "/destinations/etihad-rail-dubai": [
@@ -4201,6 +4204,12 @@
     "count": 2
    }
   ],
+  "/destinations/jbr": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/stations/sharaf-dg": [
    {
     "name": "(direct or unknown)",
@@ -4311,12 +4320,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/jbr": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/stations/al-ghubaiba": [
@@ -4563,13 +4566,13 @@
     "count": 2
    }
   ],
-  "/destinations/karama-market": [
+  "/stations/dubai-investment-park": [
    {
     "name": "(direct or unknown)",
     "count": 1
    },
    {
-    "name": "Google",
+    "name": "chatgpt.com",
     "count": 1
    }
   ]
@@ -4715,7 +4718,7 @@
     "count": 1
    },
    {
-    "path": "/destinations/karama-market",
+    "path": "/stations/dubai-investment-park",
     "count": 1
    }
   ],
@@ -4744,7 +4747,7 @@
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -4787,6 +4790,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/jbr",
+    "count": 5
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
    },
@@ -4808,10 +4815,6 @@
    },
    {
     "path": "/destinations/al-zahra-hospital-dubai",
-    "count": 4
-   },
-   {
-    "path": "/destinations/jbr",
     "count": 4
    },
    {
@@ -4933,10 +4936,6 @@
    {
     "path": "/destinations/ain-dubai",
     "count": 1
-   },
-   {
-    "path": "/destinations/karama-market",
-    "count": 1
    }
   ],
   "chatgpt.com": [
@@ -4962,6 +4961,10 @@
    },
    {
     "path": "/stations/al-fardan-exchange",
+    "count": 1
+   },
+   {
+    "path": "/stations/dubai-investment-park",
     "count": 1
    }
   ],
@@ -5132,12 +5135,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 344,
+   "count": 346,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 188,
+   "count": 189,
    "ref_scheme": "o"
   },
   {
@@ -5193,7 +5196,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 663
+   "count": 666
   },
   {
    "id": "rus",
@@ -5260,12 +5263,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 512
+   "count": 513
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 87
+   "count": 88
   },
   {
    "id": "DE",
@@ -5283,13 +5286,13 @@
    "count": 15
   },
   {
-   "id": "BR",
-   "name": "Brazil",
-   "count": 10
-  },
-  {
    "id": "GB",
    "name": "United Kingdom",
+   "count": 11
+  },
+  {
+   "id": "BR",
+   "name": "Brazil",
    "count": 10
   },
   {
@@ -5407,7 +5410,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 561
+   "count": 563
   },
   {
    "id": "tablet",
@@ -5417,7 +5420,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 161
+   "count": 162
   },
   {
    "id": "desktophd",
@@ -5434,12 +5437,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 412
+   "count": 414
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 337
+   "count": 338
   },
   {
    "id": "Firefox",
@@ -5451,12 +5454,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 333
+   "count": 334
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 230
+   "count": 231
   },
   {
    "id": "Windows",
@@ -5466,7 +5469,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 79
+   "count": 80
   },
   {
    "id": "macOS",
