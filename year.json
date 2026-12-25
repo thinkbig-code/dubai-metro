@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-25T07:44:51Z",
+ "generated": "2026-12-25T11:08:32Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 1725,
+  "total": 1728,
   "total_events": 617,
-  "total_utc": 1725,
+  "total_utc": 1728,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 625
+    "monthly": 628
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 40
+    "weekly": 43
    },
    {
     "day": "2026-12-25",
@@ -10988,9 +10988,9 @@
      0,
      0,
      4,
+     1,
      0,
-     0,
-     0,
+     2,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 12
    },
    {
     "day": "2026-12-26",
@@ -11126,7 +11126,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 176,
+   "count": 177,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11173,7 +11173,7 @@
     "2026-12-22": 5,
     "2026-12-23": 5,
     "2026-12-24": 6,
-    "2026-12-25": 1
+    "2026-12-25": 2
    }
   },
   {
@@ -11974,6 +11974,20 @@
    }
   },
   {
+   "path": "/stations",
+   "path_id": 115021481,
+   "title": "Dubai Metro Stations: Full List with Old and New Names",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-25": 1,
+    "2026-12-04": 1,
+    "2026-12-15": 1,
+    "2026-12-25": 2
+   }
+  },
+  {
    "path": "/destinations/dubai-mall",
    "path_id": 110484997,
    "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
@@ -12121,20 +12135,6 @@
     "2026-12-06": 1,
     "2026-12-08": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/stations",
-   "path_id": 115021481,
-   "title": "Dubai Metro Stations: Full List with Old and New Names",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-25": 1,
-    "2026-12-04": 1,
-    "2026-12-15": 1,
-    "2026-12-25": 1
    }
   },
   {
@@ -13440,6 +13440,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/destinations/al-seef",
+   "path_id": 139171316,
+   "title": "Al Seef, Textile Souk and Bur Dubai abra Metro Station: BurJuman",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
    }
   },
   {
@@ -16205,9 +16215,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1108,
+  "visits": 1111,
   "events_total": 617,
-  "goatcounter_total_with_events": 1725,
+  "goatcounter_total_with_events": 1728,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16293,7 +16303,7 @@
    "2026-12-22": 25,
    "2026-12-23": 23,
    "2026-12-24": 27,
-   "2026-12-25": 8
+   "2026-12-25": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16645,7 +16655,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 2
+    "count": 3
    },
    {
     "name": "Yahoo",
@@ -17070,6 +17080,28 @@
     "count": 1
    }
   ],
+  "/stations": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations/mina-seyahi",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-mall": [
    {
     "name": "Google",
@@ -17134,24 +17166,6 @@
    {
     "name": "Google",
     "count": 5
-   }
-  ],
-  "/stations": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/etihad-rail-dubai",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations/mina-seyahi",
-    "count": 1
    }
   ],
   "/destinations/dubai-land-department": [
@@ -17468,6 +17482,10 @@
    {
     "path": "/map",
     "count": 1
+   },
+   {
+    "path": "/stations",
+    "count": 1
    }
   ],
   "dubaimetro.fyi": [
@@ -17773,7 +17791,7 @@
    },
    {
     "path": "/nearest-station",
-    "count": 2
+    "count": 3
    },
    {
     "path": "/zh.html",
@@ -17985,7 +18003,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 630,
+   "count": 631,
    "ref_scheme": "g"
   },
   {
@@ -18008,7 +18026,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 36,
+   "count": 37,
    "ref_scheme": "h"
   },
   {
@@ -18070,7 +18088,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1568
+   "count": 1571
   },
   {
    "id": "rus",
@@ -18162,7 +18180,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1292
+   "count": 1295
   },
   {
    "id": "US",
@@ -18414,7 +18432,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1271
+   "count": 1272
   },
   {
    "id": "tablet",
@@ -18424,7 +18442,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 352
+   "count": 354
   },
   {
    "id": "desktophd",
@@ -18441,7 +18459,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1006
+   "count": 1009
   },
   {
    "id": "Safari",
@@ -18467,12 +18485,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 580
+   "count": 581
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 238
+   "count": 240
   },
   {
    "id": "Linux",
