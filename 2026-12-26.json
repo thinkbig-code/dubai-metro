@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-26T16:39:53Z",
+ "generated": "2026-12-26T20:28:57Z",
  "start": "2026-11-26",
  "end": "2026-12-27",
  "total": {
-  "total": 755,
+  "total": 756,
   "total_events": 220,
-  "total_utc": 754,
+  "total_utc": 755,
   "stats": [
    {
     "day": "2026-11-26",
@@ -189,7 +189,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 661
+    "monthly": 662
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 76
+    "weekly": 77
    },
    {
     "day": "2026-12-25",
@@ -941,9 +941,9 @@
      1,
      0,
      0,
-     0
+     1
     ],
-    "daily": 25
+    "daily": 26
    },
    {
     "day": "2026-12-27",
@@ -1448,6 +1448,20 @@
    }
   },
   {
+   "path": "/destinations/international-modern-hospital",
+   "path_id": 118056711,
+   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-13": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -1563,19 +1577,6 @@
     "2026-12-14": 2,
     "2026-12-15": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/international-modern-hospital",
-   "path_id": 118056711,
-   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1,
-    "2026-12-13": 1
    }
   },
   {
@@ -3721,9 +3722,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 535,
+  "visits": 536,
   "events_total": 220,
-  "goatcounter_total_with_events": 755,
+  "goatcounter_total_with_events": 756,
   "page_loads_by_day": {
    "2026-11-26": 10,
    "2026-11-27": 9,
@@ -3755,7 +3756,7 @@
    "2026-12-23": 23,
    "2026-12-24": 27,
    "2026-12-25": 18,
-   "2026-12-26": 20
+   "2026-12-26": 21
   },
   "visitor_days_by_day": {
    "2026-11-26": 1,
@@ -4270,6 +4271,12 @@
     "count": 1
    }
   ],
+  "/destinations/international-modern-hospital": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -4350,12 +4357,6 @@
    {
     "name": "Google",
     "count": 1
-   }
-  ],
-  "/destinations/international-modern-hospital": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/destinations/aster-hospital-al-qusais": [
@@ -4832,6 +4833,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/international-modern-hospital",
+    "count": 5
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
    },
@@ -4845,10 +4850,6 @@
    },
    {
     "path": "/destinations/zabeel-park",
-    "count": 4
-   },
-   {
-    "path": "/destinations/international-modern-hospital",
     "count": 4
    },
    {
@@ -5187,7 +5188,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 342,
+   "count": 343,
    "ref_scheme": "g"
   },
   {
@@ -5248,7 +5249,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 665
+   "count": 666
   },
   {
    "id": "rus",
@@ -5315,7 +5316,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 511
+   "count": 512
   },
   {
    "id": "US",
@@ -5472,7 +5473,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 560
+   "count": 561
   },
   {
    "id": "tablet",
@@ -5504,7 +5505,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 335
+   "count": 336
   },
   {
    "id": "Firefox",
@@ -5516,7 +5517,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 331
+   "count": 332
   },
   {
    "id": "Android",

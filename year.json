@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-26T16:40:56Z",
+ "generated": "2026-12-26T20:30:02Z",
  "start": "2025-12-26",
  "end": "2026-12-27",
  "total": {
-  "total": 1761,
+  "total": 1762,
   "total_events": 623,
-  "total_utc": 1761,
+  "total_utc": 1762,
   "stats": [
    {
     "day": "2025-12-26",
@@ -10249,7 +10249,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 661
+    "monthly": 662
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 45
+    "weekly": 46
    },
    {
     "day": "2026-12-26",
@@ -11001,9 +11001,9 @@
      1,
      0,
      0,
-     0
+     1
     ],
-    "daily": 25
+    "daily": 26
    },
    {
     "day": "2026-12-27",
@@ -11708,6 +11708,24 @@
    }
   },
   {
+   "path": "/destinations/international-modern-hospital",
+   "path_id": 118056711,
+   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-11-03": 1,
+    "2026-11-09": 1,
+    "2026-11-11": 1,
+    "2026-11-18": 1,
+    "2026-11-27": 1,
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-13": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -11837,23 +11855,6 @@
     "2026-11-14": 1,
     "2026-12-16": 1,
     "2026-12-18": 2
-   }
-  },
-  {
-   "path": "/destinations/international-modern-hospital",
-   "path_id": 118056711,
-   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-11-03": 1,
-    "2026-11-09": 1,
-    "2026-11-11": 1,
-    "2026-11-18": 1,
-    "2026-11-27": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1,
-    "2026-12-13": 1
    }
   },
   {
@@ -16278,9 +16279,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1138,
+  "visits": 1139,
   "events_total": 623,
-  "goatcounter_total_with_events": 1761,
+  "goatcounter_total_with_events": 1762,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16367,7 +16368,7 @@
    "2026-12-23": 23,
    "2026-12-24": 27,
    "2026-12-25": 18,
-   "2026-12-26": 20
+   "2026-12-26": 21
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16962,6 +16963,16 @@
     "count": 9
    }
   ],
+  "/destinations/international-modern-hospital": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -17057,16 +17068,6 @@
    },
    {
     "name": "openai",
-    "count": 1
-   }
-  ],
-  "/destinations/international-modern-hospital": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "(direct or unknown)",
     "count": 1
    }
   ],
@@ -17508,15 +17509,15 @@
     "count": 1
    },
    {
+    "path": "/destinations/international-modern-hospital",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 1
    },
    {
     "path": "/destinations/dubai-police-general-headquarters",
-    "count": 1
-   },
-   {
-    "path": "/destinations/international-modern-hospital",
     "count": 1
    },
    {
@@ -17710,6 +17711,10 @@
     "count": 8
    },
    {
+    "path": "/destinations/international-modern-hospital",
+    "count": 8
+   },
+   {
     "path": "/",
     "count": 7
    },
@@ -17731,10 +17736,6 @@
    },
    {
     "path": "/destinations/dubai-police-general-headquarters",
-    "count": 7
-   },
-   {
-    "path": "/destinations/international-modern-hospital",
     "count": 7
    },
    {
@@ -18087,7 +18088,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 649,
+   "count": 650,
    "ref_scheme": "g"
   },
   {
@@ -18172,7 +18173,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1604
+   "count": 1605
   },
   {
    "id": "rus",
@@ -18264,7 +18265,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1323
+   "count": 1324
   },
   {
    "id": "US",
@@ -18516,7 +18517,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1297
+   "count": 1298
   },
   {
    "id": "tablet",
@@ -18548,7 +18549,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 722
+   "count": 723
   },
   {
    "id": "Firefox",
@@ -18564,7 +18565,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 708
+   "count": 709
   },
   {
    "id": "Android",
