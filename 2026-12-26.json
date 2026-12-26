@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-26T07:21:14Z",
+ "generated": "2026-12-26T10:38:15Z",
  "start": "2026-11-26",
  "end": "2026-12-27",
  "total": {
-  "total": 737,
+  "total": 743,
   "total_events": 218,
-  "total_utc": 736,
+  "total_utc": 742,
   "stats": [
    {
     "day": "2026-11-26",
@@ -189,7 +189,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 643
+    "monthly": 649
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 58
+    "weekly": 64
    },
    {
     "day": "2026-12-25",
@@ -929,9 +929,9 @@
      2,
      4,
      0,
-     0,
-     0,
-     0,
+     1,
+     3,
+     2,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 13
    },
    {
     "day": "2026-12-27",
@@ -1084,7 +1084,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 21,
+   "count": 22,
    "daily": {
     "2026-11-28": 1,
     "2026-12-04": 1,
@@ -1098,7 +1098,8 @@
     "2026-12-19": 2,
     "2026-12-20": 1,
     "2026-12-22": 4,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -1170,7 +1171,7 @@
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
    "event": false,
-   "count": 11,
+   "count": 12,
    "daily": {
     "2026-11-28": 1,
     "2026-11-30": 2,
@@ -1179,7 +1180,28 @@
     "2026-12-19": 2,
     "2026-12-21": 1,
     "2026-12-22": 2,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-02": 1,
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 1,
+    "2026-12-26": 2
    }
   },
   {
@@ -1213,25 +1235,6 @@
     "2026-12-17": 2,
     "2026-12-23": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-02": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 1
    }
   },
   {
@@ -1752,6 +1755,18 @@
    }
   },
   {
+   "path": "/stations/danube",
+   "path_id": 128694026,
+   "title": "Danube Metro Station, Dubai: Red Line (formerly Jebel Ali Industrial)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-12-15": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/destinations/al-sabkha-abra-station",
    "path_id": 128027206,
    "title": "Al Sabkha Abra Station Metro Station: Baniyas Square, 7 min walk",
@@ -1855,6 +1870,18 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-08": 2
+   }
+  },
+  {
+   "path": "/lines/green-line",
+   "path_id": 111066360,
+   "title": "Dubai Metro Green Line: Stations, Map and Hours",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-10": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -2000,17 +2027,6 @@
    }
   },
   {
-   "path": "/stations/danube",
-   "path_id": 128694026,
-   "title": "Danube Metro Station, Dubai: Red Line (formerly Jebel Ali Industrial)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-12-15": 1
-   }
-  },
-  {
    "path": "/destinations/dubai-media-city",
    "path_id": 124832871,
    "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
@@ -2128,17 +2144,6 @@
    "count": 2,
    "daily": {
     "2026-12-15": 2
-   }
-  },
-  {
-   "path": "/lines/green-line",
-   "path_id": 111066360,
-   "title": "Dubai Metro Green Line: Stations, Map and Hours",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-10": 1
    }
   },
   {
@@ -3690,9 +3695,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 519,
+  "visits": 525,
   "events_total": 218,
-  "goatcounter_total_with_events": 737,
+  "goatcounter_total_with_events": 743,
   "page_loads_by_day": {
    "2026-11-26": 10,
    "2026-11-27": 9,
@@ -3724,7 +3729,7 @@
    "2026-12-23": 23,
    "2026-12-24": 27,
    "2026-12-25": 18,
-   "2026-12-26": 4
+   "2026-12-26": 10
   },
   "visitor_days_by_day": {
    "2026-11-26": 1,
@@ -4030,7 +4035,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 21
+    "count": 22
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -4060,7 +4065,13 @@
    },
    {
     "name": "www.bing.com",
-    "count": 1
+    "count": 2
+   }
+  ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 12
    }
   ],
   "/stations/equiti": [
@@ -4089,12 +4100,6 @@
    {
     "name": "duckduckgo.com",
     "count": 1
-   }
-  ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 10
    }
   ],
   "/destinations/rashid-hospital": [
@@ -4447,6 +4452,20 @@
     "count": 1
    }
   ],
+  "/stations/danube": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/destinations/al-sabkha-abra-station": [
    {
     "name": "(direct or unknown)",
@@ -4501,6 +4520,20 @@
     "count": 3
    }
   ],
+  "/lines/green-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   }
+  ],
   "/ar.html": [
    {
     "name": "(direct or unknown)",
@@ -4532,22 +4565,6 @@
    },
    {
     "name": "dubaimetro.fyi/destinations/saudi-german-hospital-dubai",
-    "count": 1
-   }
-  ],
-  "/stations/oud-metha": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
-  "/stations/dubai-investment-park": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ]
@@ -4685,15 +4702,19 @@
     "count": 1
    },
    {
+    "path": "/stations/danube",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-sabkha-abra-station",
     "count": 1
    },
    {
-    "path": "/destinations/dubai-internet-city",
+    "path": "/lines/green-line",
     "count": 1
    },
    {
-    "path": "/stations/dubai-investment-park",
+    "path": "/destinations/dubai-internet-city",
     "count": 1
    }
   ],
@@ -4718,19 +4739,19 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 21
+    "count": 22
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
     "count": 15
    },
    {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 11
+    "path": "/destinations/meena-bazaar",
+    "count": 12
    },
    {
-    "path": "/destinations/meena-bazaar",
-    "count": 10
+    "path": "/destinations/etihad-rail-dubai",
+    "count": 11
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -4885,10 +4906,6 @@
     "count": 2
    },
    {
-    "path": "/stations/oud-metha",
-    "count": 2
-   },
-   {
     "path": "/destinations/city-centre-deira",
     "count": 1
    },
@@ -4905,11 +4922,19 @@
     "count": 1
    },
    {
+    "path": "/stations/danube",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-sabkha-abra-station",
     "count": 1
    },
    {
     "path": "/destinations/ain-dubai",
+    "count": 1
+   },
+   {
+    "path": "/lines/green-line",
     "count": 1
    }
   ],
@@ -4939,7 +4964,7 @@
     "count": 1
    },
    {
-    "path": "/stations/dubai-investment-park",
+    "path": "/stations/danube",
     "count": 1
    }
   ],
@@ -4961,11 +4986,11 @@
     "count": 3
    },
    {
-    "path": "/",
-    "count": 1
+    "path": "/destinations/jebel-ali-free-zone",
+    "count": 2
    },
    {
-    "path": "/destinations/jebel-ali-free-zone",
+    "path": "/",
     "count": 1
    },
    {
@@ -5081,6 +5106,10 @@
    {
     "path": "/stations/sharaf-dg",
     "count": 1
+   },
+   {
+    "path": "/lines/green-line",
+    "count": 1
    }
   ],
   "dubaimetro.fyi/map": [
@@ -5106,7 +5135,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 331,
+   "count": 336,
    "ref_scheme": "g"
   },
   {
@@ -5117,7 +5146,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 14,
+   "count": 15,
    "ref_scheme": "h"
   },
   {
@@ -5167,7 +5196,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 647
+   "count": 653
   },
   {
    "id": "rus",
@@ -5234,7 +5263,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 495
+   "count": 501
   },
   {
    "id": "US",
@@ -5381,7 +5410,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 549
+   "count": 553
   },
   {
    "id": "tablet",
@@ -5391,7 +5420,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 157
+   "count": 159
   },
   {
    "id": "desktophd",
@@ -5408,12 +5437,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 403
+   "count": 407
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 330
+   "count": 332
   },
   {
    "id": "Firefox",
@@ -5425,17 +5454,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 326
+   "count": 328
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 225
+   "count": 227
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 90
+   "count": 92
   },
   {
    "id": "Linux",
