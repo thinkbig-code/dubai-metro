@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-26T03:24:46Z",
+ "generated": "2026-12-26T07:22:16Z",
  "start": "2025-12-26",
  "end": "2026-12-27",
  "total": {
-  "total": 1737,
-  "total_events": 618,
-  "total_utc": 1737,
+  "total": 1743,
+  "total_events": 621,
+  "total_utc": 1743,
   "stats": [
    {
     "day": "2025-12-26",
@@ -10249,7 +10249,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 637
+    "monthly": 643
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 21
+    "weekly": 27
    },
    {
     "day": "2026-12-26",
@@ -10986,8 +10986,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     2,
+     4,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 1
+    "daily": 7
    },
    {
     "day": "2026-12-27",
@@ -11043,7 +11043,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 298,
+   "count": 299,
    "daily": {
     "2026-10-01": 6,
     "2026-10-02": 23,
@@ -11119,7 +11119,8 @@
     "2026-12-22": 1,
     "2026-12-23": 5,
     "2026-12-24": 4,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -11182,7 +11183,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 115,
+   "count": 116,
    "daily": {
     "2026-10-08": 7,
     "2026-10-09": 6,
@@ -11238,7 +11239,8 @@
     "2026-12-20": 3,
     "2026-12-21": 4,
     "2026-12-22": 1,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-26": 1
    }
   },
   {
@@ -11717,6 +11719,23 @@
    }
   },
   {
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-01": 1,
+    "2026-11-02": 1,
+    "2026-12-04": 1,
+    "2026-12-08": 2,
+    "2026-12-16": 1,
+    "2026-12-22": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/destinations/museum-of-the-future",
    "path_id": 111942261,
    "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
@@ -11749,6 +11768,23 @@
     "2026-12-02": 1,
     "2026-12-20": 1,
     "2026-12-23": 1
+   }
+  },
+  {
+   "path": "/lines/red-line",
+   "path_id": 111681936,
+   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-12": 1,
+    "2026-10-16": 1,
+    "2026-10-22": 1,
+    "2026-11-25": 1,
+    "2026-12-02": 1,
+    "2026-12-07": 2,
+    "2026-12-23": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -11814,22 +11850,6 @@
    }
   },
   {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-01": 1,
-    "2026-11-02": 1,
-    "2026-12-04": 1,
-    "2026-12-08": 2,
-    "2026-12-16": 1,
-    "2026-12-22": 1
-   }
-  },
-  {
    "path": "/destinations/jw-marriott-marquis-dubai",
    "path_id": 113368505,
    "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
@@ -11842,22 +11862,6 @@
     "2026-11-22": 1,
     "2026-12-02": 1,
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/lines/red-line",
-   "path_id": 111681936,
-   "title": "Dubai Metro Red Line: Stations, Expo Branch, Map and Hours",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-12": 1,
-    "2026-10-16": 1,
-    "2026-10-22": 1,
-    "2026-11-25": 1,
-    "2026-12-02": 1,
-    "2026-12-07": 2,
-    "2026-12-23": 1
    }
   },
   {
@@ -12376,6 +12380,19 @@
    }
   },
   {
+   "path": "route_to_station_click/moe/-",
+   "path_id": 110313000,
+   "title": "en",
+   "event": true,
+   "count": 4,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-11-14": 1,
+    "2026-12-14": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "place/p_dubai_mall/from",
    "path_id": 109724714,
    "title": "ru|name",
@@ -12765,18 +12782,6 @@
     "2026-10-08": 1,
     "2026-10-15": 1,
     "2026-11-13": 1
-   }
-  },
-  {
-   "path": "route_to_station_click/moe/-",
-   "path_id": 110313000,
-   "title": "en",
-   "event": true,
-   "count": 3,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-11-14": 1,
-    "2026-12-14": 1
    }
   },
   {
@@ -13467,6 +13472,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "station_link/at/moe",
+   "path_id": 139382976,
+   "title": "en|landing:lines-red-line",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-26": 1
    }
   },
   {
@@ -16232,9 +16247,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1119,
-  "events_total": 618,
-  "goatcounter_total_with_events": 1737,
+  "visits": 1122,
+  "events_total": 621,
+  "goatcounter_total_with_events": 1743,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16321,7 +16336,7 @@
    "2026-12-23": 23,
    "2026-12-24": 27,
    "2026-12-25": 18,
-   "2026-12-26": 1
+   "2026-12-26": 4
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16385,10 +16400,11 @@
    "2026-12-22": 1,
    "2026-12-23": 2,
    "2026-12-24": 1,
-   "2026-12-25": 1
+   "2026-12-25": 1,
+   "2026-12-26": 1
   },
-  "visitor_days": 138,
-  "return_rate": 0.167,
+  "visitor_days": 139,
+  "return_rate": 0.165,
   "routes": 80,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -16430,7 +16446,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 115,
+   "new": 116,
    "return": 23
   },
   "top_routes": [
@@ -16619,6 +16635,10 @@
     "count": 2
    },
    {
+    "name": "dubaimetro.fyi/lines/red-line",
+    "count": 2
+   },
+   {
     "name": "dubaimetro.fyi/destinations/american-hospital-dubai",
     "count": 2
    },
@@ -16632,10 +16652,6 @@
    },
    {
     "name": "web.telegram.org",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/lines/red-line",
     "count": 1
    },
    {
@@ -16925,6 +16941,24 @@
     "count": 1
    }
   ],
+  "/map": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
+    "count": 1
+   }
+  ],
   "/destinations/museum-of-the-future": [
    {
     "name": "Google",
@@ -16946,6 +16980,28 @@
    },
    {
     "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
+  "/lines/red-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "dubaimetro.fyi/lines/green-line",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/map",
     "count": 1
    }
   ],
@@ -16979,24 +17035,6 @@
     "count": 1
    }
   ],
-  "/map": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi/nearest-station",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations",
-    "count": 1
-   }
-  ],
   "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
@@ -17008,24 +17046,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/lines/red-line": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi/lines/green-line",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/pakistan-consulate-dubai",
     "count": 1
    }
   ],
@@ -17389,6 +17409,10 @@
     "count": 3
    },
    {
+    "path": "/map",
+    "count": 3
+   },
+   {
     "path": "/stations/max",
     "count": 3
    },
@@ -17418,10 +17442,6 @@
    },
    {
     "path": "/destinations/museum-of-the-future",
-    "count": 2
-   },
-   {
-    "path": "/map",
     "count": 2
    },
    {
@@ -17723,11 +17743,11 @@
     "count": 5
    },
    {
-    "path": "/stations/max",
+    "path": "/map",
     "count": 4
    },
    {
-    "path": "/map",
+    "path": "/stations/max",
     "count": 4
    },
    {
@@ -17853,6 +17873,12 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi/lines/red-line": [
+   {
+    "path": "/",
+    "count": 2
+   }
+  ],
   "dubaimetro.fyi/destinations/american-hospital-dubai": [
    {
     "path": "/",
@@ -17909,12 +17935,6 @@
     "count": 1
    }
   ],
-  "dubaimetro.fyi/lines/red-line": [
-   {
-    "path": "/",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/destinations/dubai-municipality-head-office": [
    {
     "path": "/",
@@ -17963,12 +17983,6 @@
     "count": 1
    }
   ],
-  "openai": [
-   {
-    "path": "/stations/max",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/stations": [
    {
     "path": "/map",
@@ -17996,6 +18010,18 @@
    },
    {
     "path": "/lines/green-line",
+    "count": 1
+   }
+  ],
+  "dubaimetro.fyi/map": [
+   {
+    "path": "/lines/red-line",
+    "count": 1
+   }
+  ],
+  "openai": [
+   {
+    "path": "/stations/max",
     "count": 1
    }
   ],
@@ -18027,7 +18053,7 @@
   },
   {
    "name": "",
-   "count": 526,
+   "count": 527,
    "ref_scheme": "o"
   },
   {
@@ -18107,7 +18133,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1580
+   "count": 1586
   },
   {
    "id": "rus",
@@ -18199,7 +18225,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1301
+   "count": 1307
   },
   {
    "id": "US",
@@ -18451,7 +18477,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1280
+   "count": 1286
   },
   {
    "id": "tablet",
@@ -18483,7 +18509,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 711
+   "count": 717
   },
   {
    "id": "Firefox",
@@ -18499,7 +18525,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 697
+   "count": 703
   },
   {
    "id": "Android",
