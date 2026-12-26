@@ -297,6 +297,26 @@ ul.links{padding-inline-start:18px}
 """
 
 
+
+# Temporary, dated event advisory. Keep regular route data, times and fares unchanged.
+NYE_2027_PAGES = {
+    'destinations/dubai-mall/', 'destinations/burj-khalifa/',
+    'stations/burj-khalifa-dubai-mall/',
+    'routes/dubai-airport-to-dubai-mall/', 'routes/dubai-marina-to-dubai-mall/',
+}
+
+
+def nye_2027_advisory():
+    return """<aside class="warn" id="nye-2027-advisory" aria-label="New Year's Eve metro travel advisory" style="overflow-wrap:anywhere">
+<strong>New Year’s Eve travel: 31 December 2026 – 2 January 2027</strong>
+<p style="margin:6px 0">Burj Khalifa/Dubai Mall metro station is scheduled to close to passengers at <b>17:00 on 31 December</b>, or earlier if capacity is reached. Do not rely on boarding or leaving the metro there during the closure.</p>
+<p style="margin:6px 0">For Downtown, consider <a href="{ROOT}stations/business-bay/">Business Bay</a> or <a href="{ROOT}stations/financial-centre/">Financial Centre</a>. Follow on-site signs and staff instructions; walking routes and access gates may change with crowd controls.</p>
+<p style="margin:6px 0">Red and Green Line metro services are scheduled to run continuously from <b>05:00 on 31 December to 01:00 on 2 January</b> (Dubai time). This does not confirm access to every station. The normal routes and times below are not a New Year’s Eve timetable.</p>
+<p style="margin:6px 0 0;font-size:13px">Plan announced for New Year 2027; check current instructions before travel: <a href="https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/dubai-completes-preparations-for-new-year-2027-celebrations-with-comprehensive-security-and-service-plans">RTA service hours</a> · <a href="https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm">reported station closure</a> · <a href="https://mydubainewyear.emaar.com/en/faq/">Emaar event access</a>.</p>
+</aside>
+<script>if(Date.now() >= Date.parse('2027-01-02T01:00:00+04:00')) document.getElementById('nye-2027-advisory').hidden = true;</script>"""
+
+
 def frame(path, title, desc, body, crumbs, ld_extra=None, og_image='og-image.png'):
     depth = path.count('/')
     root = '../' * depth
@@ -308,6 +328,8 @@ def frame(path, title, desc, body, crumbs, ld_extra=None, og_image='og-image.png
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}]
     if ld_extra:
         ld.append(ld_extra)
+    if path in NYE_2027_PAGES:
+        body = body.replace('</h1>', '</h1>\n' + nye_2027_advisory(), 1)
     body = body.replace('{ROOT}', root)
     return f'''<!doctype html>
 <html lang="en">
