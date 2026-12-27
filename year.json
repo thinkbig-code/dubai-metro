@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T07:22:13Z",
+ "generated": "2026-12-27T14:01:18Z",
  "start": "2025-12-27",
  "end": "2026-12-28",
  "total": {
-  "total": 1765,
+  "total": 1771,
   "total_events": 623,
-  "total_utc": 1765,
+  "total_utc": 1771,
   "stats": [
    {
     "day": "2025-12-27",
@@ -10219,7 +10219,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 665
+    "monthly": 671
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 26,
-    "weekly": 29
+    "weekly": 35
    },
    {
     "day": "2026-12-27",
@@ -10989,13 +10989,13 @@
      0,
      0,
      1,
-     1,
+     2,
+     3,
      0,
      0,
      0,
      0,
-     0,
-     0,
+     2,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 9
    },
    {
     "day": "2026-12-28",
@@ -11128,7 +11128,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 178,
+   "count": 179,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11175,7 +11175,8 @@
     "2026-12-22": 5,
     "2026-12-23": 5,
     "2026-12-24": 6,
-    "2026-12-25": 3
+    "2026-12-25": 3,
+    "2026-12-27": 1
    }
   },
   {
@@ -11709,6 +11710,21 @@
    }
   },
   {
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-12-15": 2,
+    "2026-12-17": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 2,
+    "2026-12-24": 2,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/destinations/international-modern-hospital",
    "path_id": 118056711,
    "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
@@ -11828,20 +11844,6 @@
     "2026-12-07": 2,
     "2026-12-23": 1,
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-12-15": 2,
-    "2026-12-17": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 2,
-    "2026-12-24": 2
    }
   },
   {
@@ -12131,6 +12133,20 @@
    }
   },
   {
+   "path": "/destinations/gold-souk",
+   "path_id": 119878633,
+   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-07": 1,
+    "2026-12-19": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/zh.html",
    "path_id": 119628872,
    "title": "迪拜地铁互动线路图：地铁、有轨电车、棕榈岛单轨",
@@ -12299,19 +12315,6 @@
     "2026-11-27": 1,
     "2026-12-05": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/destinations/gold-souk",
-   "path_id": 119878633,
-   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-07": 1,
-    "2026-12-19": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1
    }
   },
   {
@@ -12842,6 +12845,17 @@
     "2026-10-07": 1,
     "2026-10-08": 1,
     "2026-11-14": 1
+   }
+  },
+  {
+   "path": "/stations/jumeirah-beach-residence-1",
+   "path_id": 139251511,
+   "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-25": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -13489,6 +13503,26 @@
    }
   },
   {
+   "path": "/stations/world-trade-centre",
+   "path_id": 139747666,
+   "title": "World Trade Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-27": 1
+   }
+  },
+  {
+   "path": "/stations/adcb",
+   "path_id": 139674314,
+   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "route/p_dxb_airport_terminal_3/p_times_square_center",
    "path_id": 139446616,
    "title": "en|landing:destinations-times-square-center|ok|first_landing",
@@ -13516,16 +13550,6 @@
    "count": 1,
    "daily": {
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "/stations/jumeirah-beach-residence-1",
-   "path_id": 139251511,
-   "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-25": 1
    }
   },
   {
@@ -16281,9 +16305,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1142,
+  "visits": 1148,
   "events_total": 623,
-  "goatcounter_total_with_events": 1765,
+  "goatcounter_total_with_events": 1771,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16371,7 +16395,7 @@
    "2026-12-24": 27,
    "2026-12-25": 18,
    "2026-12-26": 21,
-   "2026-12-27": 3
+   "2026-12-27": 9
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16717,7 +16741,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 159
+    "count": 160
    },
    {
     "name": "(direct or unknown)",
@@ -16966,6 +16990,20 @@
     "count": 1
    }
   ],
+  "/stations/max": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "openai",
+    "count": 1
+   }
+  ],
   "/destinations/international-modern-hospital": [
    {
     "name": "Google",
@@ -17057,20 +17095,6 @@
    },
    {
     "name": "dubaimetro.fyi/map",
-    "count": 1
-   }
-  ],
-  "/stations/max": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "openai",
     "count": 1
    }
   ],
@@ -17244,6 +17268,12 @@
     "count": 2
    }
   ],
+  "/destinations/gold-souk": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/zh.html": [
    {
     "name": "(direct or unknown)",
@@ -17316,12 +17346,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/gold-souk": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/destinations/coca-cola-arena": [
@@ -17448,11 +17472,11 @@
     "count": 3
    },
    {
-    "path": "/map",
+    "path": "/stations/max",
     "count": 3
    },
    {
-    "path": "/stations/max",
+    "path": "/map",
     "count": 3
    },
    {
@@ -17659,7 +17683,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 159
+    "count": 160
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17762,6 +17786,10 @@
     "count": 5
    },
    {
+    "path": "/stations/max",
+    "count": 5
+   },
+   {
     "path": "/destinations/wafi-city",
     "count": 5
    },
@@ -17771,6 +17799,10 @@
    },
    {
     "path": "/destinations/zabeel-park",
+    "count": 5
+   },
+   {
+    "path": "/destinations/gold-souk",
     "count": 5
    },
    {
@@ -17787,14 +17819,6 @@
    },
    {
     "path": "/map",
-    "count": 4
-   },
-   {
-    "path": "/stations/max",
-    "count": 4
-   },
-   {
-    "path": "/destinations/gold-souk",
     "count": 4
    },
    {
@@ -18026,6 +18050,12 @@
     "count": 1
    }
   ],
+  "openai": [
+   {
+    "path": "/stations/max",
+    "count": 1
+   }
+  ],
   "dubaimetro.fyi/stations": [
    {
     "path": "/map",
@@ -18062,12 +18092,6 @@
     "count": 1
    }
   ],
-  "openai": [
-   {
-    "path": "/stations/max",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/stations/mina-seyahi": [
    {
     "path": "/stations",
@@ -18091,7 +18115,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 653,
+   "count": 659,
    "ref_scheme": "g"
   },
   {
@@ -18176,7 +18200,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1608
+   "count": 1614
   },
   {
    "id": "rus",
@@ -18268,7 +18292,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1327
+   "count": 1332
   },
   {
    "id": "US",
@@ -18496,6 +18520,11 @@
    "count": 1
   },
   {
+   "id": "PH",
+   "name": "Philippines",
+   "count": 1
+  },
+  {
    "id": "SE",
    "name": "Sweden",
    "count": 1
@@ -18509,18 +18538,13 @@
    "id": "TH",
    "name": "Thailand",
    "count": 1
-  },
-  {
-   "id": "TW",
-   "name": "Taiwan",
-   "count": 1
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 1301
+   "count": 1305
   },
   {
    "id": "tablet",
@@ -18530,12 +18554,12 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 361
+   "count": 362
   },
   {
    "id": "desktophd",
    "name": "",
-   "count": 33
+   "count": 34
   },
   {
    "id": "unknown",
@@ -18547,12 +18571,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1031
+   "count": 1035
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 724
+   "count": 726
   },
   {
    "id": "Firefox",
@@ -18568,17 +18592,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 710
+   "count": 712
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 596
+   "count": 598
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 245
+   "count": 246
   },
   {
    "id": "Linux",
@@ -18588,7 +18612,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 92
+   "count": 93
   },
   {
    "id": "Chrome OS",
