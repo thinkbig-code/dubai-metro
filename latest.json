@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T19:10:23Z",
+ "generated": "2026-12-27T23:16:56Z",
  "start": "2026-11-27",
  "end": "2026-12-28",
  "total": {
-  "total": 756,
+  "total": 759,
   "total_events": 219,
-  "total_utc": 756,
+  "total_utc": 759,
   "stats": [
    {
     "day": "2026-11-27",
@@ -159,7 +159,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 676
+    "monthly": 679
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 60
+    "weekly": 63
    },
    {
     "day": "2026-12-26",
@@ -948,8 +948,8 @@
    {
     "day": "2026-12-28",
     "hourly": [
-     0,
-     0,
+     1,
+     2,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3
    }
   ]
  },
@@ -1419,6 +1419,21 @@
    }
   },
   {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-16": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/al-ghubaiba",
    "path_id": 130646383,
    "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
@@ -1510,20 +1525,6 @@
     "2026-12-07": 2,
     "2026-12-23": 1,
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-16": 1,
-    "2026-12-17": 1,
-    "2026-12-18": 1
    }
   },
   {
@@ -2152,6 +2153,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-creek-harbour",
+   "path_id": 113271576,
+   "title": "Dubai Creek Harbour Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-24": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/destinations/gdrfa-immigration-al-jafiliya",
    "path_id": 113030966,
    "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
@@ -2236,6 +2248,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/ibn-battuta",
+   "path_id": 139828453,
+   "title": "Ibn Battuta Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
    }
   },
   {
@@ -3539,16 +3561,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-creek-harbour",
-   "path_id": 113271576,
-   "title": "Dubai Creek Harbour Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-24": 1
-   }
-  },
-  {
    "path": "/destinations/dubai-land-department",
    "path_id": 112493634,
    "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
@@ -3721,9 +3733,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 537,
+  "visits": 540,
   "events_total": 219,
-  "goatcounter_total_with_events": 756,
+  "goatcounter_total_with_events": 759,
   "page_loads_by_day": {
    "2026-11-27": 6,
    "2026-11-28": 14,
@@ -3755,7 +3767,8 @@
    "2026-12-24": 27,
    "2026-12-25": 18,
    "2026-12-26": 21,
-   "2026-12-27": 14
+   "2026-12-27": 14,
+   "2026-12-28": 3
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -4249,6 +4262,20 @@
     "count": 1
    }
   ],
+  "/destinations/atlantis-the-palm": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/stations/al-ghubaiba": [
    {
     "name": "(direct or unknown)",
@@ -4309,16 +4336,6 @@
    {
     "name": "dubaimetro.fyi/map",
     "count": 1
-   }
-  ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "dubaimetro.fyi",
-    "count": 2
    }
   ],
   "/ru.html": [
@@ -4935,6 +4952,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 1
+   },
+   {
     "path": "/stations/al-ghubaiba",
     "count": 1
    },
@@ -5158,7 +5179,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 349,
+   "count": 352,
    "ref_scheme": "g"
   },
   {
@@ -5213,7 +5234,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 666
+   "count": 669
   },
   {
    "id": "rus",
@@ -5285,12 +5306,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 515
+   "count": 517
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 86
+   "count": 87
   },
   {
    "id": "DE",
@@ -5447,7 +5468,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 564
+   "count": 566
   },
   {
    "id": "tablet",
@@ -5457,7 +5478,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 161
+   "count": 162
   },
   {
    "id": "desktophd",
@@ -5474,12 +5495,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 415
+   "count": 416
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 337
+   "count": 339
   },
   {
    "id": "Firefox",
@@ -5491,7 +5512,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 333
+   "count": 335
   },
   {
    "id": "Android",
@@ -5501,7 +5522,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 93
+   "count": 94
   },
   {
    "id": "Linux",
