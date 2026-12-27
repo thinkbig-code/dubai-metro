@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T00:06:27Z",
+ "generated": "2026-12-27T06:36:43Z",
  "start": "2026-11-27",
  "end": "2026-12-28",
  "total": {
-  "total": 743,
+  "total": 744,
   "total_events": 219,
-  "total_utc": 743,
+  "total_utc": 744,
   "stats": [
    {
     "day": "2026-11-27",
@@ -159,7 +159,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 663
+    "monthly": 664
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 47
+    "weekly": 48
    },
    {
     "day": "2026-12-26",
@@ -928,7 +928,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 1
+    "daily": 2
    },
    {
     "day": "2026-12-28",
@@ -1207,7 +1207,7 @@
    "path_id": 129366355,
    "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
    "event": false,
-   "count": 10,
+   "count": 11,
    "daily": {
     "2026-11-29": 1,
     "2026-12-01": 1,
@@ -1218,7 +1218,7 @@
     "2026-12-12": 1,
     "2026-12-19": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
    }
   },
   {
@@ -3692,9 +3692,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 524,
+  "visits": 525,
   "events_total": 219,
-  "goatcounter_total_with_events": 743,
+  "goatcounter_total_with_events": 744,
   "page_loads_by_day": {
    "2026-11-27": 6,
    "2026-11-28": 14,
@@ -3726,7 +3726,7 @@
    "2026-12-24": 27,
    "2026-12-25": 18,
    "2026-12-26": 21,
-   "2026-12-27": 1
+   "2026-12-27": 2
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -4081,7 +4081,7 @@
   "/destinations/creek-park": [
    {
     "name": "Google",
-    "count": 10
+    "count": 11
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -4743,7 +4743,7 @@
    },
    {
     "path": "/destinations/creek-park",
-    "count": 10
+    "count": 11
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -5123,7 +5123,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 337,
+   "count": 338,
    "ref_scheme": "g"
   },
   {
@@ -5178,7 +5178,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 654
+   "count": 655
   },
   {
    "id": "rus",
@@ -5245,7 +5245,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 503
+   "count": 504
   },
   {
    "id": "US",
@@ -5402,7 +5402,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 554
+   "count": 555
   },
   {
    "id": "tablet",
@@ -5434,7 +5434,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 333
+   "count": 334
   },
   {
    "id": "Firefox",
@@ -5446,7 +5446,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 329
+   "count": 330
   },
   {
    "id": "Android",
