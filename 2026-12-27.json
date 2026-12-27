@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T06:36:43Z",
+ "generated": "2026-12-27T07:21:04Z",
  "start": "2026-11-27",
  "end": "2026-12-28",
  "total": {
-  "total": 744,
+  "total": 745,
   "total_events": 219,
-  "total_utc": 744,
+  "total_utc": 745,
   "stats": [
    {
     "day": "2026-11-27",
@@ -159,7 +159,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 664
+    "monthly": 665
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 48
+    "weekly": 49
    },
    {
     "day": "2026-12-26",
@@ -929,7 +929,7 @@
      0,
      0,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 3
    },
    {
     "day": "2026-12-28",
@@ -1416,6 +1416,20 @@
    }
   },
   {
+   "path": "/destinations/zabeel-park",
+   "path_id": 129103234,
+   "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-15": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-hospital",
    "path_id": 120769817,
    "title": "Dubai Hospital Metro Station: Salah Al Din (Green Line)",
@@ -1533,19 +1547,6 @@
     "2026-11-30": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/zabeel-park",
-   "path_id": 129103234,
-   "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 1
    }
   },
   {
@@ -3692,9 +3693,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 525,
+  "visits": 526,
   "events_total": 219,
-  "goatcounter_total_with_events": 744,
+  "goatcounter_total_with_events": 745,
   "page_loads_by_day": {
    "2026-11-27": 6,
    "2026-11-28": 14,
@@ -3726,7 +3727,7 @@
    "2026-12-24": 27,
    "2026-12-25": 18,
    "2026-12-26": 21,
-   "2026-12-27": 2
+   "2026-12-27": 3
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -4216,6 +4217,12 @@
     "count": 1
    }
   ],
+  "/destinations/zabeel-park": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/destinations/dubai-hospital": [
    {
     "name": "Google",
@@ -4296,12 +4303,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/zabeel-park": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/stations/sharaf-dg": [
@@ -4778,6 +4779,10 @@
     "count": 5
    },
    {
+    "path": "/destinations/zabeel-park",
+    "count": 5
+   },
+   {
     "path": "/destinations/international-modern-hospital",
     "count": 5
    },
@@ -4795,10 +4800,6 @@
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/zabeel-park",
     "count": 4
    },
    {
@@ -5123,7 +5124,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 338,
+   "count": 339,
    "ref_scheme": "g"
   },
   {
@@ -5178,7 +5179,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 655
+   "count": 656
   },
   {
    "id": "rus",
@@ -5245,7 +5246,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 504
+   "count": 505
   },
   {
    "id": "US",
@@ -5402,7 +5403,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 555
+   "count": 556
   },
   {
    "id": "tablet",
@@ -5429,7 +5430,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 406
+   "count": 407
   },
   {
    "id": "Safari",
@@ -5451,7 +5452,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 228
+   "count": 229
   },
   {
    "id": "Windows",
