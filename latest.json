@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T13:59:58Z",
+ "generated": "2026-12-27T19:10:23Z",
  "start": "2026-11-27",
  "end": "2026-12-28",
  "total": {
-  "total": 751,
+  "total": 756,
   "total_events": 219,
-  "total_utc": 751,
+  "total_utc": 756,
   "stats": [
    {
     "day": "2026-11-27",
@@ -159,7 +159,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 671
+    "monthly": 676
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 20,
-    "weekly": 55
+    "weekly": 60
    },
    {
     "day": "2026-12-26",
@@ -936,14 +936,14 @@
      0,
      0,
      2,
+     1,
+     1,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0
+     1
     ],
-    "daily": 9
+    "daily": 14
    },
    {
     "day": "2026-12-28",
@@ -1285,6 +1285,22 @@
    }
   },
   {
+   "path": "/destinations/indian-consulate-dubai",
+   "path_id": 112289662,
+   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1,
+    "2026-12-21": 1,
+    "2026-12-24": 2,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "visit/return/-",
    "path_id": 110878762,
    "title": "en",
@@ -1298,21 +1314,6 @@
     "2026-12-20": 1,
     "2026-12-24": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/destinations/indian-consulate-dubai",
-   "path_id": 112289662,
-   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1,
-    "2026-12-21": 1,
-    "2026-12-24": 2
    }
   },
   {
@@ -1415,6 +1416,20 @@
     "2026-12-10": 1,
     "2026-12-21": 1,
     "2026-12-26": 1
+   }
+  },
+  {
+   "path": "/stations/al-ghubaiba",
+   "path_id": 130646383,
+   "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-12": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -1526,19 +1541,6 @@
    }
   },
   {
-   "path": "/stations/al-ghubaiba",
-   "path_id": 130646383,
-   "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1,
-    "2026-12-12": 1
-   }
-  },
-  {
    "path": "/palm-monorail",
    "path_id": 129445581,
    "title": "Palm Monorail: Is It Running? Stations and Fares",
@@ -1549,6 +1551,19 @@
     "2026-11-30": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
+   }
+  },
+  {
+   "path": "/stations/danube",
+   "path_id": 128694026,
+   "title": "Danube Metro Station, Dubai: Red Line (formerly Jebel Ali Industrial)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-12-15": 1,
+    "2026-12-26": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -1665,6 +1680,18 @@
    }
   },
   {
+   "path": "/stations/e-and",
+   "path_id": 137168285,
+   "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-17": 1,
+    "2026-12-21": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-world-trade-centre",
    "path_id": 136921503,
    "title": "Dubai World Trade Centre Metro Station: World Trade Centre (Red Line)",
@@ -1756,18 +1783,6 @@
     "2026-12-02": 1,
     "2026-12-15": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/stations/danube",
-   "path_id": 128694026,
-   "title": "Danube Metro Station, Dubai: Red Line (formerly Jebel Ali Industrial)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-12-15": 1,
-    "2026-12-26": 1
    }
   },
   {
@@ -1886,6 +1901,16 @@
    }
   },
   {
+   "path": "/stations/world-trade-centre",
+   "path_id": 139747666,
+   "title": "World Trade Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-27": 2
+   }
+  },
+  {
    "path": "/stations/jumeirah-beach-residence-1",
    "path_id": 139251511,
    "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
@@ -1905,17 +1930,6 @@
    "daily": {
     "2026-12-24": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/stations/e-and",
-   "path_id": 137168285,
-   "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-17": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -2222,16 +2236,6 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/stations/world-trade-centre",
-   "path_id": 139747666,
-   "title": "World Trade Centre Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-27": 1
    }
   },
   {
@@ -3717,9 +3721,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 532,
+  "visits": 537,
   "events_total": 219,
-  "goatcounter_total_with_events": 751,
+  "goatcounter_total_with_events": 756,
   "page_loads_by_day": {
    "2026-11-27": 6,
    "2026-11-28": 14,
@@ -3751,7 +3755,7 @@
    "2026-12-24": 27,
    "2026-12-25": 18,
    "2026-12-26": 21,
-   "2026-12-27": 9
+   "2026-12-27": 14
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -4171,6 +4175,10 @@
     "count": 1
    },
    {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
     "name": "chatgpt.com",
     "count": 1
    }
@@ -4238,6 +4246,16 @@
    },
    {
     "name": "dubaimetro.fyi",
+    "count": 1
+   }
+  ],
+  "/stations/al-ghubaiba": [
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "Google",
     "count": 1
    }
   ],
@@ -4313,12 +4331,6 @@
     "count": 2
    }
   ],
-  "/stations/al-ghubaiba": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   }
-  ],
   "/palm-monorail": [
    {
     "name": "(direct or unknown)",
@@ -4327,6 +4339,20 @@
    {
     "name": "Google",
     "count": 2
+   }
+  ],
+  "/stations/danube": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
    }
   ],
   "/stations/sharaf-dg": [
@@ -4407,6 +4433,12 @@
     "count": 3
    }
   ],
+  "/stations/e-and": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/dubai-world-trade-centre": [
    {
     "name": "Google",
@@ -4464,20 +4496,6 @@
    }
   ],
   "/stations/al-fardan-exchange": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/stations/danube": [
    {
     "name": "(direct or unknown)",
     "count": 1
@@ -4551,6 +4569,12 @@
     "count": 3
    }
   ],
+  "/stations/world-trade-centre": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/stations/jumeirah-beach-residence-1": [
    {
     "name": "Google",
@@ -4563,26 +4587,10 @@
     "count": 2
    }
   ],
-  "/stations/e-and": [
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
   "/stations/financial-centre": [
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/dubai-internet-city": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/saudi-german-hospital-dubai",
-    "count": 1
    }
   ]
  },
@@ -4695,6 +4703,10 @@
     "count": 1
    },
    {
+    "path": "/stations/danube",
+    "count": 1
+   },
+   {
     "path": "/destinations/museum-of-the-future",
     "count": 1
    },
@@ -4719,15 +4731,7 @@
     "count": 1
    },
    {
-    "path": "/stations/danube",
-    "count": 1
-   },
-   {
     "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/dubai-internet-city",
     "count": 1
    }
   ],
@@ -4859,6 +4863,10 @@
     "count": 3
    },
    {
+    "path": "/stations/e-and",
+    "count": 3
+   },
+   {
     "path": "/destinations/dubai-world-trade-centre",
     "count": 3
    },
@@ -4895,6 +4903,10 @@
     "count": 2
    },
    {
+    "path": "/stations/danube",
+    "count": 2
+   },
+   {
     "path": "/stations/emirates-towers",
     "count": 2
    },
@@ -4907,6 +4919,10 @@
     "count": 2
    },
    {
+    "path": "/stations/world-trade-centre",
+    "count": 2
+   },
+   {
     "path": "/stations/jumeirah-beach-residence-1",
     "count": 2
    },
@@ -4915,12 +4931,12 @@
     "count": 2
    },
    {
-    "path": "/stations/e-and",
+    "path": "/stations/financial-centre",
     "count": 2
    },
    {
-    "path": "/stations/financial-centre",
-    "count": 2
+    "path": "/stations/al-ghubaiba",
+    "count": 1
    },
    {
     "path": "/destinations/city-centre-deira",
@@ -4932,10 +4948,6 @@
    },
    {
     "path": "/stations/al-fardan-exchange",
-    "count": 1
-   },
-   {
-    "path": "/stations/danube",
     "count": 1
    },
    {
@@ -4965,15 +4977,15 @@
     "count": 1
    },
    {
+    "path": "/stations/danube",
+    "count": 1
+   },
+   {
     "path": "/stations/mina-seyahi",
     "count": 1
    },
    {
     "path": "/stations/al-fardan-exchange",
-    "count": 1
-   },
-   {
-    "path": "/stations/danube",
     "count": 1
    }
   ],
@@ -5004,6 +5016,10 @@
    },
    {
     "path": "/",
+    "count": 1
+   },
+   {
+    "path": "/destinations/indian-consulate-dubai",
     "count": 1
    },
    {
@@ -5136,19 +5152,13 @@
     "path": "/stations",
     "count": 1
    }
-  ],
-  "dubaimetro.fyi/destinations/saudi-german-hospital-dubai": [
-   {
-    "path": "/destinations/dubai-internet-city",
-    "count": 1
-   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 345,
+   "count": 349,
    "ref_scheme": "g"
   },
   {
@@ -5159,7 +5169,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 16,
+   "count": 17,
    "ref_scheme": "h"
   },
   {
@@ -5203,7 +5213,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 662
+   "count": 666
   },
   {
    "id": "rus",
@@ -5256,6 +5266,11 @@
    "count": 1
   },
   {
+   "id": "por",
+   "name": "Portuguese",
+   "count": 1
+  },
+  {
    "id": "spa",
    "name": "Spanish",
    "count": 1
@@ -5270,7 +5285,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 510
+   "count": 515
   },
   {
    "id": "US",
@@ -5432,7 +5447,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 560
+   "count": 564
   },
   {
    "id": "tablet",
@@ -5442,7 +5457,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 160
+   "count": 161
   },
   {
    "id": "desktophd",
@@ -5459,12 +5474,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 411
+   "count": 415
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 336
+   "count": 337
   },
   {
    "id": "Firefox",
@@ -5476,17 +5491,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 332
+   "count": 333
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 231
+   "count": 234
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 92
+   "count": 93
   },
   {
    "id": "Linux",
