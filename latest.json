@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-28T03:20:28Z",
+ "generated": "2026-12-28T08:17:34Z",
  "start": "2026-11-28",
  "end": "2026-12-29",
  "total": {
-  "total": 753,
+  "total": 758,
   "total_events": 219,
-  "total_utc": 753,
+  "total_utc": 758,
   "stats": [
    {
     "day": "2026-11-28",
@@ -129,7 +129,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 679
+    "monthly": 684
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 26,
-    "weekly": 43
+    "weekly": 48
    },
    {
     "day": "2026-12-27",
@@ -925,11 +925,11 @@
      0,
      0,
      0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
+     3,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 8
    },
    {
     "day": "2026-12-29",
@@ -1255,6 +1255,23 @@
    }
   },
   {
+   "path": "/destinations/indian-consulate-dubai",
+   "path_id": 112289662,
+   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-14": 1,
+    "2026-12-16": 1,
+    "2026-12-21": 1,
+    "2026-12-24": 2,
+    "2026-12-27": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -1281,22 +1298,6 @@
     "2026-12-09": 1,
     "2026-12-13": 1,
     "2026-12-24": 2
-   }
-  },
-  {
-   "path": "/destinations/indian-consulate-dubai",
-   "path_id": 112289662,
-   "title": "Indian Consulate Dubai Metro Station: BurJuman, 7 min walk",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-14": 1,
-    "2026-12-16": 1,
-    "2026-12-21": 1,
-    "2026-12-24": 2,
-    "2026-12-27": 1
    }
   },
   {
@@ -2159,6 +2160,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-land-department",
+   "path_id": 112493634,
+   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-07": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -2233,6 +2245,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/jumeirah-beach-residence-2",
+   "path_id": 139925184,
+   "title": "Jumeirah Beach Residence 2 Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
    }
   },
   {
@@ -3386,6 +3408,16 @@
    }
   },
   {
+   "path": "/destinations/ibn-battuta-bus-station",
+   "path_id": 121912739,
+   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "geo/far/lp",
    "path_id": 121844125,
    "title": "en",
@@ -3496,6 +3528,16 @@
    }
   },
   {
+   "path": "/destinations/dubai-garden-glow",
+   "path_id": 117509790,
+   "title": "Dubai Garden Glow Metro Station: Max (Red Line), 13 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "place/p_etihad_rail_al_yalayis_station/to",
    "path_id": 117429587,
    "title": "en|alias",
@@ -3543,16 +3585,6 @@
    "count": 1,
    "daily": {
     "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-land-department",
-   "path_id": 112493634,
-   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-07": 1
    }
   },
   {
@@ -3718,9 +3750,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 534,
+  "visits": 539,
   "events_total": 219,
-  "goatcounter_total_with_events": 753,
+  "goatcounter_total_with_events": 758,
   "page_loads_by_day": {
    "2026-11-28": 14,
    "2026-11-29": 16,
@@ -3752,7 +3784,7 @@
    "2026-12-25": 18,
    "2026-12-26": 21,
    "2026-12-27": 14,
-   "2026-12-28": 3
+   "2026-12-28": 8
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -4142,6 +4174,24 @@
     "count": 1
    }
   ],
+  "/destinations/indian-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/stations/equiti": [
    {
     "name": "(direct or unknown)",
@@ -4160,24 +4210,6 @@
    {
     "name": "Google",
     "count": 8
-   }
-  ],
-  "/destinations/indian-consulate-dubai": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
    }
   ],
   "/destinations/pakistan-consulate-dubai": [
@@ -4776,6 +4808,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/indian-consulate-dubai",
+    "count": 6
+   },
+   {
     "path": "/destinations/pakistan-consulate-dubai",
     "count": 6
    },
@@ -4785,10 +4821,6 @@
    },
    {
     "path": "/stations/max",
-    "count": 5
-   },
-   {
-    "path": "/destinations/indian-consulate-dubai",
     "count": 5
    },
    {
@@ -5149,7 +5181,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 350,
+   "count": 354,
    "ref_scheme": "g"
   },
   {
@@ -5204,7 +5236,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 664
+   "count": 668
   },
   {
    "id": "rus",
@@ -5276,7 +5308,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 514
+   "count": 518
   },
   {
    "id": "US",
@@ -5438,7 +5470,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 565
+   "count": 569
   },
   {
    "id": "tablet",
@@ -5465,12 +5497,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 412
+   "count": 414
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 338
+   "count": 340
   },
   {
    "id": "Firefox",
@@ -5482,12 +5514,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 334
+   "count": 336
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 234
+   "count": 236
   },
   {
    "id": "Windows",

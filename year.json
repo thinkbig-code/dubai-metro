@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-28T03:21:36Z",
+ "generated": "2026-12-28T08:18:47Z",
  "start": "2025-12-28",
  "end": "2026-12-29",
  "total": {
-  "total": 1780,
+  "total": 1784,
   "total_events": 623,
-  "total_utc": 1780,
+  "total_utc": 1784,
   "stats": [
    {
     "day": "2025-12-28",
@@ -10189,7 +10189,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 680
+    "monthly": 684
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 14,
-    "weekly": 18
+    "weekly": 22
    },
    {
     "day": "2026-12-28",
@@ -10988,8 +10988,8 @@
      1,
      0,
      0,
-     0,
-     0,
+     1,
+     3,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 8
    },
    {
     "day": "2026-12-29",
@@ -12024,6 +12024,21 @@
    }
   },
   {
+   "path": "/destinations/dubai-land-department",
+   "path_id": 112493634,
+   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-17": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 1,
+    "2026-11-13": 1,
+    "2026-12-07": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/lines/green-line",
    "path_id": 111066360,
    "title": "Dubai Metro Green Line: Stations, Map and Hours",
@@ -12228,20 +12243,6 @@
     "2026-12-06": 1,
     "2026-12-08": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-land-department",
-   "path_id": 112493634,
-   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-17": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-11-13": 1,
-    "2026-12-07": 1
    }
   },
   {
@@ -13073,6 +13074,17 @@
    }
   },
   {
+   "path": "/destinations/ibn-battuta-bus-station",
+   "path_id": 121912739,
+   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "geo/far/lp",
    "path_id": 121844125,
    "title": "en",
@@ -13189,6 +13201,17 @@
    "daily": {
     "2026-11-02": 1,
     "2026-11-13": 1
+   }
+  },
+  {
+   "path": "/destinations/dubai-garden-glow",
+   "path_id": 117509790,
+   "title": "Dubai Garden Glow Metro Station: Max (Red Line), 13 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -13517,6 +13540,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/jumeirah-beach-residence-2",
+   "path_id": 139925184,
+   "title": "Jumeirah Beach Residence 2 Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
    }
   },
   {
@@ -14820,16 +14853,6 @@
    }
   },
   {
-   "path": "/destinations/ibn-battuta-bus-station",
-   "path_id": 121912739,
-   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-13": 1
-   }
-  },
-  {
    "path": "geo/ok/alras",
    "path_id": 121905383,
    "title": "en",
@@ -15097,16 +15120,6 @@
    "count": 1,
    "daily": {
     "2026-11-02": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-garden-glow",
-   "path_id": 117509790,
-   "title": "Dubai Garden Glow Metro Station: Max (Red Line), 13 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-01": 1
    }
   },
   {
@@ -16322,9 +16335,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1157,
+  "visits": 1161,
   "events_total": 623,
-  "goatcounter_total_with_events": 1780,
+  "goatcounter_total_with_events": 1784,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16413,7 +16426,7 @@
    "2026-12-25": 18,
    "2026-12-26": 21,
    "2026-12-27": 14,
-   "2026-12-28": 4
+   "2026-12-28": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17236,6 +17249,12 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-land-department": [
+   {
+    "name": "Google",
+    "count": 6
+   }
+  ],
   "/lines/green-line": [
    {
     "name": "Google",
@@ -17337,12 +17356,6 @@
    }
   ],
   "/destinations/al-khaleej-centre": [
-   {
-    "name": "Google",
-    "count": 5
-   }
-  ],
-  "/destinations/dubai-land-department": [
    {
     "name": "Google",
     "count": 5
@@ -17816,6 +17829,10 @@
     "count": 6
    },
    {
+    "path": "/destinations/dubai-land-department",
+    "count": 6
+   },
+   {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 5
    },
@@ -17845,10 +17862,6 @@
    },
    {
     "path": "/destinations/al-khaleej-centre",
-    "count": 5
-   },
-   {
-    "path": "/destinations/dubai-land-department",
     "count": 5
    },
    {
@@ -18165,7 +18178,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 667,
+   "count": 671,
    "ref_scheme": "g"
   },
   {
@@ -18250,7 +18263,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1622
+   "count": 1626
   },
   {
    "id": "rus",
@@ -18342,7 +18355,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1340
+   "count": 1344
   },
   {
    "id": "US",
@@ -18594,7 +18607,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1312
+   "count": 1316
   },
   {
    "id": "tablet",
@@ -18621,12 +18634,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1041
+   "count": 1043
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 729
+   "count": 731
   },
   {
    "id": "Firefox",
@@ -18642,12 +18655,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 715
+   "count": 717
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 602
+   "count": 604
   },
   {
    "id": "Windows",
