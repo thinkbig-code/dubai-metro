@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-28T12:29:53Z",
+ "generated": "2026-12-28T23:00:03Z",
  "start": "2026-11-28",
  "end": "2026-12-29",
  "total": {
-  "total": 763,
-  "total_events": 219,
-  "total_utc": 763,
+  "total": 779,
+  "total_events": 221,
+  "total_utc": 779,
   "stats": [
    {
     "day": "2026-11-28",
@@ -129,7 +129,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 689
+    "monthly": 705
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 26,
-    "weekly": 53
+    "weekly": 69
    },
    {
     "day": "2026-12-27",
@@ -935,15 +935,15 @@
      0,
      3,
      2,
+     2,
+     2,
+     4,
      0,
+     6,
      0,
-     0,
-     0,
-     0,
-     0,
-     0
+     2
     ],
-    "daily": 13
+    "daily": 29
    },
    {
     "day": "2026-12-29",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 84,
+   "count": 86,
    "daily": {
     "2026-11-28": 7,
     "2026-11-29": 3,
@@ -1011,7 +1011,8 @@
     "2026-12-23": 5,
     "2026-12-24": 4,
     "2026-12-25": 1,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-28": 2
    }
   },
   {
@@ -1019,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 76,
+   "count": 77,
    "daily": {
     "2026-11-28": 3,
     "2026-11-29": 5,
@@ -1045,7 +1046,8 @@
     "2026-12-23": 5,
     "2026-12-24": 6,
     "2026-12-25": 3,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -1053,7 +1055,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 42,
+   "count": 43,
    "daily": {
     "2026-11-28": 2,
     "2026-11-29": 2,
@@ -1075,7 +1077,8 @@
     "2026-12-21": 4,
     "2026-12-22": 1,
     "2026-12-23": 2,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -1187,6 +1190,26 @@
    }
   },
   {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-12": 1,
+    "2026-12-19": 1,
+    "2026-12-26": 1,
+    "2026-12-27": 2,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -1205,22 +1228,19 @@
    }
   },
   {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
    "event": false,
-   "count": 11,
+   "count": 10,
    "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1,
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-12": 1,
+    "2026-12-15": 2,
+    "2026-12-17": 1,
     "2026-12-19": 1,
-    "2026-12-26": 1,
-    "2026-12-27": 2
+    "2026-12-21": 2,
+    "2026-12-24": 2,
+    "2026-12-27": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -1241,18 +1261,18 @@
    }
   },
   {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 9,
+   "count": 10,
    "daily": {
-    "2026-12-15": 2,
-    "2026-12-17": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 2,
-    "2026-12-24": 2,
-    "2026-12-27": 1
+    "2026-12-04": 1,
+    "2026-12-08": 2,
+    "2026-12-16": 1,
+    "2026-12-22": 1,
+    "2026-12-26": 1,
+    "2026-12-28": 4
    }
   },
   {
@@ -1273,6 +1293,23 @@
    }
   },
   {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 9,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-09": 1,
+    "2026-12-16": 2,
+    "2026-12-18": 1,
+    "2026-12-20": 1,
+    "2026-12-24": 1,
+    "2026-12-25": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/equiti",
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
@@ -1288,21 +1325,6 @@
    }
   },
   {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-12-04": 1,
-    "2026-12-08": 2,
-    "2026-12-16": 1,
-    "2026-12-22": 1,
-    "2026-12-26": 1,
-    "2026-12-28": 2
-   }
-  },
-  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
@@ -1314,22 +1336,6 @@
     "2026-12-09": 1,
     "2026-12-13": 1,
     "2026-12-24": 2
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 8,
-   "daily": {
-    "2026-12-06": 1,
-    "2026-12-09": 1,
-    "2026-12-16": 2,
-    "2026-12-18": 1,
-    "2026-12-20": 1,
-    "2026-12-24": 1,
-    "2026-12-25": 1
    }
   },
   {
@@ -1388,6 +1394,20 @@
     "2026-12-15": 1,
     "2026-12-25": 2,
     "2026-12-26": 1
+   }
+  },
+  {
+   "path": "/destinations/gold-souk",
+   "path_id": 119878633,
+   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-27": 1,
+    "2026-12-28": 2
    }
   },
   {
@@ -1577,19 +1597,6 @@
     "2026-12-14": 2,
     "2026-12-15": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/gold-souk",
-   "path_id": 119878633,
-   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1,
-    "2026-12-27": 1
    }
   },
   {
@@ -1900,6 +1907,17 @@
    }
   },
   {
+   "path": "/stations/adcb",
+   "path_id": 139674314,
+   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-27": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/jumeirah-beach-residence-1",
    "path_id": 139251511,
    "title": "Jumeirah Beach Residence 1 Tram Stop, Dubai: Dubai Tram",
@@ -2009,6 +2027,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-frame",
+   "path_id": 131134561,
+   "title": "Dubai Frame Metro Station: Max (Red Line), 15 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-03": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/destinations/safa-park",
    "path_id": 129976080,
    "title": "Safa Park Metro Station: Business Bay (Red Line), 24 min walk",
@@ -2072,6 +2101,16 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-03": 1
+   }
+  },
+  {
+   "path": "/destinations/ibn-battuta-bus-station",
+   "path_id": 121912739,
+   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-28": 2
    }
   },
   {
@@ -2251,6 +2290,26 @@
    }
   },
   {
+   "path": "/routes/dubai-airport-to-dubai-mall",
+   "path_id": 140027881,
+   "title": "Dubai Airport to Dubai Mall by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
+   "path": "/stations/al-qusais",
+   "path_id": 139998059,
+   "title": "Al Qusais Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/dubai-marina",
    "path_id": 139984259,
    "title": "Dubai Marina Tram Stop, Dubai: Dubai Tram",
@@ -2278,16 +2337,6 @@
    "count": 1,
    "daily": {
     "2026-12-28": 1
-   }
-  },
-  {
-   "path": "/stations/adcb",
-   "path_id": 139674314,
-   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-27": 1
    }
   },
   {
@@ -3191,16 +3240,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-frame",
-   "path_id": 131134561,
-   "title": "Dubai Frame Metro Station: Max (Red Line), 15 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-03": 1
-   }
-  },
-  {
    "path": "geo/far/bb",
    "path_id": 130882578,
    "title": "en",
@@ -3418,16 +3457,6 @@
    "count": 1,
    "daily": {
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/destinations/ibn-battuta-bus-station",
-   "path_id": 121912739,
-   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-28": 1
    }
   },
   {
@@ -3763,9 +3792,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 544,
-  "events_total": 219,
-  "goatcounter_total_with_events": 763,
+  "visits": 558,
+  "events_total": 221,
+  "goatcounter_total_with_events": 779,
   "page_loads_by_day": {
    "2026-11-28": 14,
    "2026-11-29": 16,
@@ -3797,7 +3826,7 @@
    "2026-12-25": 18,
    "2026-12-26": 21,
    "2026-12-27": 14,
-   "2026-12-28": 13
+   "2026-12-28": 27
   },
   "visitor_days_by_day": {
    "2026-11-28": 2,
@@ -3823,14 +3852,15 @@
    "2026-12-23": 2,
    "2026-12-24": 1,
    "2026-12-25": 1,
-   "2026-12-26": 1
+   "2026-12-26": 1,
+   "2026-12-28": 2
   },
-  "visitor_days": 50,
-  "return_rate": 0.16,
+  "visitor_days": 52,
+  "return_rate": 0.173,
   "routes": 27,
   "routes_not_found": 0,
   "routes_per_visit": 0.05,
-  "routes_per_visitor_day": 0.46,
+  "routes_per_visitor_day": 0.44,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.158,
@@ -3856,8 +3886,8 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 42,
-   "return": 8
+   "new": 43,
+   "return": 9
   },
   "top_routes": [
    {
@@ -4018,7 +4048,7 @@
    },
    {
     "name": "dubaimetro.fyi",
-    "count": 15
+    "count": 16
    },
    {
     "name": "Google",
@@ -4077,6 +4107,10 @@
     "count": 1
    },
    {
+    "name": "dubaimetro.fyi/map",
+    "count": 1
+   },
+   {
     "name": "dubaimetro.fyi/destinations/aster-hospital-mankhool",
     "count": 1
    }
@@ -4088,7 +4122,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 7
+    "count": 8
    },
    {
     "name": "www.bing.com",
@@ -4135,6 +4169,12 @@
     "count": 13
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 12
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
@@ -4149,10 +4189,18 @@
     "count": 2
    }
   ],
-  "/destinations/creek-park": [
+  "/stations/max": [
    {
     "name": "Google",
-    "count": 11
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "openai",
+    "count": 1
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -4173,17 +4221,21 @@
     "count": 1
    }
   ],
-  "/stations/max": [
-   {
-    "name": "Google",
-    "count": 5
-   },
+  "/map": [
    {
     "name": "(direct or unknown)",
-    "count": 3
+    "count": 6
    },
    {
-    "name": "openai",
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
     "count": 1
    }
   ],
@@ -4216,24 +4268,6 @@
    },
    {
     "name": "dubaimetro.fyi/destinations/times-square-center",
-    "count": 1
-   }
-  ],
-  "/map": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations",
     "count": 1
    }
   ],
@@ -4270,6 +4304,12 @@
    }
   ],
   "/destinations/jbr": [
+   {
+    "name": "Google",
+    "count": 6
+   }
+  ],
+  "/destinations/gold-souk": [
    {
     "name": "Google",
     "count": 6
@@ -4417,12 +4457,6 @@
    {
     "name": "Google",
     "count": 1
-   }
-  ],
-  "/destinations/gold-souk": [
-   {
-    "name": "Google",
-    "count": 4
    }
   ],
   "/destinations/international-modern-hospital": [
@@ -4611,6 +4645,12 @@
     "count": 2
    }
   ],
+  "/stations/adcb": [
+   {
+    "name": "Google",
+    "count": 2
+   }
+  ],
   "/stations/jumeirah-beach-residence-1": [
    {
     "name": "Google",
@@ -4627,16 +4667,6 @@
    {
     "name": "Google",
     "count": 2
-   }
-  ],
-  "/destinations/dubai-internet-city": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/saudi-german-hospital-dubai",
-    "count": 1
    }
   ]
  },
@@ -4658,7 +4688,11 @@
    },
    {
     "path": "/nearest-station",
-    "count": 7
+    "count": 8
+   },
+   {
+    "path": "/map",
+    "count": 6
    },
    {
     "path": "/stations/union",
@@ -4667,10 +4701,6 @@
    {
     "path": "/stations/equiti",
     "count": 5
-   },
-   {
-    "path": "/map",
-    "count": 4
    },
    {
     "path": "/stations/al-ghubaiba",
@@ -4771,16 +4801,12 @@
    {
     "path": "/stations/al-fardan-exchange",
     "count": 1
-   },
-   {
-    "path": "/destinations/dubai-internet-city",
-    "count": 1
    }
   ],
   "dubaimetro.fyi": [
    {
     "path": "/",
-    "count": 15
+    "count": 16
    },
    {
     "path": "/destinations/atlantis-the-palm",
@@ -4814,7 +4840,7 @@
    },
    {
     "path": "/destinations/creek-park",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/rashid-hospital",
@@ -4829,6 +4855,10 @@
     "count": 7
    },
    {
+    "path": "/stations/max",
+    "count": 6
+   },
+   {
     "path": "/destinations/indian-consulate-dubai",
     "count": 6
    },
@@ -4841,8 +4871,8 @@
     "count": 6
    },
    {
-    "path": "/stations/max",
-    "count": 5
+    "path": "/destinations/gold-souk",
+    "count": 6
    },
    {
     "path": "/destinations/american-hospital-dubai",
@@ -4866,10 +4896,6 @@
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/gold-souk",
     "count": 4
    },
    {
@@ -4925,11 +4951,11 @@
     "count": 3
    },
    {
-    "path": "/stations/equiti",
+    "path": "/map",
     "count": 2
    },
    {
-    "path": "/map",
+    "path": "/stations/equiti",
     "count": 2
    },
    {
@@ -4966,6 +4992,10 @@
    },
    {
     "path": "/stations/world-trade-centre",
+    "count": 2
+   },
+   {
+    "path": "/stations/adcb",
     "count": 2
    },
    {
@@ -5061,11 +5091,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/indian-consulate-dubai",
+    "path": "/map",
     "count": 1
    },
    {
-    "path": "/map",
+    "path": "/destinations/indian-consulate-dubai",
     "count": 1
    },
    {
@@ -5139,6 +5169,16 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi/map": [
+   {
+    "path": "/",
+    "count": 1
+   },
+   {
+    "path": "/lines/red-line",
+    "count": 1
+   }
+  ],
   "dubaimetro.fyi/destinations/aster-hospital-mankhool": [
    {
     "path": "/",
@@ -5181,12 +5221,6 @@
     "count": 1
    }
   ],
-  "dubaimetro.fyi/map": [
-   {
-    "path": "/lines/red-line",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/destinations/pakistan-consulate-dubai": [
    {
     "path": "/stations/sharaf-dg",
@@ -5198,24 +5232,18 @@
     "path": "/stations",
     "count": 1
    }
-  ],
-  "dubaimetro.fyi/destinations/saudi-german-hospital-dubai": [
-   {
-    "path": "/destinations/dubai-internet-city",
-    "count": 1
-   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 356,
+   "count": 365,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 184,
+   "count": 188,
    "ref_scheme": "o"
   },
   {
@@ -5265,12 +5293,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 672
+   "count": 684
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 50
+   "count": 54
   },
   {
    "id": "deu",
@@ -5337,7 +5365,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 520
+   "count": 528
   },
   {
    "id": "US",
@@ -5352,7 +5380,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 23
+   "count": 24
   },
   {
    "id": "CH",
@@ -5362,7 +5390,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 12
+   "count": 14
   },
   {
    "id": "BR",
@@ -5375,6 +5403,11 @@
    "count": 10
   },
   {
+   "id": "FI",
+   "name": "Finland",
+   "count": 7
+  },
+  {
    "id": "CN",
    "name": "China",
    "count": 6
@@ -5385,11 +5418,6 @@
    "count": 4
   },
   {
-   "id": "FI",
-   "name": "Finland",
-   "count": 4
-  },
-  {
    "id": "NL",
    "name": "Netherlands",
    "count": 4
@@ -5397,6 +5425,11 @@
   {
    "id": "RU",
    "name": "Russia",
+   "count": 3
+  },
+  {
+   "id": "SA",
+   "name": "Saudi Arabia",
    "count": 2
   },
   {
@@ -5475,11 +5508,6 @@
    "count": 1
   },
   {
-   "id": "SA",
-   "name": "Saudi Arabia",
-   "count": 1
-  },
-  {
    "id": "TH",
    "name": "Thailand",
    "count": 1
@@ -5499,12 +5527,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 574
+   "count": 589
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 15
+   "count": 16
   },
   {
    "id": "desktop",
@@ -5526,12 +5554,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 419
+   "count": 428
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 340
+   "count": 347
   },
   {
    "id": "Firefox",
@@ -5543,12 +5571,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 336
+   "count": 343
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 241
+   "count": 250
   },
   {
    "id": "Windows",
