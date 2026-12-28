@@ -1,45 +1,13 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-27T23:16:56Z",
- "start": "2026-11-27",
- "end": "2026-12-28",
+ "generated": "2026-12-28T03:20:28Z",
+ "start": "2026-11-28",
+ "end": "2026-12-29",
  "total": {
-  "total": 759,
+  "total": 753,
   "total_events": 219,
-  "total_utc": 759,
+  "total_utc": 753,
   "stats": [
-   {
-    "day": "2026-11-27",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     1,
-     0,
-     1,
-     0,
-     0,
-     2,
-     0,
-     0,
-     0,
-     1,
-     0
-    ],
-    "daily": 6,
-    "weekly": 149,
-    "monthly": 80
-   },
    {
     "day": "2026-11-28",
     "hourly": [
@@ -68,7 +36,9 @@
      1,
      0
     ],
-    "daily": 32
+    "daily": 32,
+    "weekly": 161,
+    "monthly": 74
    },
    {
     "day": "2026-11-29",
@@ -249,8 +219,7 @@
      0,
      0
     ],
-    "daily": 18,
-    "weekly": 148
+    "daily": 18
    },
    {
     "day": "2026-12-05",
@@ -280,7 +249,8 @@
      0,
      0
     ],
-    "daily": 10
+    "daily": 10,
+    "weekly": 139
    },
    {
     "day": "2026-12-06",
@@ -460,8 +430,7 @@
      0,
      1
     ],
-    "daily": 9,
-    "weekly": 169
+    "daily": 9
    },
    {
     "day": "2026-12-12",
@@ -491,7 +460,8 @@
      5,
      0
     ],
-    "daily": 19
+    "daily": 19,
+    "weekly": 189
    },
    {
     "day": "2026-12-13",
@@ -671,8 +641,7 @@
      0,
      2
     ],
-    "daily": 29,
-    "weekly": 230
+    "daily": 29
    },
    {
     "day": "2026-12-19",
@@ -702,7 +671,8 @@
      1,
      0
     ],
-    "daily": 53
+    "daily": 53,
+    "weekly": 221
    },
    {
     "day": "2026-12-20",
@@ -882,8 +852,7 @@
      0,
      2
     ],
-    "daily": 20,
-    "weekly": 63
+    "daily": 20
    },
    {
     "day": "2026-12-26",
@@ -913,7 +882,8 @@
      0,
      1
     ],
-    "daily": 26
+    "daily": 26,
+    "weekly": 43
    },
    {
     "day": "2026-12-27",
@@ -974,6 +944,36 @@
      0
     ],
     "daily": 3
+   },
+   {
+    "day": "2026-12-29",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
    }
   ]
  },
@@ -1259,9 +1259,8 @@
    "path_id": 125292306,
    "title": "Equiti Metro Station, Dubai: Red Line (formerly Umm Al Sheif)",
    "event": false,
-   "count": 9,
+   "count": 8,
    "daily": {
-    "2026-11-27": 1,
     "2026-12-03": 2,
     "2026-12-04": 1,
     "2026-12-17": 1,
@@ -1475,20 +1474,6 @@
    }
   },
   {
-   "path": "/destinations/international-modern-hospital",
-   "path_id": 118056711,
-   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-06": 1,
-    "2026-12-07": 1,
-    "2026-12-13": 1,
-    "2026-12-26": 1
-   }
-  },
-  {
    "path": "/destinations/al-jalila-children-s-specialty-hospital",
    "path_id": 117749447,
    "title": "Al Jalila Children's Specialty Hospital Metro Station: Dubai Healthcare City",
@@ -1602,6 +1587,19 @@
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-27": 1
+   }
+  },
+  {
+   "path": "/destinations/international-modern-hospital",
+   "path_id": 118056711,
+   "title": "International Modern Hospital Metro Station: ADCB (Red Line)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-07": 1,
+    "2026-12-13": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -1787,18 +1785,6 @@
    }
   },
   {
-   "path": "/destinations/al-sabkha-abra-station",
-   "path_id": 128027206,
-   "title": "Al Sabkha Abra Station Metro Station: Baniyas Square, 7 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-16": 1,
-    "2026-12-24": 1
-   }
-  },
-  {
    "path": "geo/ok/max",
    "path_id": 127009106,
    "title": "en",
@@ -1808,18 +1794,6 @@
     "2026-11-28": 1,
     "2026-12-02": 1,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/destinations/ain-dubai",
-   "path_id": 123148536,
-   "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-05": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -2043,6 +2017,17 @@
    }
   },
   {
+   "path": "/destinations/al-sabkha-abra-station",
+   "path_id": 128027206,
+   "title": "Al Sabkha Abra Station Metro Station: Baniyas Square, 7 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-media-city",
    "path_id": 124832871,
    "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
@@ -2051,6 +2036,17 @@
    "daily": {
     "2026-11-28": 1,
     "2026-12-09": 1
+   }
+  },
+  {
+   "path": "/destinations/ain-dubai",
+   "path_id": 123148536,
+   "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-05": 1,
+    "2026-12-16": 1
    }
   },
   {
@@ -2139,17 +2135,6 @@
    "daily": {
     "2026-12-19": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/destinations/coca-cola-arena",
-   "path_id": 114216387,
-   "title": "Coca-Cola Arena Metro Station: Burj Khalifa/Dubai Mall, 7 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -3341,16 +3326,6 @@
    }
   },
   {
-   "path": "/destinations/al-ghubaiba-bus-station",
-   "path_id": 128204203,
-   "title": "Al Ghubaiba Bus Station Metro Station: Al Ghubaiba (Green Line), 6 min walk",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-27": 1
-   }
-  },
-  {
    "path": "/destinations/dubai-ferry-al-ghubaiba-marine-station",
    "path_id": 125019257,
    "title": "Dubai Ferry Al Ghubaiba Marine Station Metro Station: Al Ghubaiba",
@@ -3561,6 +3536,16 @@
    }
   },
   {
+   "path": "/destinations/coca-cola-arena",
+   "path_id": 114216387,
+   "title": "Coca-Cola Arena Metro Station: Burj Khalifa/Dubai Mall, 7 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-land-department",
    "path_id": 112493634,
    "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
@@ -3733,11 +3718,10 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 540,
+  "visits": 534,
   "events_total": 219,
-  "goatcounter_total_with_events": 759,
+  "goatcounter_total_with_events": 753,
   "page_loads_by_day": {
-   "2026-11-27": 6,
    "2026-11-28": 14,
    "2026-11-29": 16,
    "2026-11-30": 15,
@@ -4161,7 +4145,7 @@
   "/stations/equiti": [
    {
     "name": "(direct or unknown)",
-    "count": 6
+    "count": 5
    },
    {
     "name": "Google",
@@ -4302,12 +4286,6 @@
     "count": 1
    }
   ],
-  "/destinations/international-modern-hospital": [
-   {
-    "name": "Google",
-    "count": 5
-   }
-  ],
   "/destinations/al-jalila-children-s-specialty-hospital": [
    {
     "name": "Google",
@@ -4393,6 +4371,12 @@
    }
   ],
   "/destinations/gold-souk": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
+  "/destinations/international-modern-hospital": [
    {
     "name": "Google",
     "count": 4
@@ -4526,30 +4510,6 @@
     "count": 1
    }
   ],
-  "/destinations/al-sabkha-abra-station": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   }
-  ],
-  "/destinations/ain-dubai": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
   "/zh.html": [
    {
     "name": "(direct or unknown)",
@@ -4609,6 +4569,22 @@
     "name": "Google",
     "count": 2
    }
+  ],
+  "/destinations/dubai-internet-city": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/saudi-german-hospital-dubai",
+    "count": 1
+   }
+  ],
+  "/stations/oud-metha": [
+   {
+    "name": "Google",
+    "count": 2
+   }
   ]
  },
  "ref_pages": {
@@ -4632,12 +4608,12 @@
     "count": 7
    },
    {
-    "path": "/stations/equiti",
+    "path": "/stations/union",
     "count": 6
    },
    {
-    "path": "/stations/union",
-    "count": 6
+    "path": "/stations/equiti",
+    "count": 5
    },
    {
     "path": "/stations/al-ghubaiba",
@@ -4700,10 +4676,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/ain-dubai",
-    "count": 2
-   },
-   {
     "path": "/destinations/dubai-festival-city-mall",
     "count": 1
    },
@@ -4748,7 +4720,7 @@
     "count": 1
    },
    {
-    "path": "/destinations/al-sabkha-abra-station",
+    "path": "/destinations/dubai-internet-city",
     "count": 1
    }
   ],
@@ -4832,10 +4804,6 @@
     "count": 5
    },
    {
-    "path": "/destinations/international-modern-hospital",
-    "count": 5
-   },
-   {
     "path": "/destinations/al-jalila-children-s-specialty-hospital",
     "count": 5
    },
@@ -4849,6 +4817,10 @@
    },
    {
     "path": "/destinations/gold-souk",
+    "count": 4
+   },
+   {
+    "path": "/destinations/international-modern-hospital",
     "count": 4
    },
    {
@@ -4952,6 +4924,10 @@
     "count": 2
    },
    {
+    "path": "/stations/oud-metha",
+    "count": 2
+   },
+   {
     "path": "/destinations/atlantis-the-palm",
     "count": 1
    },
@@ -4969,14 +4945,6 @@
    },
    {
     "path": "/stations/al-fardan-exchange",
-    "count": 1
-   },
-   {
-    "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/ain-dubai",
     "count": 1
    }
   ],
@@ -5138,10 +5106,6 @@
    {
     "path": "/destinations/dubai-festival-city-mall",
     "count": 1
-   },
-   {
-    "path": "/destinations/al-sabkha-abra-station",
-    "count": 1
    }
   ],
   "openai": [
@@ -5173,18 +5137,24 @@
     "path": "/stations",
     "count": 1
    }
+  ],
+  "dubaimetro.fyi/destinations/saudi-german-hospital-dubai": [
+   {
+    "path": "/destinations/dubai-internet-city",
+    "count": 1
+   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 352,
+   "count": 350,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 185,
+   "count": 183,
    "ref_scheme": "o"
   },
   {
@@ -5202,7 +5172,7 @@
   {
    "id": "Yahoo",
    "name": "Yahoo",
-   "count": 6,
+   "count": 5,
    "ref_scheme": "g"
   },
   {
@@ -5234,7 +5204,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 669
+   "count": 664
   },
   {
    "id": "rus",
@@ -5306,12 +5276,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 517
+   "count": 514
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 87
+   "count": 85
   },
   {
    "id": "DE",
@@ -5468,17 +5438,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 566
+   "count": 565
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 16
+   "count": 15
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 162
+   "count": 159
   },
   {
    "id": "desktophd",
@@ -5495,12 +5465,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 416
+   "count": 412
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 339
+   "count": 338
   },
   {
    "id": "Firefox",
@@ -5512,7 +5482,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 335
+   "count": 334
   },
   {
    "id": "Android",
@@ -5522,12 +5492,12 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 94
+   "count": 92
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 78
+   "count": 76
   },
   {
    "id": "macOS",
