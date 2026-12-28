@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-28T08:18:47Z",
+ "generated": "2026-12-28T12:30:55Z",
  "start": "2025-12-28",
  "end": "2026-12-29",
  "total": {
-  "total": 1784,
+  "total": 1789,
   "total_events": 623,
-  "total_utc": 1784,
+  "total_utc": 1789,
   "stats": [
    {
     "day": "2025-12-28",
@@ -10189,7 +10189,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 684
+    "monthly": 689
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 14,
-    "weekly": 22
+    "weekly": 27
    },
    {
     "day": "2026-12-28",
@@ -10993,8 +10993,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     3,
+     2,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 13
    },
    {
     "day": "2026-12-29",
@@ -11249,7 +11249,7 @@
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
    "event": false,
-   "count": 57,
+   "count": 58,
    "daily": {
     "2026-10-09": 1,
     "2026-10-12": 1,
@@ -11286,7 +11286,8 @@
     "2026-12-14": 1,
     "2026-12-17": 1,
     "2026-12-22": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -11640,6 +11641,42 @@
    }
   },
   {
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-01": 1,
+    "2026-11-02": 1,
+    "2026-12-04": 1,
+    "2026-12-08": 2,
+    "2026-12-16": 1,
+    "2026-12-22": 1,
+    "2026-12-26": 1,
+    "2026-12-28": 2
+   }
+  },
+  {
+   "path": "/destinations/gdrfa-immigration-al-jafiliya",
+   "path_id": 113030966,
+   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-11-03": 1,
+    "2026-11-13": 1,
+    "2026-11-15": 1,
+    "2026-11-16": 2,
+    "2026-11-19": 1,
+    "2026-11-22": 1,
+    "2026-12-15": 2,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/ru.html",
    "path_id": 109203485,
    "title": "Карта метро Дубая и планировщик маршрутов: метро, трамвай, монорельс",
@@ -11674,23 +11711,6 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "/destinations/gdrfa-immigration-al-jafiliya",
-   "path_id": 113030966,
-   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-19": 1,
-    "2026-11-03": 1,
-    "2026-11-13": 1,
-    "2026-11-15": 1,
-    "2026-11-16": 2,
-    "2026-11-19": 1,
-    "2026-11-22": 1,
-    "2026-12-15": 2
    }
   },
   {
@@ -11777,23 +11797,6 @@
     "2026-12-07": 1,
     "2026-12-22": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-01": 1,
-    "2026-11-02": 1,
-    "2026-12-04": 1,
-    "2026-12-08": 2,
-    "2026-12-16": 1,
-    "2026-12-22": 1,
-    "2026-12-26": 1
    }
   },
   {
@@ -13540,6 +13543,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/dubai-marina",
+   "path_id": 139984259,
+   "title": "Dubai Marina Tram Stop, Dubai: Dubai Tram",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
    }
   },
   {
@@ -16335,9 +16348,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1161,
+  "visits": 1166,
   "events_total": 623,
-  "goatcounter_total_with_events": 1784,
+  "goatcounter_total_with_events": 1789,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16426,7 +16439,7 @@
    "2026-12-25": 18,
    "2026-12-26": 21,
    "2026-12-27": 14,
-   "2026-12-28": 8
+   "2026-12-28": 13
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16806,7 +16819,7 @@
   "/destinations/etihad-rail-dubai": [
    {
     "name": "Google",
-    "count": 49
+    "count": 50
    },
    {
     "name": "(direct or unknown)",
@@ -16965,6 +16978,46 @@
     "count": 11
    }
   ],
+  "/map": [
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
+    "count": 1
+   }
+  ],
+  "/destinations/gdrfa-immigration-al-jafiliya": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/ru.html": [
    {
     "name": "chatgpt.com",
@@ -16994,20 +17047,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/gdrfa-immigration-al-jafiliya": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "chatgpt.com",
     "count": 1
    }
   ],
@@ -17067,24 +17106,6 @@
    {
     "name": "Google",
     "count": 9
-   }
-  ],
-  "/map": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "dubaimetro.fyi/nearest-station",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations",
-    "count": 1
    }
   ],
   "/destinations/museum-of-the-future": [
@@ -17491,6 +17512,10 @@
     "count": 4
    },
    {
+    "path": "/map",
+    "count": 4
+   },
+   {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 4
    },
@@ -17520,10 +17545,6 @@
    },
    {
     "path": "/stations/max",
-    "count": 3
-   },
-   {
-    "path": "/map",
     "count": 3
    },
    {
@@ -17734,7 +17755,7 @@
    },
    {
     "path": "/destinations/etihad-rail-dubai",
-    "count": 49
+    "count": 50
    },
    {
     "path": "/destinations/times-square-center",
@@ -17971,6 +17992,14 @@
     "count": 1
    },
    {
+    "path": "/map",
+    "count": 1
+   },
+   {
+    "path": "/destinations/gdrfa-immigration-al-jafiliya",
+    "count": 1
+   },
+   {
     "path": "/ar.html",
     "count": 1
    }
@@ -18113,15 +18142,15 @@
     "count": 1
    }
   ],
-  "openai": [
-   {
-    "path": "/stations/max",
-    "count": 1
-   }
-  ],
   "dubaimetro.fyi/stations": [
    {
     "path": "/map",
+    "count": 1
+   }
+  ],
+  "openai": [
+   {
+    "path": "/stations/max",
     "count": 1
    }
   ],
@@ -18178,12 +18207,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 671,
+   "count": 673,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 527,
+   "count": 528,
    "ref_scheme": "o"
   },
   {
@@ -18193,16 +18222,16 @@
    "ref_scheme": "o"
   },
   {
+   "id": "www.bing.com",
+   "name": "www.bing.com",
+   "count": 42,
+   "ref_scheme": "h"
+  },
+  {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
    "count": 42,
    "ref_scheme": "c"
-  },
-  {
-   "id": "www.bing.com",
-   "name": "www.bing.com",
-   "count": 40,
-   "ref_scheme": "h"
   },
   {
    "id": "Yahoo",
@@ -18263,12 +18292,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1626
+   "count": 1630
   },
   {
    "id": "rus",
    "name": "Russian",
-   "count": 71
+   "count": 72
   },
   {
    "id": "deu",
@@ -18355,7 +18384,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1344
+   "count": 1346
   },
   {
    "id": "US",
@@ -18375,7 +18404,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 20
+   "count": 21
   },
   {
    "id": "CH",
@@ -18416,6 +18445,11 @@
    "id": "IE",
    "name": "Ireland",
    "count": 7
+  },
+  {
+   "id": "FI",
+   "name": "Finland",
+   "count": 4
   },
   {
    "id": "ID",
@@ -18465,11 +18499,6 @@
   {
    "id": "CO",
    "name": "Colombia",
-   "count": 2
-  },
-  {
-   "id": "FI",
-   "name": "Finland",
    "count": 2
   },
   {
@@ -18607,7 +18636,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1316
+   "count": 1321
   },
   {
    "id": "tablet",
@@ -18634,7 +18663,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1043
+   "count": 1048
   },
   {
    "id": "Safari",
@@ -18660,7 +18689,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 604
+   "count": 609
   },
   {
    "id": "Windows",
