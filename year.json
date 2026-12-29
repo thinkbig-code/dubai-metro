@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-29T04:59:06Z",
+ "generated": "2026-12-29T08:26:11Z",
  "start": "2025-12-29",
  "end": "2026-12-30",
  "total": {
-  "total": 1809,
+  "total": 1813,
   "total_events": 625,
-  "total_utc": 1809,
+  "total_utc": 1813,
   "stats": [
    {
     "day": "2025-12-29",
@@ -10159,7 +10159,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 709
+    "monthly": 713
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 33
+    "weekly": 37
    },
    {
     "day": "2026-12-29",
@@ -10987,10 +10987,10 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     1,
+     1,
+     1,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 8
    },
    {
     "day": "2026-12-30",
@@ -11129,7 +11129,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 180,
+   "count": 181,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11178,7 +11178,8 @@
     "2026-12-24": 6,
     "2026-12-25": 3,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -12022,6 +12023,20 @@
    }
   },
   {
+   "path": "/destinations/city-centre-deira",
+   "path_id": 120647952,
+   "title": "City Centre Deira Metro Station: City Centre Deira (Red Line), 3 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-10": 1,
+    "2026-12-14": 2,
+    "2026-12-15": 1,
+    "2026-12-18": 1,
+    "2026-12-29": 1
+   }
+  },
+  {
    "path": "/destinations/wafi-city",
    "path_id": 116627826,
    "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
@@ -12163,19 +12178,6 @@
    }
   },
   {
-   "path": "/destinations/city-centre-deira",
-   "path_id": 120647952,
-   "title": "City Centre Deira Metro Station: City Centre Deira (Red Line), 3 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-10": 1,
-    "2026-12-14": 2,
-    "2026-12-15": 1,
-    "2026-12-18": 1
-   }
-  },
-  {
    "path": "geo/far/creek",
    "path_id": 119969626,
    "title": "en",
@@ -12292,6 +12294,18 @@
     "2026-10-17": 1,
     "2026-12-07": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/adcb",
+   "path_id": 139674314,
+   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-27": 1,
+    "2026-12-28": 1,
+    "2026-12-29": 2
    }
   },
   {
@@ -12919,17 +12933,6 @@
    "count": 2,
    "daily": {
     "2026-12-27": 2
-   }
-  },
-  {
-   "path": "/stations/adcb",
-   "path_id": 139674314,
-   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-27": 1,
-    "2026-12-28": 1
    }
   },
   {
@@ -16379,9 +16382,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1184,
+  "visits": 1188,
   "events_total": 625,
-  "goatcounter_total_with_events": 1809,
+  "goatcounter_total_with_events": 1813,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16471,7 +16474,7 @@
    "2026-12-26": 21,
    "2026-12-27": 14,
    "2026-12-28": 27,
-   "2026-12-29": 4
+   "2026-12-29": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16818,7 +16821,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 160
+    "count": 161
    },
    {
     "name": "(direct or unknown)",
@@ -17277,6 +17280,16 @@
     "count": 6
    }
   ],
+  "/destinations/city-centre-deira": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/destinations/wafi-city": [
    {
     "name": "Google",
@@ -17373,16 +17386,6 @@
     "count": 1
    }
   ],
-  "/destinations/city-centre-deira": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "Google",
-    "count": 2
-   }
-  ],
   "/zh.html": [
    {
     "name": "(direct or unknown)",
@@ -17423,6 +17426,12 @@
    {
     "name": "Facebook",
     "count": 2
+   }
+  ],
+  "/stations/adcb": [
+   {
+    "name": "Google",
+    "count": 4
    }
   ],
   "/palm-monorail": [
@@ -17510,12 +17519,6 @@
     "name": "Google",
     "count": 3
    }
-  ],
-  "/destinations/dubai-world-trade-centre": [
-   {
-    "name": "Google",
-    "count": 3
-   }
   ]
  },
  "ref_pages": {
@@ -17589,11 +17592,11 @@
     "count": 3
    },
    {
-    "path": "/stations/sharaf-dg",
+    "path": "/destinations/city-centre-deira",
     "count": 3
    },
    {
-    "path": "/destinations/city-centre-deira",
+    "path": "/stations/sharaf-dg",
     "count": 3
    },
    {
@@ -17788,7 +17791,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 160
+    "count": 161
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -17927,11 +17930,19 @@
     "count": 4
    },
    {
+    "path": "/stations/adcb",
+    "count": 4
+   },
+   {
     "path": "/destinations/al-mulla-plaza",
     "count": 4
    },
    {
     "path": "/ru.html",
+    "count": 3
+   },
+   {
+    "path": "/destinations/city-centre-deira",
     "count": 3
    },
    {
@@ -17955,10 +17966,6 @@
     "count": 3
    },
    {
-    "path": "/destinations/dubai-world-trade-centre",
-    "count": 3
-   },
-   {
     "path": "/stations/equiti",
     "count": 2
    },
@@ -17968,10 +17975,6 @@
    },
    {
     "path": "/tram",
-    "count": 2
-   },
-   {
-    "path": "/destinations/city-centre-deira",
     "count": 2
    },
    {
@@ -18248,7 +18251,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 682,
+   "count": 686,
    "ref_scheme": "g"
   },
   {
@@ -18333,7 +18336,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1646
+   "count": 1649
   },
   {
    "id": "rus",
@@ -18356,14 +18359,14 @@
    "count": 8
   },
   {
-   "id": "zho",
-   "name": "Chinese",
+   "id": "fra",
+   "name": "French",
    "count": 7
   },
   {
-   "id": "fra",
-   "name": "French",
-   "count": 6
+   "id": "zho",
+   "name": "Chinese",
+   "count": 7
   },
   {
    "id": "fin",
@@ -18425,7 +18428,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1354
+   "count": 1358
   },
   {
    "id": "US",
@@ -18677,7 +18680,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1336
+   "count": 1340
   },
   {
    "id": "tablet",
@@ -18704,12 +18707,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1061
+   "count": 1063
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 738
+   "count": 740
   },
   {
    "id": "Firefox",
@@ -18725,12 +18728,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 724
+   "count": 726
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 618
+   "count": 620
   },
   {
    "id": "Windows",
