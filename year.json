@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-30T08:00:40Z",
+ "generated": "2026-12-30T09:55:33Z",
  "start": "2025-12-30",
  "end": "2026-12-31",
  "total": {
-  "total": 1843,
+  "total": 1846,
   "total_events": 632,
-  "total_utc": 1843,
+  "total_utc": 1846,
   "stats": [
    {
     "day": "2025-12-30",
@@ -10129,7 +10129,7 @@
     ],
     "daily": 16,
     "weekly": 154,
-    "monthly": 743
+    "monthly": 746
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      0
     ],
     "daily": 28,
-    "weekly": 38
+    "weekly": 41
    },
    {
     "day": "2026-12-30",
@@ -10990,8 +10990,8 @@
      3,
      1,
      4,
-     0,
-     0,
+     1,
+     2,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 10
+    "daily": 13
    },
    {
     "day": "2026-12-31",
@@ -11131,7 +11131,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 184,
+   "count": 185,
    "daily": {
     "2026-10-28": 1,
     "2026-10-31": 1,
@@ -11182,7 +11182,7 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 2,
-    "2026-12-30": 2
+    "2026-12-30": 3
    }
   },
   {
@@ -12374,6 +12374,19 @@
    }
   },
   {
+   "path": "/destinations/dubai-media-city",
+   "path_id": 124832871,
+   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-21": 1,
+    "2026-11-28": 1,
+    "2026-12-09": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/ain-dubai",
    "path_id": 123148536,
    "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
@@ -12384,6 +12397,18 @@
     "2026-11-27": 1,
     "2026-12-05": 1,
     "2026-12-16": 1
+   }
+  },
+  {
+   "path": "/destinations/ibn-battuta-bus-station",
+   "path_id": 121912739,
+   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-13": 1,
+    "2026-12-28": 2,
+    "2026-12-30": 1
    }
   },
   {
@@ -12680,18 +12705,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-media-city",
-   "path_id": 124832871,
-   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-21": 1,
-    "2026-11-28": 1,
-    "2026-12-09": 1
-   }
-  },
-  {
    "path": "/de.html",
    "path_id": 122367102,
    "title": "Interaktive Dubai Metro Karte: Metro, Tram, Palm Monorail",
@@ -12701,17 +12714,6 @@
     "2026-11-14": 1,
     "2026-12-02": 1,
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "/destinations/ibn-battuta-bus-station",
-   "path_id": 121912739,
-   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-13": 1,
-    "2026-12-28": 2
    }
   },
   {
@@ -16440,9 +16442,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1211,
+  "visits": 1214,
   "events_total": 632,
-  "goatcounter_total_with_events": 1843,
+  "goatcounter_total_with_events": 1846,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16533,7 +16535,7 @@
    "2026-12-27": 14,
    "2026-12-28": 27,
    "2026-12-29": 23,
-   "2026-12-30": 8
+   "2026-12-30": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16881,7 +16883,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 164
+    "count": 165
    },
    {
     "name": "(direct or unknown)",
@@ -17532,6 +17534,12 @@
     "count": 1
    }
   ],
+  "/destinations/dubai-media-city": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
   "/destinations/ain-dubai": [
    {
     "name": "(direct or unknown)",
@@ -17540,6 +17548,12 @@
    {
     "name": "Google",
     "count": 2
+   }
+  ],
+  "/destinations/ibn-battuta-bus-station": [
+   {
+    "name": "Google",
+    "count": 4
    }
   ],
   "/destinations/saudi-german-hospital-dubai": [
@@ -17563,22 +17577,6 @@
    }
   ],
   "/destinations/coca-cola-arena": [
-   {
-    "name": "Google",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/al-mulla-plaza": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
-  "/destinations/us-consulate-dubai": [
    {
     "name": "Google",
     "count": 3
@@ -17746,10 +17744,6 @@
    {
     "path": "/destinations/coca-cola-arena",
     "count": 1
-   },
-   {
-    "path": "/destinations/us-consulate-dubai",
-    "count": 1
    }
   ],
   "dubaimetro.fyi/nearest-station": [
@@ -17863,7 +17857,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 164
+    "count": 165
    },
    {
     "path": "/destinations/etihad-rail-dubai",
@@ -18010,11 +18004,15 @@
     "count": 4
    },
    {
-    "path": "/destinations/saudi-german-hospital-dubai",
+    "path": "/destinations/dubai-media-city",
     "count": 4
    },
    {
-    "path": "/destinations/al-mulla-plaza",
+    "path": "/destinations/ibn-battuta-bus-station",
+    "count": 4
+   },
+   {
+    "path": "/destinations/saudi-german-hospital-dubai",
     "count": 4
    },
    {
@@ -18031,10 +18029,6 @@
    },
    {
     "path": "/destinations/coca-cola-arena",
-    "count": 3
-   },
-   {
-    "path": "/destinations/us-consulate-dubai",
     "count": 3
    },
    {
@@ -18327,7 +18321,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 705,
+   "count": 708,
    "ref_scheme": "g"
   },
   {
@@ -18412,7 +18406,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1676
+   "count": 1679
   },
   {
    "id": "rus",
@@ -18509,7 +18503,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1382
+   "count": 1384
   },
   {
    "id": "US",
@@ -18524,7 +18518,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 51
+   "count": 52
   },
   {
    "id": "GB",
@@ -18761,7 +18755,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1367
+   "count": 1369
   },
   {
    "id": "tablet",
@@ -18771,7 +18765,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 368
+   "count": 369
   },
   {
    "id": "desktophd",
@@ -18788,12 +18782,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1077
+   "count": 1078
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 756
+   "count": 758
   },
   {
    "id": "Firefox",
@@ -18809,7 +18803,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 742
+   "count": 744
   },
   {
    "id": "Android",
@@ -18819,7 +18813,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 252
+   "count": 253
   },
   {
    "id": "Linux",

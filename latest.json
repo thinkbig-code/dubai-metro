@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-30T07:59:36Z",
+ "generated": "2026-12-30T09:54:25Z",
  "start": "2026-11-30",
  "end": "2026-12-31",
  "total": {
-  "total": 759,
-  "total_events": 202,
-  "total_utc": 758,
+  "total": 765,
+  "total_events": 203,
+  "total_utc": 764,
   "stats": [
    {
     "day": "2026-11-30",
@@ -69,7 +69,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 740
+    "monthly": 746
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 64
+    "weekly": 70
    },
    {
     "day": "2026-12-29",
@@ -929,9 +929,9 @@
      0,
      3,
      1,
+     4,
      1,
-     0,
-     0,
+     2,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 13
    },
    {
     "day": "2026-12-31",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 79,
+   "count": 80,
    "daily": {
     "2026-11-30": 4,
     "2026-12-01": 2,
@@ -1012,7 +1012,7 @@
     "2026-12-26": 3,
     "2026-12-28": 2,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 2
    }
   },
   {
@@ -1020,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 72,
+   "count": 74,
    "daily": {
     "2026-11-30": 1,
     "2026-12-01": 1,
@@ -1047,7 +1047,7 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 3
    }
   },
   {
@@ -1126,6 +1126,28 @@
    }
   },
   {
+   "path": "geo/denied/-",
+   "path_id": 110313382,
+   "title": "en",
+   "event": true,
+   "count": 14,
+   "daily": {
+    "2026-11-30": 1,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-12": 1,
+    "2026-12-15": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 2,
+    "2026-12-24": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/etihad-rail-dubai",
    "path_id": 110626146,
    "title": "Etihad Rail Dubai Station (Al Yalayis) Metro Station: Jumeirah Golf Estates",
@@ -1142,27 +1164,6 @@
     "2026-12-22": 1,
     "2026-12-25": 1,
     "2026-12-28": 1
-   }
-  },
-  {
-   "path": "geo/denied/-",
-   "path_id": 110313382,
-   "title": "en",
-   "event": true,
-   "count": 13,
-   "daily": {
-    "2026-11-30": 1,
-    "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-06": 1,
-    "2026-12-08": 1,
-    "2026-12-09": 1,
-    "2026-12-12": 1,
-    "2026-12-15": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 2,
-    "2026-12-24": 1
    }
   },
   {
@@ -1838,6 +1839,17 @@
    }
   },
   {
+   "path": "/destinations/ibn-battuta-bus-station",
+   "path_id": 121912739,
+   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-28": 2,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "geo/ok/adcb",
    "path_id": 121131925,
    "title": "en",
@@ -2093,6 +2105,17 @@
    }
   },
   {
+   "path": "/destinations/dubai-media-city",
+   "path_id": 124832871,
+   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-09": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/ain-dubai",
    "path_id": 123148536,
    "title": "Ain Dubai and Bluewaters Tram Stop: Jumeirah Beach Residence 1, 15 min walk",
@@ -2112,16 +2135,6 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "/destinations/ibn-battuta-bus-station",
-   "path_id": 121912739,
-   "title": "Ibn Battuta Bus Station Metro Station: Ibn Battuta (Red Line), 2 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-28": 2
    }
   },
   {
@@ -3330,16 +3343,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-media-city",
-   "path_id": 124832871,
-   "title": "Dubai Media City Tram Stop: Media City (Dubai Tram)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-09": 1
-   }
-  },
-  {
    "path": "/stations/national-paints",
    "path_id": 123256510,
    "title": "National Paints Metro Station, Dubai: Red Line (formerly Jabal Ali)",
@@ -3672,9 +3675,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 557,
-  "events_total": 202,
-  "goatcounter_total_with_events": 759,
+  "visits": 562,
+  "events_total": 203,
+  "goatcounter_total_with_events": 765,
   "page_loads_by_day": {
    "2026-11-30": 15,
    "2026-12-01": 14,
@@ -3706,7 +3709,7 @@
    "2026-12-27": 14,
    "2026-12-28": 27,
    "2026-12-29": 23,
-   "2026-12-30": 6
+   "2026-12-30": 11
   },
   "visitor_days_by_day": {
    "2026-11-30": 3,
@@ -3758,7 +3761,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 13,
+   "denied": 14,
    "ok": 17,
    "far": 8,
    "fail": 2,
@@ -3919,7 +3922,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 31
+    "count": 32
    },
    {
     "name": "(direct or unknown)",
@@ -3997,7 +4000,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 60
+    "count": 62
    },
    {
     "name": "(direct or unknown)",
@@ -4496,6 +4499,12 @@
     "count": 1
    }
   ],
+  "/destinations/ibn-battuta-bus-station": [
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/zh.html": [
    {
     "name": "(direct or unknown)",
@@ -4541,19 +4550,13 @@
     "name": "(direct or unknown)",
     "count": 3
    }
-  ],
-  "/stations/ibn-battuta": [
-   {
-    "name": "Google",
-    "count": 2
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 31
+    "count": 32
    },
    {
     "path": "/stations",
@@ -4699,7 +4702,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 60
+    "count": 62
    },
    {
     "path": "/destinations/times-square-center",
@@ -4830,6 +4833,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/ibn-battuta-bus-station",
+    "count": 3
+   },
+   {
     "path": "/destinations/saudi-german-hospital-dubai",
     "count": 3
    },
@@ -4887,10 +4894,6 @@
    },
    {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
-    "count": 2
-   },
-   {
-    "path": "/stations/ibn-battuta",
     "count": 2
    },
    {
@@ -5117,7 +5120,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 372,
+   "count": 375,
    "ref_scheme": "g"
   },
   {
@@ -5172,7 +5175,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 671
+   "count": 674
   },
   {
    "id": "rus",
@@ -5249,7 +5252,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 516
+   "count": 518
   },
   {
    "id": "US",
@@ -5264,7 +5267,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 25
+   "count": 26
   },
   {
    "id": "GB",
@@ -5421,7 +5424,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 578
+   "count": 580
   },
   {
    "id": "tablet",
@@ -5431,7 +5434,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 150
+   "count": 151
   },
   {
    "id": "desktophd",
@@ -5448,12 +5451,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 416
+   "count": 417
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 342
+   "count": 344
   },
   {
    "id": "Firefox",
@@ -5465,7 +5468,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 338
+   "count": 340
   },
   {
    "id": "Android",
@@ -5475,7 +5478,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 90
+   "count": 91
   },
   {
    "id": "Linux",
