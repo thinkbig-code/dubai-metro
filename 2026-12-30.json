@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-30T09:54:25Z",
+ "generated": "2026-12-30T18:04:33Z",
  "start": "2026-11-30",
  "end": "2026-12-31",
  "total": {
-  "total": 765,
-  "total_events": 203,
-  "total_utc": 764,
+  "total": 779,
+  "total_events": 206,
+  "total_utc": 778,
   "stats": [
    {
     "day": "2026-11-30",
@@ -69,7 +69,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 746
+    "monthly": 760
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 29,
-    "weekly": 70
+    "weekly": 84
    },
    {
     "day": "2026-12-29",
@@ -932,18 +932,18 @@
      4,
      1,
      2,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     4,
+     2,
+     4,
+     3,
      0,
      0,
      0,
      0
     ],
-    "daily": 13
+    "daily": 27
    },
    {
     "day": "2026-12-31",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 80,
+   "count": 82,
    "daily": {
     "2026-11-30": 4,
     "2026-12-01": 2,
@@ -1012,7 +1012,7 @@
     "2026-12-26": 3,
     "2026-12-28": 2,
     "2026-12-29": 2,
-    "2026-12-30": 2
+    "2026-12-30": 4
    }
   },
   {
@@ -1020,7 +1020,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 74,
+   "count": 76,
    "daily": {
     "2026-11-30": 1,
     "2026-12-01": 1,
@@ -1047,7 +1047,7 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 2,
-    "2026-12-30": 3
+    "2026-12-30": 5
    }
   },
   {
@@ -1205,6 +1205,24 @@
    }
   },
   {
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1,
+    "2026-12-13": 2,
+    "2026-12-17": 2,
+    "2026-12-23": 1,
+    "2026-12-25": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -1235,23 +1253,6 @@
     "2026-12-24": 2,
     "2026-12-27": 1,
     "2026-12-28": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1,
-    "2026-12-13": 2,
-    "2026-12-17": 2,
-    "2026-12-23": 1,
-    "2026-12-25": 1
    }
   },
   {
@@ -1379,6 +1380,20 @@
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-19": 1
+   }
+  },
+  {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-30": 3
    }
   },
   {
@@ -1516,20 +1531,6 @@
     "2026-12-08": 1,
     "2026-12-23": 1,
     "2026-12-29": 1
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-12-19": 1,
-    "2026-12-21": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1,
-    "2026-12-30": 1
    }
   },
   {
@@ -1673,6 +1674,18 @@
    }
   },
   {
+   "path": "/destinations/gdrfa-immigration-al-jafiliya",
+   "path_id": 113030966,
+   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-15": 2,
+    "2026-12-28": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/dubai-police-general-headquarters",
    "path_id": 111896140,
    "title": "Dubai Police General Headquarters Metro Station: Al Qiyadah, 7 min walk",
@@ -1718,6 +1731,18 @@
     "2026-12-17": 1,
     "2026-12-21": 1,
     "2026-12-27": 1
+   }
+  },
+  {
+   "path": "/stations/financial-centre",
+   "path_id": 136985095,
+   "title": "Financial Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-17": 1,
+    "2026-12-22": 1,
+    "2026-12-30": 1
    }
   },
   {
@@ -1920,14 +1945,15 @@
    }
   },
   {
-   "path": "/destinations/gdrfa-immigration-al-jafiliya",
-   "path_id": 113030966,
-   "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
-   "event": false,
+   "path": "geo/fail/-",
+   "path_id": 110447348,
+   "title": "en",
+   "event": true,
    "count": 3,
    "daily": {
-    "2026-12-15": 2,
-    "2026-12-28": 1
+    "2026-12-13": 1,
+    "2026-12-15": 1,
+    "2026-12-30": 1
    }
   },
   {
@@ -1938,6 +1964,16 @@
    "count": 3,
    "daily": {
     "2026-12-20": 3
+   }
+  },
+  {
+   "path": "/destinations/medeor-hospital-dubai",
+   "path_id": 140491628,
+   "title": "Medeor Hospital Dubai Metro Station: BurJuman (Red/Green lines), 6 min walk",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-30": 2
    }
   },
   {
@@ -1971,17 +2007,6 @@
    "daily": {
     "2026-12-24": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/stations/financial-centre",
-   "path_id": 136985095,
-   "title": "Financial Centre Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-17": 1,
-    "2026-12-22": 1
    }
   },
   {
@@ -2269,17 +2294,6 @@
    }
   },
   {
-   "path": "geo/fail/-",
-   "path_id": 110447348,
-   "title": "en",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-12-13": 1,
-    "2026-12-15": 1
-   }
-  },
-  {
    "path": "route_to_station_click/moe/-",
    "path_id": 110313000,
    "title": "en",
@@ -2310,6 +2324,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "geo/far/im",
+   "path_id": 140512612,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-30": 1
    }
   },
   {
@@ -3573,6 +3597,16 @@
    }
   },
   {
+   "path": "map_station_click/oudmetha/-",
+   "path_id": 110521118,
+   "title": "en|home|phone",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "route_to_station_click/dmcc/-",
    "path_id": 110484221,
    "title": "en",
@@ -3675,9 +3709,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 562,
-  "events_total": 203,
-  "goatcounter_total_with_events": 765,
+  "visits": 573,
+  "events_total": 206,
+  "goatcounter_total_with_events": 779,
   "page_loads_by_day": {
    "2026-11-30": 15,
    "2026-12-01": 14,
@@ -3709,7 +3743,7 @@
    "2026-12-27": 14,
    "2026-12-28": 27,
    "2026-12-29": 23,
-   "2026-12-30": 11
+   "2026-12-30": 22
   },
   "visitor_days_by_day": {
    "2026-11-30": 3,
@@ -3763,8 +3797,8 @@
   "nearest_station": {
    "denied": 14,
    "ok": 17,
-   "far": 8,
-   "fail": 2,
+   "fail": 3,
+   "far": 9,
    "outside": 2
   },
   "visitors_new_return": {
@@ -3922,7 +3956,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 32
+    "count": 34
    },
    {
     "name": "(direct or unknown)",
@@ -4000,7 +4034,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 62
+    "count": 64
    },
    {
     "name": "(direct or unknown)",
@@ -4057,6 +4091,24 @@
     "count": 11
    }
   ],
+  "/destinations/dubai-festival-city-mall": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 1
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
@@ -4082,24 +4134,6 @@
    },
    {
     "name": "openai",
-    "count": 1
-   }
-  ],
-  "/destinations/dubai-festival-city-mall": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   },
-   {
-    "name": "duckduckgo.com",
     "count": 1
    }
   ],
@@ -4176,6 +4210,16 @@
    }
   ],
   "/destinations/pakistan-consulate-dubai": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
+  "/destinations/museum-of-the-future": [
    {
     "name": "Google",
     "count": 6
@@ -4271,16 +4315,6 @@
    {
     "name": "Google",
     "count": 5
-   }
-  ],
-  "/destinations/museum-of-the-future": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/lines/red-line": [
@@ -4381,6 +4415,16 @@
     "count": 1
    }
   ],
+  "/destinations/gdrfa-immigration-al-jafiliya": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-police-general-headquarters": [
    {
     "name": "Google",
@@ -4407,6 +4451,16 @@
    {
     "name": "Google",
     "count": 3
+   }
+  ],
+  "/stations/financial-centre": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    }
   ],
   "/destinations/dubai-world-trade-centre": [
@@ -4534,29 +4588,13 @@
     "name": "Google",
     "count": 3
    }
-  ],
-  "/destinations/gdrfa-immigration-al-jafiliya": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   }
-  ],
-  "/tram": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 32
+    "count": 34
    },
    {
     "path": "/stations",
@@ -4625,10 +4663,6 @@
     "count": 3
    },
    {
-    "path": "/tram",
-    "count": 3
-   },
-   {
     "path": "/lines/red-line",
     "count": 2
    },
@@ -4653,15 +4687,19 @@
     "count": 1
    },
    {
-    "path": "/destinations/dubai-hospital",
-    "count": 1
-   },
-   {
     "path": "/destinations/museum-of-the-future",
     "count": 1
    },
    {
+    "path": "/destinations/dubai-hospital",
+    "count": 1
+   },
+   {
     "path": "/destinations/dubai-police-general-headquarters",
+    "count": 1
+   },
+   {
+    "path": "/stations/financial-centre",
     "count": 1
    },
    {
@@ -4702,7 +4740,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 62
+    "count": 64
    },
    {
     "path": "/destinations/times-square-center",
@@ -4729,12 +4767,12 @@
     "count": 9
    },
    {
-    "path": "/destinations/jbr",
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 8
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
-    "count": 7
+    "path": "/destinations/jbr",
+    "count": 8
    },
    {
     "path": "/destinations/jebel-ali-free-zone",
@@ -4750,6 +4788,10 @@
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
+    "count": 6
+   },
+   {
+    "path": "/destinations/museum-of-the-future",
     "count": 6
    },
    {
@@ -4774,10 +4816,6 @@
    },
    {
     "path": "/destinations/dubai-hospital",
-    "count": 4
-   },
-   {
-    "path": "/destinations/museum-of-the-future",
     "count": 4
    },
    {
@@ -4810,6 +4848,10 @@
    },
    {
     "path": "/destinations/al-ghurair-centre",
+    "count": 3
+   },
+   {
+    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 3
    },
    {
@@ -4877,6 +4919,10 @@
     "count": 2
    },
    {
+    "path": "/stations/financial-centre",
+    "count": 2
+   },
+   {
     "path": "/stations/emirates-towers",
     "count": 2
    },
@@ -4890,10 +4936,6 @@
    },
    {
     "path": "/stations/danube",
-    "count": 2
-   },
-   {
-    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 2
    },
    {
@@ -4981,11 +5023,11 @@
     "count": 1
    },
    {
-    "path": "/destinations/dewa-head-office",
+    "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 1
    },
    {
-    "path": "/destinations/gdrfa-immigration-al-jafiliya",
+    "path": "/destinations/dewa-head-office",
     "count": 1
    }
   ],
@@ -5120,12 +5162,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 375,
+   "count": 383,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 180,
+   "count": 181,
    "ref_scheme": "o"
   },
   {
@@ -5175,7 +5217,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 674
+   "count": 688
   },
   {
    "id": "rus",
@@ -5252,7 +5294,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 518
+   "count": 527
   },
   {
    "id": "US",
@@ -5300,6 +5342,11 @@
    "count": 4
   },
   {
+   "id": "KH",
+   "name": "Cambodia",
+   "count": 4
+  },
+  {
    "id": "NL",
    "name": "Netherlands",
    "count": 4
@@ -5313,6 +5360,11 @@
    "id": "RU",
    "name": "Russia",
    "count": 3
+  },
+  {
+   "id": "ID",
+   "name": "Indonesia",
+   "count": 2
   },
   {
    "id": "SA",
@@ -5357,11 +5409,6 @@
   {
    "id": "FR",
    "name": "France",
-   "count": 1
-  },
-  {
-   "id": "ID",
-   "name": "Indonesia",
    "count": 1
   },
   {
@@ -5424,7 +5471,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 580
+   "count": 593
   },
   {
    "id": "tablet",
@@ -5434,7 +5481,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 151
+   "count": 152
   },
   {
    "id": "desktophd",
@@ -5451,12 +5498,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 417
+   "count": 426
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 344
+   "count": 349
   },
   {
    "id": "Firefox",
@@ -5468,17 +5515,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 340
+   "count": 345
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 245
+   "count": 253
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 91
+   "count": 92
   },
   {
    "id": "Linux",
