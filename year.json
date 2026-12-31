@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-31T00:05:36Z",
+ "generated": "2026-12-31T07:25:57Z",
  "start": "2025-12-31",
  "end": "2027-01-01",
  "total": {
-  "total": 1869,
-  "total_events": 637,
-  "total_utc": 1869,
+  "total": 1875,
+  "total_events": 638,
+  "total_utc": 1875,
   "stats": [
    {
     "day": "2025-12-31",
@@ -10098,7 +10098,7 @@
      0
     ],
     "daily": 16,
-    "monthly": 769
+    "monthly": 775
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 30,
-    "weekly": 36
+    "weekly": 42
    },
    {
     "day": "2026-12-31",
@@ -10982,14 +10982,14 @@
      0,
      0,
      1,
+     1,
      0,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     1,
+     1,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 6
+    "daily": 12
    },
    {
     "day": "2027-01-01",
@@ -11433,7 +11433,7 @@
    "path_id": 110878762,
    "title": "en",
    "event": true,
-   "count": 25,
+   "count": 26,
    "daily": {
     "2026-10-10": 1,
     "2026-11-01": 1,
@@ -11457,7 +11457,8 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -11655,6 +11656,25 @@
    }
   },
   {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-11-15": 2,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-30": 3,
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/destinations/creek-park",
    "path_id": 129366355,
    "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
@@ -11691,24 +11711,6 @@
     "2026-12-15": 2,
     "2026-12-28": 1,
     "2026-12-30": 1
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-11-15": 2,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1,
-    "2026-12-30": 3
    }
   },
   {
@@ -12317,6 +12319,18 @@
    }
   },
   {
+   "path": "/stations/world-trade-centre",
+   "path_id": 139747666,
+   "title": "World Trade Centre Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-27": 2,
+    "2026-12-30": 1,
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/stations/adcb",
    "path_id": 139674314,
    "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
@@ -12415,6 +12429,19 @@
     "2026-11-13": 1,
     "2026-12-28": 2,
     "2026-12-30": 1
+   }
+  },
+  {
+   "path": "/stations/insurancemarket",
+   "path_id": 121322993,
+   "title": "InsuranceMarket Metro Station, Dubai: Red Line (formerly Mashreq)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-12": 1,
+    "2026-11-26": 1,
+    "2026-12-15": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -12568,17 +12595,6 @@
     "2026-10-18": 1,
     "2026-12-06": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/stations/world-trade-centre",
-   "path_id": 139747666,
-   "title": "World Trade Centre Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-27": 2,
-    "2026-12-30": 1
    }
   },
   {
@@ -12745,18 +12761,6 @@
     "2026-11-14": 1,
     "2026-12-02": 1,
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "/stations/insurancemarket",
-   "path_id": 121322993,
-   "title": "InsuranceMarket Metro Station, Dubai: Red Line (formerly Mashreq)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-12": 1,
-    "2026-11-26": 1,
-    "2026-12-15": 1
    }
   },
   {
@@ -12985,6 +12989,17 @@
    }
   },
   {
+   "path": "/stations/burj-khalifa-dubai-mall",
+   "path_id": 140568466,
+   "title": "Burj Khalifa/Dubai Mall Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-30": 1,
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/destinations/medeor-hospital-dubai",
    "path_id": 140491628,
    "title": "Medeor Hospital Dubai Metro Station: BurJuman (Red/Green lines), 6 min walk",
@@ -12992,6 +13007,17 @@
    "count": 2,
    "daily": {
     "2026-12-30": 2
+   }
+  },
+  {
+   "path": "/stations/palm-jumeirah-mall",
+   "path_id": 140259748,
+   "title": "Palm Jumeirah Mall Monorail Station, Dubai: Palm Monorail",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-29": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -13669,16 +13695,6 @@
    }
   },
   {
-   "path": "/stations/burj-khalifa-dubai-mall",
-   "path_id": 140568466,
-   "title": "Burj Khalifa/Dubai Mall Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-30": 1
-   }
-  },
-  {
    "path": "geo/far/im",
    "path_id": 140512612,
    "title": "en",
@@ -13703,16 +13719,6 @@
    "path_id": 140300309,
    "title": "en",
    "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-29": 1
-   }
-  },
-  {
-   "path": "/stations/palm-jumeirah-mall",
-   "path_id": 140259748,
-   "title": "Palm Jumeirah Mall Monorail Station, Dubai: Palm Monorail",
-   "event": false,
    "count": 1,
    "daily": {
     "2026-12-29": 1
@@ -16511,9 +16517,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1232,
-  "events_total": 637,
-  "goatcounter_total_with_events": 1869,
+  "visits": 1237,
+  "events_total": 638,
+  "goatcounter_total_with_events": 1875,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16605,7 +16611,7 @@
    "2026-12-28": 27,
    "2026-12-29": 23,
    "2026-12-30": 25,
-   "2026-12-31": 4
+   "2026-12-31": 9
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -16672,10 +16678,11 @@
    "2026-12-25": 1,
    "2026-12-26": 1,
    "2026-12-28": 2,
-   "2026-12-29": 3
+   "2026-12-29": 3,
+   "2026-12-31": 1
   },
-  "visitor_days": 144,
-  "return_rate": 0.174,
+  "visitor_days": 145,
+  "return_rate": 0.179,
   "routes": 85,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -16718,7 +16725,7 @@
   },
   "visitors_new_return": {
    "new": 119,
-   "return": 25
+   "return": 26
   },
   "top_routes": [
    {
@@ -17162,6 +17169,16 @@
     "count": 1
    }
   ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 11
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   }
+  ],
   "/destinations/creek-park": [
    {
     "name": "Google",
@@ -17184,16 +17201,6 @@
    {
     "name": "chatgpt.com",
     "count": 1
-   }
-  ],
-  "/destinations/museum-of-the-future": [
-   {
-    "name": "Google",
-    "count": 10
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
    }
   ],
   "/destinations/american-hospital-dubai": [
@@ -17568,6 +17575,12 @@
     "count": 2
    }
   ],
+  "/stations/world-trade-centre": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
   "/stations/adcb": [
    {
     "name": "Google",
@@ -17626,27 +17639,25 @@
     "count": 4
    }
   ],
-  "/destinations/saudi-german-hospital-dubai": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
-  "/destinations/reef-mall": [
+  "/stations/insurancemarket": [
    {
     "name": "(direct or unknown)",
-    "count": 2
+    "count": 1
    },
    {
     "name": "Google",
     "count": 1
    },
    {
-    "name": "Yahoo",
+    "name": "perplexity",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
     "count": 1
    }
   ],
-  "/destinations/american-university-in-dubai": [
+  "/destinations/saudi-german-hospital-dubai": [
    {
     "name": "Google",
     "count": 4
@@ -17756,10 +17767,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/reef-mall",
-    "count": 2
-   },
-   {
     "path": "/destinations/indian-consulate-dubai",
     "count": 1
    },
@@ -17805,6 +17812,10 @@
    },
    {
     "path": "/stations/danube",
+    "count": 1
+   },
+   {
+    "path": "/stations/insurancemarket",
     "count": 1
    }
   ],
@@ -17914,6 +17925,10 @@
    {
     "path": "/stations/danube",
     "count": 1
+   },
+   {
+    "path": "/stations/insurancemarket",
+    "count": 1
    }
   ],
   "Google": [
@@ -17962,11 +17977,11 @@
     "count": 11
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
-    "count": 10
+    "path": "/destinations/museum-of-the-future",
+    "count": 11
    },
    {
-    "path": "/destinations/museum-of-the-future",
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 10
    },
    {
@@ -18058,6 +18073,10 @@
     "count": 4
    },
    {
+    "path": "/stations/world-trade-centre",
+    "count": 4
+   },
+   {
     "path": "/stations/adcb",
     "count": 4
    },
@@ -18075,10 +18094,6 @@
    },
    {
     "path": "/destinations/saudi-german-hospital-dubai",
-    "count": 4
-   },
-   {
-    "path": "/destinations/american-university-in-dubai",
     "count": 4
    },
    {
@@ -18134,7 +18149,7 @@
     "count": 1
    },
    {
-    "path": "/destinations/reef-mall",
+    "path": "/stations/insurancemarket",
     "count": 1
    }
   ],
@@ -18243,10 +18258,6 @@
    },
    {
     "path": "/stations",
-    "count": 1
-   },
-   {
-    "path": "/destinations/reef-mall",
     "count": 1
    }
   ],
@@ -18377,18 +18388,24 @@
     "path": "/tl.html",
     "count": 2
    }
+  ],
+  "perplexity": [
+   {
+    "path": "/stations/insurancemarket",
+    "count": 1
+   }
   ]
  },
  "toprefs": [
   {
    "id": "Google",
    "name": "Google",
-   "count": 721,
+   "count": 725,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 540,
+   "count": 541,
    "ref_scheme": "o"
   },
   {
@@ -18400,7 +18417,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 43,
+   "count": 44,
    "ref_scheme": "c"
   },
   {
@@ -18468,7 +18485,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1701
+   "count": 1706
   },
   {
    "id": "rus",
@@ -18503,7 +18520,7 @@
   {
    "id": "fin",
    "name": "Finnish",
-   "count": 5
+   "count": 6
   },
   {
    "id": "nld",
@@ -18565,7 +18582,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1401
+   "count": 1407
   },
   {
    "id": "US",
@@ -18817,7 +18834,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1390
+   "count": 1396
   },
   {
    "id": "tablet",
@@ -18844,12 +18861,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1095
+   "count": 1098
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 764
+   "count": 767
   },
   {
    "id": "Firefox",
@@ -18865,12 +18882,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 750
+   "count": 753
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 646
+   "count": 649
   },
   {
    "id": "Windows",
