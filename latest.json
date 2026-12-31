@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2026-12-31T15:46:02Z",
+ "generated": "2026-12-31T21:34:37Z",
  "start": "2026-12-01",
  "end": "2027-01-01",
  "total": {
-  "total": 782,
-  "total_events": 207,
-  "total_utc": 781,
+  "total": 790,
+  "total_events": 209,
+  "total_utc": 789,
   "stats": [
    {
     "day": "2026-12-01",
@@ -38,7 +38,7 @@
     ],
     "daily": 12,
     "weekly": 150,
-    "monthly": 782
+    "monthly": 786
    },
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      0
     ],
     "daily": 28,
-    "weekly": 81
+    "weekly": 89
    },
    {
     "day": "2026-12-30",
@@ -937,17 +937,17 @@
      1,
      4,
      0,
+     2,
      0,
      0,
-     0,
-     0
+     2
     ],
-    "daily": 23
+    "daily": 27
    },
    {
     "day": "2027-01-01",
     "hourly": [
-     0,
+     4,
      0,
      0,
      0,
@@ -972,7 +972,8 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 4,
+    "monthly": 4
    }
   ]
  },
@@ -982,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 79,
+   "count": 80,
    "daily": {
     "2026-12-01": 1,
     "2026-12-02": 3,
@@ -1011,7 +1012,8 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 4,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
    }
   },
   {
@@ -1019,7 +1021,7 @@
    "path_id": 116082941,
    "title": "Nearest Metro Station to Me in Dubai: Find It by Location",
    "event": false,
-   "count": 76,
+   "count": 77,
    "daily": {
     "2026-12-01": 1,
     "2026-12-02": 6,
@@ -1045,7 +1047,8 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 2,
-    "2026-12-30": 6
+    "2026-12-30": 6,
+    "2027-01-01": 1
    }
   },
   {
@@ -1123,6 +1126,28 @@
    }
   },
   {
+   "path": "geo/denied/-",
+   "path_id": 110313382,
+   "title": "en",
+   "event": true,
+   "count": 14,
+   "daily": {
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-12": 1,
+    "2026-12-15": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 2,
+    "2026-12-24": 1,
+    "2026-12-30": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "visit/return/-",
    "path_id": 110878762,
    "title": "en",
@@ -1142,24 +1167,39 @@
    }
   },
   {
-   "path": "geo/denied/-",
-   "path_id": 110313382,
-   "title": "en",
-   "event": true,
-   "count": 13,
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "event": false,
+   "count": 12,
    "daily": {
+    "2026-12-15": 2,
+    "2026-12-17": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 2,
+    "2026-12-24": 2,
+    "2026-12-27": 1,
+    "2026-12-28": 1,
+    "2026-12-31": 2
+   }
+  },
+  {
+   "path": "/destinations/dubai-festival-city-mall",
+   "path_id": 121584169,
+   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-06": 1,
+    "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1,
-    "2026-12-12": 1,
-    "2026-12-15": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 2,
-    "2026-12-24": 1,
-    "2026-12-30": 1
+    "2026-12-13": 2,
+    "2026-12-17": 2,
+    "2026-12-23": 1,
+    "2026-12-25": 1,
+    "2026-12-30": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -1201,23 +1241,6 @@
    }
   },
   {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-12-15": 2,
-    "2026-12-17": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 2,
-    "2026-12-24": 2,
-    "2026-12-27": 1,
-    "2026-12-28": 1,
-    "2026-12-31": 1
-   }
-  },
-  {
    "path": "/destinations/creek-park",
    "path_id": 129366355,
    "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
@@ -1234,24 +1257,6 @@
     "2026-12-26": 1,
     "2026-12-27": 2,
     "2026-12-28": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-festival-city-mall",
-   "path_id": 121584169,
-   "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-03": 1,
-    "2026-12-07": 1,
-    "2026-12-08": 1,
-    "2026-12-13": 2,
-    "2026-12-17": 2,
-    "2026-12-23": 1,
-    "2026-12-25": 1,
-    "2026-12-30": 1
    }
   },
   {
@@ -1699,6 +1704,17 @@
    }
   },
   {
+   "path": "/stations/burj-khalifa-dubai-mall",
+   "path_id": 140568466,
+   "title": "Burj Khalifa/Dubai Mall Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-30": 1,
+    "2026-12-31": 2
+   }
+  },
+  {
    "path": "/stations/atlantis-aquaventure",
    "path_id": 137738923,
    "title": "Atlantis Aquaventure Monorail Station, Dubai: Palm Monorail",
@@ -1935,6 +1951,18 @@
    }
   },
   {
+   "path": "/destinations/dubai-mall",
+   "path_id": 110484997,
+   "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-11": 1,
+    "2026-12-30": 1,
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "geo/fail/-",
    "path_id": 110447348,
    "title": "en",
@@ -1954,17 +1982,6 @@
    "count": 3,
    "daily": {
     "2026-12-20": 3
-   }
-  },
-  {
-   "path": "/stations/burj-khalifa-dubai-mall",
-   "path_id": 140568466,
-   "title": "Burj Khalifa/Dubai Mall Metro Station, Dubai: Red Line",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-30": 1,
-    "2026-12-31": 1
    }
   },
   {
@@ -2306,17 +2323,6 @@
    }
   },
   {
-   "path": "/destinations/dubai-mall",
-   "path_id": 110484997,
-   "title": "Dubai Mall Metro Station: Burj Khalifa/Dubai Mall (Red Line), 12 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-11": 1,
-    "2026-12-30": 1
-   }
-  },
-  {
    "path": "map_station_click/dmcc/-",
    "path_id": 110484219,
    "title": "en|home|desktop",
@@ -2325,6 +2331,17 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-19": 1
+   }
+  },
+  {
+   "path": "place/p_burj_khalifa/to",
+   "path_id": 110476414,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-20": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -3681,16 +3698,6 @@
    }
   },
   {
-   "path": "place/p_burj_khalifa/to",
-   "path_id": 110476414,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-20": 1
-   }
-  },
-  {
    "path": "map_station_click/furjan/-",
    "path_id": 110326925,
    "title": "en|home|desktop",
@@ -3753,9 +3760,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 575,
-  "events_total": 207,
-  "goatcounter_total_with_events": 782,
+  "visits": 581,
+  "events_total": 209,
+  "goatcounter_total_with_events": 790,
   "page_loads_by_day": {
    "2026-12-01": 11,
    "2026-12-02": 22,
@@ -3787,7 +3794,8 @@
    "2026-12-28": 27,
    "2026-12-29": 23,
    "2026-12-30": 25,
-   "2026-12-31": 17
+   "2026-12-31": 21,
+   "2027-01-01": 2
   },
   "visitor_days_by_day": {
    "2026-12-02": 2,
@@ -3823,7 +3831,7 @@
   "routes_per_visitor_day": 0.41,
   "share_rate": 0.0,
   "shares": {},
-  "failed_search_rate": 0.188,
+  "failed_search_rate": 0.176,
   "failed_searches": [
    {
     "name": "meritime",
@@ -3839,7 +3847,7 @@
    }
   ],
   "nearest_station": {
-   "denied": 13,
+   "denied": 14,
    "ok": 17,
    "fail": 3,
    "far": 9,
@@ -4000,7 +4008,7 @@
   "/": [
    {
     "name": "dubaimetro.fyi/nearest-station",
-    "count": 33
+    "count": 34
    },
    {
     "name": "(direct or unknown)",
@@ -4074,7 +4082,7 @@
   "/nearest-station": [
    {
     "name": "Google",
-    "count": 64
+    "count": 65
    },
    {
     "name": "(direct or unknown)",
@@ -4109,6 +4117,42 @@
     "count": 15
    }
   ],
+  "/stations/max": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "openai",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/zabeel-park",
+    "count": 1
+   }
+  ],
+  "/destinations/dubai-festival-city-mall": [
+   {
+    "name": "Google",
+    "count": 9
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Yahoo",
+    "count": 1
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 1
+   }
+  ],
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
@@ -4125,46 +4169,10 @@
     "count": 2
    }
   ],
-  "/stations/max": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "openai",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/destinations/zabeel-park",
-    "count": 1
-   }
-  ],
   "/destinations/creek-park": [
    {
     "name": "Google",
     "count": 11
-   }
-  ],
-  "/destinations/dubai-festival-city-mall": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Yahoo",
-    "count": 1
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 1
    }
   ],
   "/map": [
@@ -4479,6 +4487,16 @@
     "count": 1
    }
   ],
+  "/stations/burj-khalifa-dubai-mall": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/stations/atlantis-aquaventure": [
    {
     "name": "Google",
@@ -4626,19 +4644,13 @@
     "name": "(direct or unknown)",
     "count": 1
    }
-  ],
-  "/tram": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   }
   ]
  },
  "ref_pages": {
   "dubaimetro.fyi/nearest-station": [
    {
     "path": "/",
-    "count": 33
+    "count": 34
    },
    {
     "path": "/stations",
@@ -4704,10 +4716,6 @@
    },
    {
     "path": "/zh.html",
-    "count": 3
-   },
-   {
-    "path": "/tram",
     "count": 3
    },
    {
@@ -4784,7 +4792,7 @@
   "Google": [
    {
     "path": "/nearest-station",
-    "count": 64
+    "count": 65
    },
    {
     "path": "/destinations/times-square-center",
@@ -4807,24 +4815,24 @@
     "count": 10
    },
    {
-    "path": "/destinations/rashid-hospital",
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 9
    },
    {
-    "path": "/destinations/dubai-festival-city-mall",
-    "count": 8
+    "path": "/destinations/rashid-hospital",
+    "count": 9
    },
    {
     "path": "/destinations/jbr",
     "count": 8
    },
    {
-    "path": "/destinations/museum-of-the-future",
+    "path": "/stations/max",
     "count": 7
    },
    {
-    "path": "/stations/max",
-    "count": 6
+    "path": "/destinations/museum-of-the-future",
+    "count": 7
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -4963,6 +4971,10 @@
     "count": 2
    },
    {
+    "path": "/stations/burj-khalifa-dubai-mall",
+    "count": 2
+   },
+   {
     "path": "/stations/financial-centre",
     "count": 2
    },
@@ -5018,6 +5030,10 @@
    },
    {
     "path": "/destinations/indian-consulate-dubai",
+    "count": 1
+   },
+   {
+    "path": "/stations/burj-khalifa-dubai-mall",
     "count": 1
    },
    {
@@ -5161,16 +5177,6 @@
     "count": 1
    }
   ],
-  "Yahoo": [
-   {
-    "path": "/destinations/etihad-rail-dubai",
-    "count": 2
-   },
-   {
-    "path": "/destinations/dubai-festival-city-mall",
-    "count": 1
-   }
-  ],
   "openai": [
    {
     "path": "/stations/max",
@@ -5180,6 +5186,16 @@
   "dubaimetro.fyi/destinations/zabeel-park": [
    {
     "path": "/stations/max",
+    "count": 1
+   }
+  ],
+  "Yahoo": [
+   {
+    "path": "/destinations/etihad-rail-dubai",
+    "count": 2
+   },
+   {
+    "path": "/destinations/dubai-festival-city-mall",
     "count": 1
    }
   ],
@@ -5206,7 +5222,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 384,
+   "count": 388,
    "ref_scheme": "g"
   },
   {
@@ -5255,7 +5271,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 687
+   "count": 693
   },
   {
    "id": "rus",
@@ -5265,7 +5281,7 @@
   {
    "id": "deu",
    "name": "German",
-   "count": 16
+   "count": 18
   },
   {
    "id": "fin",
@@ -5337,7 +5353,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 530
+   "count": 538
   },
   {
    "id": "US",
@@ -5519,7 +5535,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 600
+   "count": 608
   },
   {
    "id": "tablet",
@@ -5546,12 +5562,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 435
+   "count": 439
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 343
+   "count": 347
   },
   {
    "id": "Firefox",
@@ -5563,12 +5579,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 339
+   "count": 343
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 266
+   "count": 270
   },
   {
    "id": "Windows",
