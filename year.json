@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-01T08:32:00Z",
+ "generated": "2027-01-01T10:16:37Z",
  "start": "2026-01-01",
  "end": "2027-01-02",
  "total": {
-  "total": 1898,
+  "total": 1902,
   "total_events": 643,
-  "total_utc": 1898,
+  "total_utc": 1902,
   "stats": [
    {
     "day": "2026-01-01",
@@ -10973,7 +10973,7 @@
      2
     ],
     "daily": 27,
-    "weekly": 35
+    "weekly": 39
    },
    {
     "day": "2027-01-01",
@@ -10990,8 +10990,8 @@
      0,
      0,
      4,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -11003,8 +11003,8 @@
      0,
      0
     ],
-    "daily": 8,
-    "monthly": 8
+    "daily": 12,
+    "monthly": 12
    },
    {
     "day": "2027-01-02",
@@ -11373,7 +11373,7 @@
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
    "event": false,
-   "count": 28,
+   "count": 29,
    "daily": {
     "2026-10-26": 1,
     "2026-10-27": 1,
@@ -11397,7 +11397,8 @@
     "2026-12-21": 1,
     "2026-12-22": 1,
     "2026-12-23": 1,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2027-01-01": 1
    }
   },
   {
@@ -11622,6 +11623,27 @@
    }
   },
   {
+   "path": "/destinations/creek-park",
+   "path_id": 129366355,
+   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-01": 1,
+    "2026-12-03": 1,
+    "2026-12-05": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1,
+    "2026-12-12": 1,
+    "2026-12-19": 1,
+    "2026-12-26": 1,
+    "2026-12-27": 2,
+    "2026-12-28": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/destinations/jebel-ali-free-zone",
    "path_id": 118293825,
    "title": "Jebel Ali Free Zone (JAFZA) Metro Station: Life Pharmacy, 14 min walk",
@@ -11697,26 +11719,6 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-31": 2
-   }
-  },
-  {
-   "path": "/destinations/creek-park",
-   "path_id": 129366355,
-   "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-11-29": 1,
-    "2026-12-01": 1,
-    "2026-12-03": 1,
-    "2026-12-05": 1,
-    "2026-12-10": 1,
-    "2026-12-11": 1,
-    "2026-12-12": 1,
-    "2026-12-19": 1,
-    "2026-12-26": 1,
-    "2026-12-27": 2,
-    "2026-12-28": 1
    }
   },
   {
@@ -12059,6 +12061,36 @@
    }
   },
   {
+   "path": "/destinations/egyptian-consulate-dubai",
+   "path_id": 119206104,
+   "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-05": 1,
+    "2026-11-16": 3,
+    "2026-12-16": 1,
+    "2026-12-31": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
+   "path": "/destinations/dubai-land-department",
+   "path_id": 112493634,
+   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-17": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 1,
+    "2026-11-13": 1,
+    "2026-12-07": 1,
+    "2026-12-28": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "place/p_burj_khalifa/to",
    "path_id": 110476414,
    "title": "en|name",
@@ -12131,19 +12163,6 @@
    }
   },
   {
-   "path": "/destinations/egyptian-consulate-dubai",
-   "path_id": 119206104,
-   "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-05": 1,
-    "2026-11-16": 3,
-    "2026-12-16": 1,
-    "2026-12-31": 1
-   }
-  },
-  {
    "path": "/destinations/wafi-city",
    "path_id": 116627826,
    "title": "Wafi City Metro Station: Dubai Healthcare City (Green Line)",
@@ -12168,21 +12187,6 @@
     "2026-12-04": 1,
     "2026-12-15": 1,
     "2026-12-25": 2
-   }
-  },
-  {
-   "path": "/destinations/dubai-land-department",
-   "path_id": 112493634,
-   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-17": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-11-13": 1,
-    "2026-12-07": 1,
-    "2026-12-28": 1
    }
   },
   {
@@ -16535,9 +16539,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1255,
+  "visits": 1259,
   "events_total": 643,
-  "goatcounter_total_with_events": 1898,
+  "goatcounter_total_with_events": 1902,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16630,7 +16634,7 @@
    "2026-12-29": 23,
    "2026-12-30": 25,
    "2026-12-31": 21,
-   "2027-01-01": 6
+   "2027-01-01": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17041,7 +17045,7 @@
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
-    "count": 27
+    "count": 28
    },
    {
     "name": "chatgpt.com",
@@ -17168,6 +17172,12 @@
     "count": 1
    }
   ],
+  "/destinations/creek-park": [
+   {
+    "name": "Google",
+    "count": 13
+   }
+  ],
   "/destinations/jebel-ali-free-zone": [
    {
     "name": "Google",
@@ -17218,12 +17228,6 @@
    {
     "name": "dubaimetro.fyi/destinations/zabeel-park",
     "count": 1
-   }
-  ],
-  "/destinations/creek-park": [
-   {
-    "name": "Google",
-    "count": 12
    }
   ],
   "/destinations/gdrfa-immigration-al-jafiliya": [
@@ -17466,6 +17470,26 @@
     "count": 1
    }
   ],
+  "/destinations/egyptian-consulate-dubai": [
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   },
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
+  "/destinations/dubai-land-department": [
+   {
+    "name": "Google",
+    "count": 7
+   }
+  ],
   "/tram": [
    {
     "name": "(direct or unknown)",
@@ -17502,20 +17526,6 @@
     "count": 3
    }
   ],
-  "/destinations/egyptian-consulate-dubai": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   }
-  ],
   "/destinations/wafi-city": [
    {
     "name": "Google",
@@ -17546,12 +17556,6 @@
    {
     "name": "dubaimetro.fyi/stations/mina-seyahi",
     "count": 1
-   }
-  ],
-  "/destinations/dubai-land-department": [
-   {
-    "name": "Google",
-    "count": 6
    }
   ],
   "/lines/green-line": [
@@ -17754,11 +17758,11 @@
     "count": 4
    },
    {
-    "path": "/tram",
+    "path": "/destinations/egyptian-consulate-dubai",
     "count": 4
    },
    {
-    "path": "/destinations/egyptian-consulate-dubai",
+    "path": "/tram",
     "count": 4
    },
    {
@@ -17985,7 +17989,7 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 27
+    "count": 28
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -18000,6 +18004,10 @@
     "count": 18
    },
    {
+    "path": "/destinations/creek-park",
+    "count": 13
+   },
+   {
     "path": "/destinations/museum-of-the-future",
     "count": 12
    },
@@ -18009,10 +18017,6 @@
    },
    {
     "path": "/destinations/pakistan-consulate-dubai",
-    "count": 12
-   },
-   {
-    "path": "/destinations/creek-park",
     "count": 12
    },
    {
@@ -18072,6 +18076,10 @@
     "count": 7
    },
    {
+    "path": "/destinations/dubai-land-department",
+    "count": 7
+   },
+   {
     "path": "/destinations/gdrfa-immigration-al-jafiliya",
     "count": 6
    },
@@ -18085,10 +18093,6 @@
    },
    {
     "path": "/destinations/zabeel-park",
-    "count": 6
-   },
-   {
-    "path": "/destinations/dubai-land-department",
     "count": 6
    },
    {
@@ -18214,6 +18218,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/egyptian-consulate-dubai",
+    "count": 2
+   },
+   {
     "path": "/zh.html",
     "count": 2
    },
@@ -18231,10 +18239,6 @@
    },
    {
     "path": "/ar.html",
-    "count": 1
-   },
-   {
-    "path": "/destinations/egyptian-consulate-dubai",
     "count": 1
    }
   ],
@@ -18465,7 +18469,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 736,
+   "count": 739,
    "ref_scheme": "g"
   },
   {
@@ -18480,16 +18484,16 @@
    "ref_scheme": "o"
   },
   {
+   "id": "www.bing.com",
+   "name": "www.bing.com",
+   "count": 44,
+   "ref_scheme": "h"
+  },
+  {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
    "count": 44,
    "ref_scheme": "c"
-  },
-  {
-   "id": "www.bing.com",
-   "name": "www.bing.com",
-   "count": 43,
-   "ref_scheme": "h"
   },
   {
    "id": "Yahoo",
@@ -18550,7 +18554,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1723
+   "count": 1727
   },
   {
    "id": "rus",
@@ -18652,7 +18656,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1426
+   "count": 1429
   },
   {
    "id": "US",
@@ -18667,7 +18671,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 52
+   "count": 53
   },
   {
    "id": "GB",
@@ -18904,7 +18908,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1418
+   "count": 1422
   },
   {
    "id": "tablet",
@@ -18931,12 +18935,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1114
+   "count": 1116
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 774
+   "count": 776
   },
   {
    "id": "Firefox",
@@ -18952,12 +18956,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 760
+   "count": 762
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 664
+   "count": 666
   },
   {
    "id": "Windows",

@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-01T08:30:44Z",
+ "generated": "2027-01-01T10:15:29Z",
  "start": "2026-12-02",
  "end": "2027-01-02",
  "total": {
-  "total": 781,
+  "total": 785,
   "total_events": 208,
-  "total_utc": 780,
+  "total_utc": 784,
   "stats": [
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 30,
-    "weekly": 65
+    "weekly": 69
    },
    {
     "day": "2026-12-31",
@@ -929,8 +929,8 @@
      0,
      0,
      4,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -942,8 +942,8 @@
      0,
      0
     ],
-    "daily": 8,
-    "monthly": 8
+    "daily": 12,
+    "monthly": 12
    },
    {
     "day": "2027-01-02",
@@ -1145,6 +1145,26 @@
    }
   },
   {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-12-02": 1,
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 1,
+    "2026-12-26": 3,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "visit/return/-",
    "path_id": 110878762,
    "title": "en",
@@ -1200,25 +1220,6 @@
    }
   },
   {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-12-02": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 1,
-    "2026-12-26": 3
-   }
-  },
-  {
    "path": "/map",
    "path_id": 114750763,
    "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
@@ -1239,7 +1240,7 @@
    "path_id": 129366355,
    "title": "Creek Park Metro Station: Dubai Healthcare City (Green Line), 12 min walk",
    "event": false,
-   "count": 10,
+   "count": 11,
    "daily": {
     "2026-12-03": 1,
     "2026-12-05": 1,
@@ -1249,7 +1250,8 @@
     "2026-12-19": 1,
     "2026-12-26": 1,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -1886,6 +1888,18 @@
    }
   },
   {
+   "path": "/destinations/egyptian-consulate-dubai",
+   "path_id": 119206104,
+   "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-31": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/destinations/al-barsha-pond-park",
    "path_id": 118207314,
    "title": "Al Barsha Pond Park Metro Station: InsuranceMarket (Red Line)",
@@ -1930,6 +1944,18 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-08": 2
+   }
+  },
+  {
+   "path": "/destinations/dubai-land-department",
+   "path_id": 112493634,
+   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-07": 1,
+    "2026-12-28": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -2240,17 +2266,6 @@
    }
   },
   {
-   "path": "/destinations/egyptian-consulate-dubai",
-   "path_id": 119206104,
-   "title": "Egyptian Consulate Dubai Metro Station: BurJuman, 5 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-16": 1,
-    "2026-12-31": 1
-   }
-  },
-  {
    "path": "/destinations/almas-tower",
    "path_id": 116363768,
    "title": "Almas Tower (DMCC HQ) Metro Station: DMCC (Red Line), 6 min walk",
@@ -2291,17 +2306,6 @@
    "count": 2,
    "daily": {
     "2026-12-24": 1,
-    "2026-12-28": 1
-   }
-  },
-  {
-   "path": "/destinations/dubai-land-department",
-   "path_id": 112493634,
-   "title": "Dubai Land Department Metro Station: Union (Red/Green lines), 8 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-07": 1,
     "2026-12-28": 1
    }
   },
@@ -3734,9 +3738,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 573,
+  "visits": 577,
   "events_total": 208,
-  "goatcounter_total_with_events": 781,
+  "goatcounter_total_with_events": 785,
   "page_loads_by_day": {
    "2026-12-02": 21,
    "2026-12-03": 19,
@@ -3768,7 +3772,7 @@
    "2026-12-29": 23,
    "2026-12-30": 25,
    "2026-12-31": 21,
-   "2027-01-01": 6
+   "2027-01-01": 10
   },
   "visitor_days_by_day": {
    "2026-12-02": 2,
@@ -4090,6 +4094,12 @@
     "count": 14
    }
   ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 13
+   }
+  ],
   "/stations/max": [
    {
     "name": "Google",
@@ -4126,12 +4136,6 @@
     "count": 1
    }
   ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 12
-   }
-  ],
   "/map": [
    {
     "name": "(direct or unknown)",
@@ -4157,7 +4161,7 @@
   "/destinations/creek-park": [
    {
     "name": "Google",
-    "count": 10
+    "count": 11
    }
   ],
   "/stations/equiti": [
@@ -4584,6 +4588,16 @@
     "count": 3
    }
   ],
+  "/destinations/egyptian-consulate-dubai": [
+   {
+    "name": "www.bing.com",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/al-barsha-pond-park": [
    {
     "name": "Google",
@@ -4606,16 +4620,6 @@
    {
     "name": "Google",
     "count": 3
-   }
-  ],
-  "/destinations/dubai-police-general-headquarters": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ]
  },
@@ -4744,7 +4748,7 @@
     "count": 1
    },
    {
-    "path": "/destinations/dubai-police-general-headquarters",
+    "path": "/destinations/egyptian-consulate-dubai",
     "count": 1
    }
   ],
@@ -4777,11 +4781,11 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 12
+    "count": 13
    },
    {
     "path": "/destinations/creek-park",
-    "count": 10
+    "count": 11
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
@@ -4968,10 +4972,6 @@
     "count": 2
    },
    {
-    "path": "/destinations/dubai-police-general-headquarters",
-    "count": 2
-   },
-   {
     "path": "/stations/sharaf-dg",
     "count": 1
    },
@@ -5041,6 +5041,10 @@
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
+    "count": 2
+   },
+   {
+    "path": "/destinations/egyptian-consulate-dubai",
     "count": 2
    },
    {
@@ -5197,7 +5201,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 383,
+   "count": 386,
    "ref_scheme": "g"
   },
   {
@@ -5208,7 +5212,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 20,
+   "count": 21,
    "ref_scheme": "h"
   },
   {
@@ -5246,7 +5250,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 684
+   "count": 688
   },
   {
    "id": "rus",
@@ -5328,7 +5332,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 531
+   "count": 534
   },
   {
    "id": "US",
@@ -5343,7 +5347,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 25
+   "count": 26
   },
   {
    "id": "GB",
@@ -5510,7 +5514,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 600
+   "count": 604
   },
   {
    "id": "tablet",
@@ -5537,12 +5541,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 437
+   "count": 439
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 340
+   "count": 342
   },
   {
    "id": "Firefox",
@@ -5554,12 +5558,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 336
+   "count": 338
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 269
+   "count": 271
   },
   {
    "id": "Windows",
