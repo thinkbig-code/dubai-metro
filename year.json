@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-01T02:11:33Z",
+ "generated": "2027-01-01T08:32:00Z",
  "start": "2026-01-01",
  "end": "2027-01-02",
  "total": {
-  "total": 1894,
+  "total": 1898,
   "total_events": 643,
-  "total_utc": 1894,
+  "total_utc": 1898,
   "stats": [
    {
     "day": "2026-01-01",
@@ -10973,7 +10973,7 @@
      2
     ],
     "daily": 27,
-    "weekly": 31
+    "weekly": 35
    },
    {
     "day": "2027-01-01",
@@ -10989,7 +10989,7 @@
      0,
      0,
      0,
-     0,
+     4,
      0,
      0,
      0,
@@ -11003,8 +11003,8 @@
      0,
      0
     ],
-    "daily": 4,
-    "monthly": 4
+    "daily": 8,
+    "monthly": 8
    },
    {
     "day": "2027-01-02",
@@ -11540,6 +11540,25 @@
    }
   },
   {
+   "path": "/map",
+   "path_id": 114750763,
+   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
+   "event": false,
+   "count": 15,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-01": 1,
+    "2026-11-02": 1,
+    "2026-12-04": 1,
+    "2026-12-08": 2,
+    "2026-12-16": 1,
+    "2026-12-22": 1,
+    "2026-12-26": 1,
+    "2026-12-28": 4,
+    "2027-01-01": 2
+   }
+  },
+  {
    "path": "/destinations/dubai-festival-city-mall",
    "path_id": 121584169,
    "title": "Dubai Festival City Mall Metro Station: Creek (Green Line)",
@@ -11558,6 +11577,26 @@
     "2026-12-25": 1,
     "2026-12-30": 1,
     "2026-12-31": 1
+   }
+  },
+  {
+   "path": "/destinations/museum-of-the-future",
+   "path_id": 111942261,
+   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-11-15": 2,
+    "2026-11-20": 1,
+    "2026-11-22": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-30": 3,
+    "2026-12-31": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -11622,24 +11661,6 @@
    }
   },
   {
-   "path": "/map",
-   "path_id": 114750763,
-   "title": "Dubai Metro Map 2026: All Lines and Stations (Image and Interactive)",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-01": 1,
-    "2026-11-02": 1,
-    "2026-12-04": 1,
-    "2026-12-08": 2,
-    "2026-12-16": 1,
-    "2026-12-22": 1,
-    "2026-12-26": 1,
-    "2026-12-28": 4
-   }
-  },
-  {
    "path": "/destinations/pakistan-consulate-dubai",
    "path_id": 112004545,
    "title": "Pakistan Consulate Dubai Metro Station: Sharaf DG (Green Line), 5 min walk",
@@ -11659,25 +11680,6 @@
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/museum-of-the-future",
-   "path_id": 111942261,
-   "title": "Museum of the Future Metro Station: Emirates Towers (Red Line), 5 min walk",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-11-15": 2,
-    "2026-11-20": 1,
-    "2026-11-22": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1,
-    "2026-12-30": 3,
-    "2026-12-31": 1
    }
   },
   {
@@ -11945,6 +11947,22 @@
    }
   },
   {
+   "path": "/destinations/gold-souk",
+   "path_id": 119878633,
+   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-11-07": 1,
+    "2026-12-19": 1,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-27": 1,
+    "2026-12-28": 2,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/destinations/jw-marriott-marquis-dubai",
    "path_id": 113368505,
    "title": "JW Marriott Marquis Dubai Metro Station: Business Bay, 12 min walk",
@@ -12038,21 +12056,6 @@
     "2026-12-08": 1,
     "2026-12-17": 1,
     "2026-12-18": 1
-   }
-  },
-  {
-   "path": "/destinations/gold-souk",
-   "path_id": 119878633,
-   "title": "Gold Souk Metro Station: Gold Souq (Green Line)",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-11-07": 1,
-    "2026-12-19": 1,
-    "2026-12-23": 1,
-    "2026-12-24": 1,
-    "2026-12-27": 1,
-    "2026-12-28": 2
    }
   },
   {
@@ -16532,9 +16535,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1251,
+  "visits": 1255,
   "events_total": 643,
-  "goatcounter_total_with_events": 1894,
+  "goatcounter_total_with_events": 1898,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16627,7 +16630,7 @@
    "2026-12-29": 23,
    "2026-12-30": 25,
    "2026-12-31": 21,
-   "2027-01-01": 2
+   "2027-01-01": 6
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17097,6 +17100,32 @@
     "count": 1
    }
   ],
+  "/map": [
+   {
+    "name": "(direct or unknown)",
+    "count": 7
+   },
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/stations",
+    "count": 1
+   },
+   {
+    "name": "dubaimetro.fyi/destinations/museum-of-the-future",
+    "count": 1
+   }
+  ],
   "/destinations/dubai-festival-city-mall": [
    {
     "name": "Google",
@@ -17113,6 +17142,16 @@
    {
     "name": "duckduckgo.com",
     "count": 1
+   }
+  ],
+  "/destinations/museum-of-the-future": [
+   {
+    "name": "Google",
+    "count": 12
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
    }
   ],
   "/destinations/al-zahra-hospital-dubai": [
@@ -17153,28 +17192,6 @@
     "count": 2
    }
   ],
-  "/map": [
-   {
-    "name": "(direct or unknown)",
-    "count": 6
-   },
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/nearest-station",
-    "count": 1
-   },
-   {
-    "name": "dubaimetro.fyi/stations",
-    "count": 1
-   }
-  ],
   "/destinations/pakistan-consulate-dubai": [
    {
     "name": "Google",
@@ -17183,16 +17200,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/destinations/museum-of-the-future": [
-   {
-    "name": "Google",
-    "count": 11
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
    }
   ],
   "/stations/max": [
@@ -17387,6 +17394,12 @@
     "count": 8
    }
   ],
+  "/destinations/gold-souk": [
+   {
+    "name": "Google",
+    "count": 8
+   }
+  ],
   "/destinations/jw-marriott-marquis-dubai": [
    {
     "name": "Google",
@@ -17451,12 +17464,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/destinations/gold-souk": [
-   {
-    "name": "Google",
-    "count": 7
    }
   ],
   "/tram": [
@@ -17712,7 +17719,7 @@
    },
    {
     "path": "/map",
-    "count": 6
+    "count": 7
    },
    {
     "path": "/destinations/atlantis-the-palm",
@@ -17993,6 +18000,10 @@
     "count": 18
    },
    {
+    "path": "/destinations/museum-of-the-future",
+    "count": 12
+   },
+   {
     "path": "/destinations/al-zahra-hospital-dubai",
     "count": 12
    },
@@ -18010,10 +18021,6 @@
    },
    {
     "path": "/destinations/al-ghurair-centre",
-    "count": 11
-   },
-   {
-    "path": "/destinations/museum-of-the-future",
     "count": 11
    },
    {
@@ -18041,6 +18048,10 @@
     "count": 8
    },
    {
+    "path": "/destinations/gold-souk",
+    "count": 8
+   },
+   {
     "path": "/destinations/canadian-specialist-hospital",
     "count": 8
    },
@@ -18058,10 +18069,6 @@
    },
    {
     "path": "/destinations/dubai-police-general-headquarters",
-    "count": 7
-   },
-   {
-    "path": "/destinations/gold-souk",
     "count": 7
    },
    {
@@ -18375,6 +18382,12 @@
     "count": 1
    }
   ],
+  "dubaimetro.fyi/destinations/museum-of-the-future": [
+   {
+    "path": "/map",
+    "count": 1
+   }
+  ],
   "openai": [
    {
     "path": "/stations/max",
@@ -18452,12 +18465,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 734,
+   "count": 736,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 544,
+   "count": 545,
    "ref_scheme": "o"
   },
   {
@@ -18537,7 +18550,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1719
+   "count": 1723
   },
   {
    "id": "rus",
@@ -18639,7 +18652,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1422
+   "count": 1426
   },
   {
    "id": "US",
@@ -18891,7 +18904,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1414
+   "count": 1418
   },
   {
    "id": "tablet",
@@ -18918,12 +18931,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1111
+   "count": 1114
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 773
+   "count": 774
   },
   {
    "id": "Firefox",
@@ -18939,12 +18952,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 759
+   "count": 760
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 661
+   "count": 664
   },
   {
    "id": "Windows",
