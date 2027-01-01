@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-01T10:15:29Z",
+ "generated": "2027-01-01T18:33:15Z",
  "start": "2026-12-02",
  "end": "2027-01-02",
  "total": {
-  "total": 785,
-  "total_events": 208,
-  "total_utc": 784,
+  "total": 795,
+  "total_events": 211,
+  "total_utc": 794,
   "stats": [
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 30,
-    "weekly": 69
+    "weekly": 79
    },
    {
     "day": "2026-12-31",
@@ -931,19 +931,19 @@
      4,
      3,
      1,
+     1,
      0,
      0,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     2,
+     2,
      0,
      0
     ],
-    "daily": 12,
-    "monthly": 12
+    "daily": 22,
+    "monthly": 22
    },
    {
     "day": "2027-01-02",
@@ -983,7 +983,7 @@
    "path_id": 109162716,
    "title": "Dubai Metro Map & Route Planner: Metro, Tram, Palm Monorail",
    "event": false,
-   "count": 79,
+   "count": 82,
    "daily": {
     "2026-12-02": 3,
     "2026-12-03": 4,
@@ -1012,7 +1012,7 @@
     "2026-12-29": 2,
     "2026-12-30": 4,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 4
    }
   },
   {
@@ -1054,7 +1054,7 @@
    "path_id": 110447314,
    "title": "en",
    "event": true,
-   "count": 38,
+   "count": 40,
    "daily": {
     "2026-12-02": 2,
     "2026-12-03": 1,
@@ -1075,7 +1075,8 @@
     "2026-12-23": 2,
     "2026-12-26": 1,
     "2026-12-28": 1,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2027-01-01": 2
    }
   },
   {
@@ -1083,7 +1084,7 @@
    "path_id": 114208930,
    "title": "Times Square Center Metro Station: Equiti (Red Line)",
    "event": false,
-   "count": 23,
+   "count": 24,
    "daily": {
     "2026-12-04": 1,
     "2026-12-05": 1,
@@ -1098,7 +1099,8 @@
     "2026-12-22": 4,
     "2026-12-23": 1,
     "2026-12-26": 2,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -1120,6 +1122,26 @@
     "2026-12-24": 1,
     "2026-12-25": 2,
     "2026-12-26": 1
+   }
+  },
+  {
+   "path": "visit/return/-",
+   "path_id": 110878762,
+   "title": "en",
+   "event": true,
+   "count": 14,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-09": 1,
+    "2026-12-16": 2,
+    "2026-12-18": 1,
+    "2026-12-20": 1,
+    "2026-12-24": 1,
+    "2026-12-25": 1,
+    "2026-12-28": 1,
+    "2026-12-29": 1,
+    "2026-12-31": 3,
+    "2027-01-01": 1
    }
   },
   {
@@ -1145,6 +1167,24 @@
    }
   },
   {
+   "path": "/stations/max",
+   "path_id": 136148310,
+   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-12-15": 2,
+    "2026-12-17": 1,
+    "2026-12-19": 1,
+    "2026-12-21": 2,
+    "2026-12-24": 2,
+    "2026-12-27": 1,
+    "2026-12-28": 1,
+    "2026-12-31": 2,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/destinations/meena-bazaar",
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
@@ -1162,42 +1202,6 @@
     "2026-12-23": 1,
     "2026-12-26": 3,
     "2027-01-01": 1
-   }
-  },
-  {
-   "path": "visit/return/-",
-   "path_id": 110878762,
-   "title": "en",
-   "event": true,
-   "count": 13,
-   "daily": {
-    "2026-12-06": 1,
-    "2026-12-09": 1,
-    "2026-12-16": 2,
-    "2026-12-18": 1,
-    "2026-12-20": 1,
-    "2026-12-24": 1,
-    "2026-12-25": 1,
-    "2026-12-28": 1,
-    "2026-12-29": 1,
-    "2026-12-31": 3
-   }
-  },
-  {
-   "path": "/stations/max",
-   "path_id": 136148310,
-   "title": "Max Metro Station, Dubai: Red Line (formerly Al Jafiliya)",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-12-15": 2,
-    "2026-12-17": 1,
-    "2026-12-19": 1,
-    "2026-12-21": 2,
-    "2026-12-24": 2,
-    "2026-12-27": 1,
-    "2026-12-28": 1,
-    "2026-12-31": 2
    }
   },
   {
@@ -1588,6 +1592,19 @@
    }
   },
   {
+   "path": "/stations/e-and",
+   "path_id": 137168285,
+   "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-17": 1,
+    "2026-12-21": 1,
+    "2026-12-27": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/stations/oud-metha",
    "path_id": 133884155,
    "title": "Oud Metha Metro Station, Dubai: Green Line",
@@ -1708,18 +1725,6 @@
     "2026-12-19": 1,
     "2026-12-20": 1,
     "2026-12-24": 1
-   }
-  },
-  {
-   "path": "/stations/e-and",
-   "path_id": 137168285,
-   "title": "e& Metro Station, Dubai: Green Line (formerly Etisalat)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-17": 1,
-    "2026-12-21": 1,
-    "2026-12-27": 1
    }
   },
   {
@@ -2373,6 +2378,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/baniyas-square",
+   "path_id": 141039989,
+   "title": "Baniyas Square Metro Station, Dubai: Green Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2027-01-01": 1
    }
   },
   {
@@ -3738,9 +3753,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 577,
-  "events_total": 208,
-  "goatcounter_total_with_events": 785,
+  "visits": 584,
+  "events_total": 211,
+  "goatcounter_total_with_events": 795,
   "page_loads_by_day": {
    "2026-12-02": 21,
    "2026-12-03": 19,
@@ -3772,7 +3787,7 @@
    "2026-12-29": 23,
    "2026-12-30": 25,
    "2026-12-31": 21,
-   "2027-01-01": 10
+   "2027-01-01": 17
   },
   "visitor_days_by_day": {
    "2026-12-02": 2,
@@ -3798,14 +3813,15 @@
    "2026-12-26": 1,
    "2026-12-28": 2,
    "2026-12-29": 3,
-   "2026-12-31": 3
+   "2026-12-31": 3,
+   "2027-01-01": 3
   },
-  "visitor_days": 51,
-  "return_rate": 0.255,
+  "visitor_days": 54,
+  "return_rate": 0.259,
   "routes": 25,
   "routes_not_found": 0,
   "routes_per_visit": 0.04,
-  "routes_per_visitor_day": 0.41,
+  "routes_per_visitor_day": 0.39,
   "share_rate": 0.0,
   "shares": {},
   "failed_search_rate": 0.176,
@@ -3831,8 +3847,8 @@
    "outside": 2
   },
   "visitors_new_return": {
-   "new": 38,
-   "return": 13
+   "new": 40,
+   "return": 14
   },
   "top_routes": [
    {
@@ -3989,7 +4005,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 14
+    "count": 17
    },
    {
     "name": "dubaimetro.fyi",
@@ -4085,7 +4101,7 @@
   "/destinations/times-square-center": [
    {
     "name": "Google",
-    "count": 23
+    "count": 24
    }
   ],
   "/destinations/st-mary-s-catholic-church": [
@@ -4094,16 +4110,10 @@
     "count": 14
    }
   ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 13
-   }
-  ],
   "/stations/max": [
    {
     "name": "Google",
-    "count": 7
+    "count": 8
    },
    {
     "name": "(direct or unknown)",
@@ -4116,6 +4126,12 @@
    {
     "name": "dubaimetro.fyi/destinations/zabeel-park",
     "count": 1
+   }
+  ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 13
    }
   ],
   "/destinations/dubai-festival-city-mall": [
@@ -4390,6 +4406,12 @@
     "count": 4
    }
   ],
+  "/stations/e-and": [
+   {
+    "name": "Google",
+    "count": 4
+   }
+  ],
   "/stations/oud-metha": [
    {
     "name": "Google",
@@ -4465,12 +4487,6 @@
    }
   ],
   "/stations/atlantis-aquaventure": [
-   {
-    "name": "Google",
-    "count": 3
-   }
-  ],
-  "/stations/e-and": [
    {
     "name": "Google",
     "count": 3
@@ -4637,7 +4653,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 14
+    "count": 17
    },
    {
     "path": "/map",
@@ -4773,7 +4789,7 @@
    },
    {
     "path": "/destinations/times-square-center",
-    "count": 23
+    "count": 24
    },
    {
     "path": "/destinations/st-mary-s-catholic-church",
@@ -4796,6 +4812,10 @@
     "count": 9
    },
    {
+    "path": "/stations/max",
+    "count": 8
+   },
+   {
     "path": "/destinations/museum-of-the-future",
     "count": 8
    },
@@ -4806,10 +4826,6 @@
    {
     "path": "/destinations/rashid-hospital",
     "count": 8
-   },
-   {
-    "path": "/stations/max",
-    "count": 7
    },
    {
     "path": "/destinations/gold-souk",
@@ -4852,6 +4868,10 @@
     "count": 4
    },
    {
+    "path": "/stations/e-and",
+    "count": 4
+   },
+   {
     "path": "/stations/oud-metha",
     "count": 4
    },
@@ -4889,10 +4909,6 @@
    },
    {
     "path": "/stations/atlantis-aquaventure",
-    "count": 3
-   },
-   {
-    "path": "/stations/e-and",
     "count": 3
    },
    {
@@ -5201,12 +5217,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 386,
+   "count": 390,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 181,
+   "count": 187,
    "ref_scheme": "o"
   },
   {
@@ -5250,7 +5266,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 688
+   "count": 694
   },
   {
    "id": "rus",
@@ -5260,7 +5276,7 @@
   {
    "id": "deu",
    "name": "German",
-   "count": 18
+   "count": 20
   },
   {
    "id": "fin",
@@ -5276,6 +5292,11 @@
    "id": "nld",
    "name": "Dutch",
    "count": 4
+  },
+  {
+   "id": "heb",
+   "name": "Hebrew",
+   "count": 3
   },
   {
    "id": "swe",
@@ -5303,11 +5324,6 @@
    "count": 1
   },
   {
-   "id": "heb",
-   "name": "Hebrew",
-   "count": 1
-  },
-  {
    "id": "por",
    "name": "Portuguese",
    "count": 1
@@ -5332,12 +5348,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 534
+   "count": 539
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 84
+   "count": 86
   },
   {
    "id": "DE",
@@ -5352,7 +5368,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 14
+   "count": 15
   },
   {
    "id": "CH",
@@ -5407,6 +5423,11 @@
   {
    "id": "ID",
    "name": "Indonesia",
+   "count": 2
+  },
+  {
+   "id": "IL",
+   "name": "Israel",
    "count": 2
   },
   {
@@ -5514,7 +5535,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 604
+   "count": 609
   },
   {
    "id": "tablet",
@@ -5524,7 +5545,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 148
+   "count": 153
   },
   {
    "id": "desktophd",
@@ -5541,12 +5562,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 439
+   "count": 446
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 342
+   "count": 345
   },
   {
    "id": "Firefox",
@@ -5558,22 +5579,22 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 338
+   "count": 341
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 271
+   "count": 273
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 90
+   "count": 91
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 68
+   "count": 72
   },
   {
    "id": "macOS",
