@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-02T00:14:44Z",
+ "generated": "2027-01-02T07:13:03Z",
  "start": "2026-01-02",
  "end": "2027-01-03",
  "total": {
-  "total": 1923,
+  "total": 1928,
   "total_events": 648,
-  "total_utc": 1923,
+  "total_utc": 1928,
   "stats": [
    {
     "day": "2026-01-02",
@@ -10974,8 +10974,8 @@
      1
     ],
     "daily": 24,
-    "weekly": 33,
-    "monthly": 33
+    "weekly": 38,
+    "monthly": 38
    },
    {
     "day": "2027-01-02",
@@ -10984,12 +10984,12 @@
      4,
      5,
      0,
+     1,
+     1,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11005,7 +11005,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 14
    },
    {
     "day": "2027-01-03",
@@ -11380,7 +11380,7 @@
    "path_id": 115183314,
    "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
    "event": false,
-   "count": 29,
+   "count": 31,
    "daily": {
     "2026-10-26": 1,
     "2026-10-27": 1,
@@ -11405,7 +11405,8 @@
     "2026-12-22": 1,
     "2026-12-23": 1,
     "2026-12-26": 3,
-    "2027-01-01": 1
+    "2027-01-01": 1,
+    "2027-01-02": 2
    }
   },
   {
@@ -11731,6 +11732,27 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-mankhool",
+   "path_id": 115758732,
+   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-10-27": 1,
+    "2026-11-23": 1,
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-12-04": 1,
+    "2026-12-13": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1,
+    "2026-12-26": 1,
+    "2026-12-31": 1,
+    "2027-01-02": 1
+   }
+  },
+  {
    "path": "/destinations/gdrfa-immigration-al-jafiliya",
    "path_id": 113030966,
    "title": "GDRFA Immigration Al Jafiliya Metro Station: Max (Red Line), 3 min walk",
@@ -11769,23 +11791,21 @@
    }
   },
   {
-   "path": "/destinations/aster-hospital-mankhool",
-   "path_id": 115758732,
-   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
    "event": false,
    "count": 11,
    "daily": {
-    "2026-10-27": 1,
-    "2026-11-23": 1,
-    "2026-11-25": 1,
-    "2026-11-26": 1,
-    "2026-12-04": 1,
-    "2026-12-13": 1,
+    "2026-10-09": 3,
+    "2026-11-29": 1,
+    "2026-12-15": 1,
     "2026-12-16": 1,
+    "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1,
-    "2026-12-26": 1,
-    "2026-12-31": 1
+    "2026-12-28": 1,
+    "2026-12-30": 1,
+    "2027-01-02": 1
    }
   },
   {
@@ -11822,23 +11842,6 @@
     "2026-12-07": 1,
     "2026-12-12": 1,
     "2026-12-31": 1
-   }
-  },
-  {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-09": 3,
-    "2026-11-29": 1,
-    "2026-12-15": 1,
-    "2026-12-16": 1,
-    "2026-12-17": 1,
-    "2026-12-18": 1,
-    "2026-12-28": 1,
-    "2026-12-30": 1
    }
   },
   {
@@ -13710,6 +13713,16 @@
    "daily": {
     "2026-10-02": 1,
     "2026-10-08": 1
+   }
+  },
+  {
+   "path": "/stations/emirates",
+   "path_id": 141200322,
+   "title": "Emirates Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2027-01-02": 1
    }
   },
   {
@@ -16575,9 +16588,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1275,
+  "visits": 1280,
   "events_total": 648,
-  "goatcounter_total_with_events": 1923,
+  "goatcounter_total_with_events": 1928,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16671,7 +16684,7 @@
    "2026-12-30": 25,
    "2026-12-31": 21,
    "2027-01-01": 19,
-   "2027-01-02": 7
+   "2027-01-02": 12
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17084,7 +17097,11 @@
   "/destinations/meena-bazaar": [
    {
     "name": "Google",
-    "count": 28
+    "count": 29
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
    },
    {
     "name": "chatgpt.com",
@@ -17269,6 +17286,20 @@
     "count": 1
    }
   ],
+  "/destinations/aster-hospital-mankhool": [
+   {
+    "name": "Google",
+    "count": 9
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/gdrfa-immigration-al-jafiliya": [
    {
     "name": "Google",
@@ -17301,18 +17332,18 @@
     "count": 1
    }
   ],
-  "/destinations/aster-hospital-mankhool": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "www.bing.com",
-    "count": 2
-   },
+  "/destinations/atlantis-the-palm": [
    {
     "name": "(direct or unknown)",
-    "count": 1
+    "count": 6
+   },
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 2
    }
   ],
   "/ru.html": [
@@ -17345,20 +17376,6 @@
    {
     "name": "chatgpt.com",
     "count": 1
-   }
-  ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 6
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi",
-    "count": 2
    }
   ],
   "/destinations/international-modern-hospital": [
@@ -17849,6 +17866,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/meena-bazaar",
+    "count": 1
+   },
+   {
     "path": "/destinations/indian-consulate-dubai",
     "count": 1
    },
@@ -18024,7 +18045,7 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 28
+    "count": 29
    },
    {
     "path": "/destinations/indian-consulate-dubai",
@@ -18063,6 +18084,10 @@
     "count": 11
    },
    {
+    "path": "/destinations/aster-hospital-mankhool",
+    "count": 9
+   },
+   {
     "path": "/destinations/aster-hospital-al-qusais",
     "count": 9
    },
@@ -18072,10 +18097,6 @@
    },
    {
     "path": "/destinations/jebel-ali-free-zone",
-    "count": 8
-   },
-   {
-    "path": "/destinations/aster-hospital-mankhool",
     "count": 8
    },
    {
@@ -18183,16 +18204,16 @@
     "count": 3
    },
    {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 3
+   },
+   {
     "path": "/ru.html",
     "count": 3
    },
    {
     "path": "/lines/green-line",
     "count": 3
-   },
-   {
-    "path": "/destinations/atlantis-the-palm",
-    "count": 2
    },
    {
     "path": "/lines/red-line",
@@ -18498,12 +18519,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 745,
+   "count": 748,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 556,
+   "count": 558,
    "ref_scheme": "o"
   },
   {
@@ -18583,7 +18604,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1743
+   "count": 1748
   },
   {
    "id": "rus",
@@ -18685,12 +18706,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1444
+   "count": 1447
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 160
+   "count": 161
   },
   {
    "id": "DE",
@@ -18705,7 +18726,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 24
+   "count": 25
   },
   {
    "id": "CH",
@@ -18937,7 +18958,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1433
+   "count": 1437
   },
   {
    "id": "tablet",
@@ -18947,7 +18968,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 382
+   "count": 383
   },
   {
    "id": "desktophd",
@@ -18964,12 +18985,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1128
+   "count": 1130
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 785
+   "count": 788
   },
   {
    "id": "Firefox",
@@ -18985,12 +19006,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 771
+   "count": 774
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 668
+   "count": 669
   },
   {
    "id": "Windows",
@@ -19000,7 +19021,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 130
+   "count": 131
   },
   {
    "id": "macOS",

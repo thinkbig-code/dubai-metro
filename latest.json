@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-02T00:13:29Z",
+ "generated": "2027-01-02T07:11:47Z",
  "start": "2026-12-03",
  "end": "2027-01-03",
  "total": {
-  "total": 777,
+  "total": 782,
   "total_events": 207,
-  "total_utc": 776,
+  "total_utc": 781,
   "stats": [
    {
     "day": "2026-12-03",
@@ -882,7 +882,7 @@
      2
     ],
     "daily": 27,
-    "weekly": 60
+    "weekly": 65
    },
    {
     "day": "2027-01-01",
@@ -913,7 +913,7 @@
      1
     ],
     "daily": 24,
-    "monthly": 33
+    "monthly": 38
    },
    {
     "day": "2027-01-02",
@@ -922,12 +922,12 @@
      4,
      5,
      0,
+     1,
+     1,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 14
    },
    {
     "day": "2027-01-03",
@@ -1104,6 +1104,26 @@
    }
   },
   {
+   "path": "/destinations/meena-bazaar",
+   "path_id": 115183314,
+   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-13": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1,
+    "2026-12-23": 1,
+    "2026-12-26": 3,
+    "2027-01-01": 1,
+    "2027-01-02": 2
+   }
+  },
+  {
    "path": "/destinations/st-mary-s-catholic-church",
    "path_id": 111037420,
    "title": "St. Mary's Catholic Church Metro Station: Oud Metha, 7 min walk",
@@ -1181,25 +1201,6 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-31": 2,
-    "2027-01-01": 1
-   }
-  },
-  {
-   "path": "/destinations/meena-bazaar",
-   "path_id": 115183314,
-   "title": "Meena Bazaar Metro Station: Sharaf DG (Green Line), 9 min walk",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-09": 1,
-    "2026-12-10": 1,
-    "2026-12-13": 1,
-    "2026-12-21": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 1,
-    "2026-12-26": 3,
     "2027-01-01": 1
    }
   },
@@ -1340,6 +1341,23 @@
    }
   },
   {
+   "path": "/destinations/aster-hospital-mankhool",
+   "path_id": 115758732,
+   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-12-04": 1,
+    "2026-12-13": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1,
+    "2026-12-19": 1,
+    "2026-12-26": 1,
+    "2026-12-31": 1,
+    "2027-01-02": 1
+   }
+  },
+  {
    "path": "/destinations/rashid-hospital",
    "path_id": 112804201,
    "title": "Rashid Hospital Metro Station: Oud Metha (Green Line), 5 min walk",
@@ -1383,22 +1401,6 @@
    }
   },
   {
-   "path": "/destinations/aster-hospital-mankhool",
-   "path_id": 115758732,
-   "title": "Aster Hospital Mankhool Metro Station: Sharaf DG (Green Line), 18 min walk",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-12-04": 1,
-    "2026-12-13": 1,
-    "2026-12-16": 1,
-    "2026-12-18": 1,
-    "2026-12-19": 1,
-    "2026-12-26": 1,
-    "2026-12-31": 1
-   }
-  },
-  {
    "path": "/destinations/american-hospital-dubai",
    "path_id": 111868353,
    "title": "American Hospital Dubai Metro Station: Oud Metha (Green Line), 17 min walk",
@@ -1411,6 +1413,22 @@
     "2026-12-12": 1,
     "2026-12-24": 1,
     "2026-12-29": 2
+   }
+  },
+  {
+   "path": "/destinations/atlantis-the-palm",
+   "path_id": 110602470,
+   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-12-15": 1,
+    "2026-12-16": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1,
+    "2026-12-28": 1,
+    "2026-12-30": 1,
+    "2027-01-02": 1
    }
   },
   {
@@ -1467,21 +1485,6 @@
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-19": 1
-   }
-  },
-  {
-   "path": "/destinations/atlantis-the-palm",
-   "path_id": 110602470,
-   "title": "Atlantis The Palm Tram Stop: Atlantis Aquaventure, 3 min walk",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-12-15": 1,
-    "2026-12-16": 1,
-    "2026-12-17": 1,
-    "2026-12-18": 1,
-    "2026-12-28": 1,
-    "2026-12-30": 1
    }
   },
   {
@@ -2361,6 +2364,16 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "/stations/emirates",
+   "path_id": 141200322,
+   "title": "Emirates Metro Station, Dubai: Red Line",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2027-01-02": 1
    }
   },
   {
@@ -3726,9 +3739,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 570,
+  "visits": 575,
   "events_total": 207,
-  "goatcounter_total_with_events": 777,
+  "goatcounter_total_with_events": 782,
   "page_loads_by_day": {
    "2026-12-03": 17,
    "2026-12-04": 15,
@@ -3760,7 +3773,7 @@
    "2026-12-30": 25,
    "2026-12-31": 21,
    "2027-01-01": 19,
-   "2027-01-02": 7
+   "2027-01-02": 12
   },
   "visitor_days_by_day": {
    "2026-12-03": 1,
@@ -4077,6 +4090,16 @@
     "count": 24
    }
   ],
+  "/destinations/meena-bazaar": [
+   {
+    "name": "Google",
+    "count": 13
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/st-mary-s-catholic-church": [
    {
     "name": "Google",
@@ -4099,12 +4122,6 @@
    {
     "name": "dubaimetro.fyi/destinations/zabeel-park",
     "count": 1
-   }
-  ],
-  "/destinations/meena-bazaar": [
-   {
-    "name": "Google",
-    "count": 12
    }
   ],
   "/map": [
@@ -4215,6 +4232,16 @@
     "count": 9
    }
   ],
+  "/destinations/aster-hospital-mankhool": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   }
+  ],
   "/destinations/rashid-hospital": [
    {
     "name": "Google",
@@ -4233,16 +4260,6 @@
     "count": 7
    }
   ],
-  "/destinations/aster-hospital-mankhool": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "www.bing.com",
-    "count": 2
-   }
-  ],
   "/destinations/american-hospital-dubai": [
    {
     "name": "Google",
@@ -4251,6 +4268,20 @@
    {
     "name": "(direct or unknown)",
     "count": 2
+   }
+  ],
+  "/destinations/atlantis-the-palm": [
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "dubaimetro.fyi",
+    "count": 1
    }
   ],
   "/stations/union": [
@@ -4290,20 +4321,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/atlantis-the-palm": [
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "dubaimetro.fyi",
     "count": 1
    }
   ],
@@ -4665,11 +4682,11 @@
     "count": 3
    },
    {
-    "path": "/destinations/city-centre-deira",
+    "path": "/destinations/atlantis-the-palm",
     "count": 3
    },
    {
-    "path": "/destinations/atlantis-the-palm",
+    "path": "/destinations/city-centre-deira",
     "count": 3
    },
    {
@@ -4703,6 +4720,10 @@
    {
     "path": "/stations/al-ghubaiba",
     "count": 2
+   },
+   {
+    "path": "/destinations/meena-bazaar",
+    "count": 1
    },
    {
     "path": "/destinations/dubai-festival-city-mall",
@@ -4786,7 +4807,7 @@
    },
    {
     "path": "/destinations/meena-bazaar",
-    "count": 12
+    "count": 13
    },
    {
     "path": "/destinations/creek-park",
@@ -4826,7 +4847,7 @@
    },
    {
     "path": "/destinations/aster-hospital-mankhool",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/destinations/american-hospital-dubai",
@@ -4885,6 +4906,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/atlantis-the-palm",
+    "count": 3
+   },
+   {
     "path": "/destinations/city-centre-deira",
     "count": 3
    },
@@ -4926,10 +4951,6 @@
    },
    {
     "path": "/map",
-    "count": 2
-   },
-   {
-    "path": "/destinations/atlantis-the-palm",
     "count": 2
    },
    {
@@ -5208,12 +5229,12 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 375,
+   "count": 378,
    "ref_scheme": "g"
   },
   {
    "name": "",
-   "count": 189,
+   "count": 191,
    "ref_scheme": "o"
   },
   {
@@ -5257,7 +5278,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 677
+   "count": 682
   },
   {
    "id": "rus",
@@ -5339,12 +5360,12 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 524
+   "count": 527
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 85
+   "count": 86
   },
   {
    "id": "DE",
@@ -5359,7 +5380,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 15
+   "count": 16
   },
   {
    "id": "CH",
@@ -5526,7 +5547,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 588
+   "count": 592
   },
   {
    "id": "tablet",
@@ -5536,7 +5557,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 157
+   "count": 158
   },
   {
    "id": "desktophd",
@@ -5553,12 +5574,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 430
+   "count": 432
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 343
+   "count": 346
   },
   {
    "id": "Firefox",
@@ -5570,12 +5591,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 339
+   "count": 342
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 254
+   "count": 255
   },
   {
    "id": "Windows",
@@ -5585,7 +5606,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 76
+   "count": 77
   },
   {
    "id": "macOS",
