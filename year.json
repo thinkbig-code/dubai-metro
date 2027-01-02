@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-02T07:13:03Z",
+ "generated": "2027-01-02T07:50:09Z",
  "start": "2026-01-02",
  "end": "2027-01-03",
  "total": {
-  "total": 1928,
+  "total": 1929,
   "total_events": 648,
-  "total_utc": 1928,
+  "total_utc": 1929,
   "stats": [
    {
     "day": "2026-01-02",
@@ -10974,8 +10974,8 @@
      1
     ],
     "daily": 24,
-    "weekly": 38,
-    "monthly": 38
+    "weekly": 39,
+    "monthly": 39
    },
    {
     "day": "2027-01-02",
@@ -10991,7 +10991,7 @@
      0,
      1,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11005,7 +11005,7 @@
      0,
      0
     ],
-    "daily": 14
+    "daily": 15
    },
    {
     "day": "2027-01-03",
@@ -12219,6 +12219,19 @@
    }
   },
   {
+   "path": "/stations/adcb",
+   "path_id": 139674314,
+   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-27": 1,
+    "2026-12-28": 1,
+    "2026-12-29": 2,
+    "2027-01-02": 1
+   }
+  },
+  {
    "path": "/stations/al-ghubaiba",
    "path_id": 130646383,
    "title": "Al Ghubaiba Metro Station, Dubai: Green Line",
@@ -12387,18 +12400,6 @@
     "2026-12-27": 2,
     "2026-12-30": 1,
     "2026-12-31": 1
-   }
-  },
-  {
-   "path": "/stations/adcb",
-   "path_id": 139674314,
-   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-27": 1,
-    "2026-12-28": 1,
-    "2026-12-29": 2
    }
   },
   {
@@ -16588,9 +16589,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1280,
+  "visits": 1281,
   "events_total": 648,
-  "goatcounter_total_with_events": 1928,
+  "goatcounter_total_with_events": 1929,
   "page_loads_by_day": {
    "2026-10-01": 6,
    "2026-10-02": 24,
@@ -16684,7 +16685,7 @@
    "2026-12-30": 25,
    "2026-12-31": 21,
    "2027-01-01": 19,
-   "2027-01-02": 12
+   "2027-01-02": 13
   },
   "visitor_days_by_day": {
    "2026-10-08": 7,
@@ -17632,6 +17633,12 @@
     "count": 1
    }
   ],
+  "/stations/adcb": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/stations/al-ghubaiba": [
    {
     "name": "(direct or unknown)",
@@ -17695,12 +17702,6 @@
    }
   ],
   "/stations/world-trade-centre": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
-  "/stations/adcb": [
    {
     "name": "Google",
     "count": 4
@@ -18160,6 +18161,10 @@
     "count": 5
    },
    {
+    "path": "/stations/adcb",
+    "count": 5
+   },
+   {
     "path": "/destinations/ibn-battuta-bus-station",
     "count": 5
    },
@@ -18181,10 +18186,6 @@
    },
    {
     "path": "/stations/world-trade-centre",
-    "count": 4
-   },
-   {
-    "path": "/stations/adcb",
     "count": 4
    },
    {
@@ -18519,7 +18520,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 748,
+   "count": 749,
    "ref_scheme": "g"
   },
   {
@@ -18604,7 +18605,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 1748
+   "count": 1749
   },
   {
    "id": "rus",
@@ -18706,7 +18707,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 1447
+   "count": 1448
   },
   {
    "id": "US",
@@ -18958,7 +18959,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1437
+   "count": 1438
   },
   {
    "id": "tablet",
@@ -18985,7 +18986,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 1130
+   "count": 1131
   },
   {
    "id": "Safari",
@@ -19011,7 +19012,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 669
+   "count": 670
   },
   {
    "id": "Windows",

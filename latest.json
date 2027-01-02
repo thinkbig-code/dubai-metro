@@ -1,12 +1,12 @@
 {
  "site": "https://dubaimetro.goatcounter.com",
- "generated": "2027-01-02T07:11:47Z",
+ "generated": "2027-01-02T07:49:03Z",
  "start": "2026-12-03",
  "end": "2027-01-03",
  "total": {
-  "total": 782,
+  "total": 783,
   "total_events": 207,
-  "total_utc": 781,
+  "total_utc": 782,
   "stats": [
    {
     "day": "2026-12-03",
@@ -882,7 +882,7 @@
      2
     ],
     "daily": 27,
-    "weekly": 65
+    "weekly": 66
    },
    {
     "day": "2027-01-01",
@@ -913,7 +913,7 @@
      1
     ],
     "daily": 24,
-    "monthly": 38
+    "monthly": 39
    },
    {
     "day": "2027-01-02",
@@ -929,7 +929,7 @@
      0,
      1,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 14
+    "daily": 15
    },
    {
     "day": "2027-01-03",
@@ -1488,6 +1488,19 @@
    }
   },
   {
+   "path": "/stations/adcb",
+   "path_id": 139674314,
+   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-27": 1,
+    "2026-12-28": 1,
+    "2026-12-29": 2,
+    "2027-01-02": 1
+   }
+  },
+  {
    "path": "/destinations/zabeel-park",
    "path_id": 129103234,
    "title": "Zabeel Park Metro Station: Max (Red Line), 11 min walk",
@@ -1576,18 +1589,6 @@
     "2026-12-27": 2,
     "2026-12-30": 1,
     "2026-12-31": 1
-   }
-  },
-  {
-   "path": "/stations/adcb",
-   "path_id": 139674314,
-   "title": "ADCB Metro Station, Dubai: Red Line (formerly Al Karama)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-27": 1,
-    "2026-12-28": 1,
-    "2026-12-29": 2
    }
   },
   {
@@ -3739,9 +3740,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 575,
+  "visits": 576,
   "events_total": 207,
-  "goatcounter_total_with_events": 782,
+  "goatcounter_total_with_events": 783,
   "page_loads_by_day": {
    "2026-12-03": 17,
    "2026-12-04": 15,
@@ -3773,7 +3774,7 @@
    "2026-12-30": 25,
    "2026-12-31": 21,
    "2027-01-01": 19,
-   "2027-01-02": 12
+   "2027-01-02": 13
   },
   "visitor_days_by_day": {
    "2026-12-03": 1,
@@ -4324,6 +4325,12 @@
     "count": 1
    }
   ],
+  "/stations/adcb": [
+   {
+    "name": "Google",
+    "count": 5
+   }
+  ],
   "/destinations/zabeel-park": [
    {
     "name": "Google",
@@ -4385,12 +4392,6 @@
    }
   ],
   "/stations/world-trade-centre": [
-   {
-    "name": "Google",
-    "count": 4
-   }
-  ],
-  "/stations/adcb": [
    {
     "name": "Google",
     "count": 4
@@ -4858,6 +4859,10 @@
     "count": 5
    },
    {
+    "path": "/stations/adcb",
+    "count": 5
+   },
+   {
     "path": "/destinations/zabeel-park",
     "count": 5
    },
@@ -4871,10 +4876,6 @@
    },
    {
     "path": "/stations/world-trade-centre",
-    "count": 4
-   },
-   {
-    "path": "/stations/adcb",
     "count": 4
    },
    {
@@ -5229,7 +5230,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 378,
+   "count": 379,
    "ref_scheme": "g"
   },
   {
@@ -5278,7 +5279,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 682
+   "count": 683
   },
   {
    "id": "rus",
@@ -5360,7 +5361,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 527
+   "count": 528
   },
   {
    "id": "US",
@@ -5547,7 +5548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 592
+   "count": 593
   },
   {
    "id": "tablet",
@@ -5574,7 +5575,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 432
+   "count": 433
   },
   {
    "id": "Safari",
@@ -5596,7 +5597,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 255
+   "count": 256
   },
   {
    "id": "Windows",
